@@ -112,7 +112,7 @@ def card(d, day=False):
     return (f'<article class="item st-{d["st"]}" data-src="{E(d["src"])}" data-st="{d["st"]}" data-lane="{d["lane"]}"><div class="meta"><span class="tag s-{d["st"]}">{STL[d["st"]]}</span> <span class="lane">[{LANES[d["lane"]]}]</span> <span>{E(d["src"])}</span> <span>{when}</span></div>'
             f'<h3><a href="{E(d["link"],quote=True)}" target="_blank" rel="noopener noreferrer">{E(d["title"])}</a></h3>' + (f'<p>{E(ds)}</p>' if ds else '') + '</article>')
 NAV = ('<nav class="topnav panel"><a href="https://rbox-agent.github.io/box-docket/">The Box Docket (US)</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
-       '<a href="{h}history/">History</a><button id="langbtn" class="button-link" type="button" title="English / Español">ES</button></nav>')
+       '<a href="{h}history/">History</a><a href="{h}numbers/">Numbers</a><button id="langbtn" class="button-link" type="button" title="English / Español">ES</button></nav>')
 def head(title, up, extra=''):
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'self\'; form-action \'none\'; base-uri \'none\'">{extra}<title>{E(title)}</title>'
             f'<link rel="stylesheet" href="{up}assets/style.css"></head><body><div class="scanlines"></div><div class="page-shell">' + NAV.replace('{h}', up))
@@ -230,6 +230,7 @@ def base(u): return re.match(r'https?://[^/]+', u).group(0)
 sl = ''
 for k, v in LANES.items():
     sl += f'<h2>{v}</h2><ul class="srcs">' + ''.join(f'<li><a href="{E(base(u),quote=True)}" target="_blank" rel="noopener noreferrer">{E(n)}</a></li>' for n, l, u in FEEDS if l == k) + '</ul>'
+files['numbers/index.html'] = __import__('numbers_page').page(head, FOOT)
 files['sources.html'] = (head('Mexico Docket // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
   '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">"News search" lines are Google News searches (Mexico edition, mostly Spanish) that pick up national and local papers and TV stations. The source name on each file is the outlet that published it.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')

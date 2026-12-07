@@ -36,3 +36,4 @@ h2,h3{margin-top:0;color:#fff}.tagline{color:var(--muted);font-style:italic}
 .s-topic{color:#7fd6ff;border-color:#7fd6ff}
 #langbtn{background:#000;color:#ffb000;border:1px solid #ffb000;border-radius:999px;padding:.55rem 1rem;font:inherit;cursor:pointer}
 .chips button.mbb{border-color:#7fd6ff;color:#7fd6ff}.chips button.mbb.on{background:#06222d}
+table.nt{width:100%;border-collapse:collapse;font-size:.9rem}table.nt th,table.nt td{border-bottom:1px solid #2a3a2a;padding:.25rem .5rem;text-align:right}table.nt th:first-child,table.nt td:first-child{text-align:left}.nt td.bar{width:28%;text-align:left}.nt td.bar i{display:block;height:.7rem;background:#ff5a4f}.nt tr.sum td{font-weight:700}.res{border-bottom:1px dashed #2a3a2a;padding:.5rem 0}.res .cmd{color:#7dffa0;margin:.2rem 0}.res .err{color:#ff8a80}.srcl{opacity:.85}#log pre{white-space:pre-wrap}
