@@ -322,5 +322,29 @@
 "pub": "2026-06-13T07:00:00+00:00",
 "day": "2026-06-12",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/six-illegal-aliens-sentenced-four-others-indicted-immigration-offenses",
+"title": "Six Illegal Aliens Sentenced, Four Others Indicted for Immigration Offenses",
+"desc": "The United States Attorney’s Office has announced immigration enforcement actions for the month of May in the Northern District of Ohio. These are separate cases and are not related. These cases are part of Operation Take Back America, a nationwide initiative that marshals the full resources of the ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-06-12T12:00:00+00:00",
+"day": "2026-06-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/drug-trafficking-operation-leader-will-spend-time-federal-prison-ties-sinaloa-drug",
+"title": "Drug Trafficking Operation Leader Will Spend Time in Federal Prison  Ties to Sinaloa Drug Cartel",
+"desc": "Juan Carlos Suarez-Lugo, the leader of a large-scale drug operation with ties to the Sinaloa Drug Cartel in Mexico, was sentenced to 24 months in federal prison, announced U.S. Attorney Matthew L. Harvey.&nbsp;&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-06-12T12:00:00+00:00",
+"day": "2026-06-12",
+"bf": 1
 }
 ]

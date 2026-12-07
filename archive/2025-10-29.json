@@ -262,5 +262,17 @@
 "pub": "2025-10-30T07:00:00+00:00",
 "day": "2025-10-29",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndal/pr/cartel-member-pleads-guilty-mid-trial-fentanyl-trafficking-and-money-laundering",
+"title": "Cartel Member Pleads Guilty Mid-Trial to Fentanyl Trafficking and Money Laundering Offenses",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-10-29T12:00:00+00:00",
+"day": "2025-10-29",
+"bf": 1
 }
 ]

@@ -214,5 +214,17 @@
 "pub": "2026-04-03T07:00:00+00:00",
 "day": "2026-04-02",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/major-meth-supplier-linked-mexican-cartel-sentenced-prison",
+"title": "Major Meth Supplier Linked to a Mexican Cartel Sentenced to Prison",
+"desc": "MACON, Ga. – The final of 20 defendants, a Georgia man described as the second-in-command to a Mexican national leading an illegal drug pipeline in the state, was sentenced to prison for supplying kilograms of methamphetamine and heroin resulting from a multi-agency investigation into a drug traffic",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-02T12:00:00+00:00",
+"day": "2026-04-02",
+"bf": 1
 }
 ]

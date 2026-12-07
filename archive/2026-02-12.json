@@ -262,5 +262,17 @@
 "pub": "2026-02-12T08:00:00+00:00",
 "day": "2026-02-12",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/three-adult-sinaloa-cartel-associates-charged-conspiracy-use-teen-hitmen-kill-cartel",
+"title": "Three Adult Sinaloa Cartel Associates Charged in Conspiracy to Use Teen Hitmen to Kill Cartel Target",
+"desc": "SAN DIEGO – A federal grand jury has indicted alleged Sinaloa Cartel associates Poly Antunez, Antonio Quinones and Jovanny Enriquez for directing a plot to execute a cartel target in Chula Vista in March 2024 using two teen gang members as hitmen because the 15-year-olds were thought to be too young",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-02-12T12:00:00+00:00",
+"day": "2026-02-12",
+"bf": 1
 }
 ]

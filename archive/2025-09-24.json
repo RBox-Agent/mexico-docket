@@ -334,5 +334,29 @@
 "pub": "2025-09-25T07:00:00+00:00",
 "day": "2025-09-24",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/high-ranking-members-sinaloa-cartel-charged-material-support-foreign-terrorist-0",
+"title": "High-Ranking Members of Sinaloa Cartel Charged with Material Support of a Foreign Terrorist Organization and Narcoterrorism",
+"desc": "In a superseding indictment unsealed today, high-ranking members of the Sinaloa Cartel are facing federal charges for their alleged involvement in trafficking hundreds of kilograms of methamphetamine, fentanyl, and cocaine into southern Illinois and laundering the proceeds to Mexico.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2025-09-24T12:00:00+00:00",
+"day": "2025-09-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndia/pr/sioux-city-man-tied-mexican-drug-cartel-sentenced-more-28-years-federal-prison",
+"title": "Sioux City Man Tied to Mexican Drug Cartel Sentenced to More Than 28 Years in Federal Prison",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-09-24T12:00:00+00:00",
+"day": "2025-09-24",
+"bf": 1
 }
 ]

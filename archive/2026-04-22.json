@@ -466,5 +466,29 @@
 "pub": "2026-04-23T07:00:00+00:00",
 "day": "2026-04-22",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/high-ranking-member-los-zetas-cartel-pleads-guilty-federal-drug-trafficking-conspiracy",
+"title": "High-Ranking Member of Los Zetas Cartel Pleads Guilty to Federal Drug Trafficking Conspiracy",
+"desc": "A Mexican national and high-ranking violent member of the Los Zetas cartel pleaded guilty today to federal narcotics charges.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Zetas / Noreste",
+"pub": "2026-04-22T12:00:00+00:00",
+"day": "2026-04-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/brothers-sentenced-leading-methamphetamine-and-fentanyl-distribution-network-linked",
+"title": "Brothers Sentenced for Leading Methamphetamine and Fentanyl Distribution Network Linked to Sinaloa Cartel ",
+"desc": "SAN DIEGO – Brothers Eduardo and Francisco Mendoza were sentenced in federal court to 15 years and 10 years in prison, respectively, for leading a fentanyl and methamphetamine distribution network supplied by the Sinaloa Cartel. Eduardo Mendoza was sentenced today; Francisco Mendoza was sentenced Ap",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-04-22T12:00:00+00:00",
+"day": "2026-04-22",
+"bf": 1
 }
 ]

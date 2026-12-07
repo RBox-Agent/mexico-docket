@@ -226,5 +226,41 @@
 "pub": "2025-07-25T07:00:00+00:00",
 "day": "2025-07-24",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/armed-cartel-carjacker-handed-108-month-sentence",
+"title": "Armed cartel carjacker handed 108-month sentence",
+"desc": "A 22-year-old Mexican national has been sentenced to federal prison",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-07-24T12:00:00+00:00",
+"day": "2025-07-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/laredo-narcotics-smuggler-tied-cartel-sentenced-20-years",
+"title": "Laredo narcotics smuggler tied to cartel sentenced to 20 years",
+"desc": "A 38-year-old Laredo resident has been sentenced for smuggling methamphetamine into the United States",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-07-24T12:00:00+00:00",
+"day": "2025-07-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/former-mexican-mafia-member-sentenced-15-years-federal-prison-dealing-cocaine",
+"title": "Former Mexican Mafia Member Sentenced to 15 Years in Federal Prison for Dealing Cocaine",
+"desc": "Paul Lujan, a former ranking member of the Texas Mexican Mafia, was sentenced in Midland to 180 months in federal prison for six counts of possession with intent to distribute cocaine.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2025-07-24T12:00:00+00:00",
+"day": "2025-07-24",
+"bf": 1
 }
 ]

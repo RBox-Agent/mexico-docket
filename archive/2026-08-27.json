@@ -466,5 +466,17 @@
 "pub": "2026-08-28T07:00:00+00:00",
 "day": "2026-08-27",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/two-mexican-nationals-plead-guilty-alien-smuggling-and-providing-material-support-designated",
+"title": "Two Mexican Nationals Plead Guilty to Alien Smuggling and Providing Material Support to a Designated Foreign Terrorist Organization",
+"desc": "Two Mexican nationals pleaded guilty today to multiple charges including alien smuggling and providing material support to a designated foreign terrorist organization, specifically, Cartel de Jalisco Nueva Generacion (CJNG).",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "CJNG",
+"pub": "2026-08-27T12:00:00+00:00",
+"day": "2026-08-27",
+"bf": 1
 }
 ]

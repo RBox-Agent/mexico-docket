@@ -166,5 +166,41 @@
 "pub": "2026-02-18T08:00:00+00:00",
 "day": "2026-02-18",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/atf-seizes-thousands-illegal-firearms-bound-cartels-mexico",
+"title": "ATF Seizes Thousands of Illegal Firearms Bound for Cartels in Mexico",
+"desc": "The Bureau of Alcohol, Tobacco, Firearms and Explosives (ATF) today announced that since January 20, 2025, it has seized 36,277 illegal crime guns and 2,317,999 rounds of ammunition from prohibited persons, gang members, and suppliers for transnational criminal organizations. 4,359 of these seized f",
+"src": "US DOJ",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-02-18T12:00:00+00:00",
+"day": "2026-02-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/nigerian-man-sentenced-eight-years-prison-computer-intrusion-and-theft",
+"title": "Nigerian Man Sentenced to Eight Years in Prison for Computer Intrusion and Theft",
+"desc": "BOSTON – A Nigerian national living in Mexico, who was extradited to the United States, was sentenced yesterday in federal court in Boston for his role in a scheme to break into Massachusetts tax preparation firms’ computer networks and to file fraudulent tax returns.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-02-18T12:00:00+00:00",
+"day": "2026-02-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/illegal-alien-sentenced-leadership-role-multi-state-drug-trafficking-organization",
+"title": "Illegal alien sentenced for leadership role in multi-state drug trafficking organization linked to Mexican cartels",
+"desc": "A 36-year-old Mexican national who illegally resided in Houston has been ordered to federal prison for his role in a conspiracy involving large quantities of cocaine",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-02-18T12:00:00+00:00",
+"day": "2026-02-18",
+"bf": 1
 }
 ]

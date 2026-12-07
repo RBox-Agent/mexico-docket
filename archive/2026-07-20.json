@@ -598,5 +598,29 @@
 "pub": "2026-07-21T07:00:00+00:00",
 "day": "2026-07-20",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/co-founder-sinaloa-cartel-ismael-el-mayo-zambada-garcia-sentenced-life-prison-and-ordered",
+"title": "Co-Founder of the Sinaloa Cartel, Ismael “El Mayo” Zambada Garcia Sentenced to Life in Prison and Ordered to Forfeit $15 Billion in Drug Trafficking Profits",
+"desc": "Ismael Zambada Garcia also known as El Mayo, 76, of Sinaloa, Mexico,&nbsp;was sentenced today to life in prison and ordered to pay $15 billion in forfeiture for his role as the principal leader of a continuing criminal enterprise — the Sinaloa Cartel (the Cartel), one of the most violent and powerfu",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-07-20T12:00:00+00:00",
+"day": "2026-07-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ut/pr/illegal-alien-mexico-and-two-utah-residents-charged-drug-crimes-after-law-enforcement",
+"title": "Illegal Alien from Mexico and Two Utah Residents Charged with Drug Crimes after Law Enforcement Seized Approximately 20,000 Fentanyl Pills",
+"desc": "SALT LAKE CITY , Utah – A federal grand jury in Salt Lake City returned an indictment charging an illegal alien from Sinaloa, Mexico, and two Weber County, Utah, residents with drug crimes after law enforcement located and seized a large quantity of blue M30 fentanyl pills during two separate seizur",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-20T12:00:00+00:00",
+"day": "2026-07-20",
+"bf": 1
 }
 ]

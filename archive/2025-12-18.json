@@ -382,5 +382,29 @@
 "pub": "2025-12-18T08:00:00+00:00",
 "day": "2025-12-18",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/mexican-cartel-leader-sentenced-over-11-years-prison-international-money-laundering",
+"title": "Mexican Cartel Leader Sentenced to Over 11 Years in Prison for International Money Laundering",
+"desc": "A foreign national and a leader of the Cártel de Jalisco Nueva Generación (CJNG) was sentenced today to 140 months in prison and three years of supervised release for an international money laundering offense.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "CJNG",
+"pub": "2025-12-18T12:00:00+00:00",
+"day": "2025-12-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/teen-hitmen-sinaloa-cartel-plead-guilty-murder-attempted-murder-plot-kill-cartels",
+"title": "Teen Hitmen for Sinaloa Cartel Plead Guilty to Murder, Attempted Murder in Plot to Kill Cartel’s Target",
+"desc": "SAN DIEGO – Two teenage gang members pleaded guilty in federal court today to murder and attempted murder charges, admitting they were acting as hired hitmen for the Sinaloa Cartel when they made two attempts in five hours to kill the cartel’s target. Two people were wounded and one was fatally shot",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2025-12-18T12:00:00+00:00",
+"day": "2025-12-18",
+"bf": 1
 }
 ]

@@ -934,5 +934,17 @@
 "pub": "2026-10-30T07:00:00+00:00",
 "day": "2026-10-29",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/alleged-engineer-cjng-cartels-cross-border-tunnel-indicted-providing-material-support",
+"title": "Alleged Engineer of CJNG Cartel’s Cross-Border Tunnel Indicted for Providing Material Support to Foreign Terrorist Organization",
+"desc": "SAN DIEGO – A federal grand jury returned an indictment today charging Mexican engineer Luis Manuel Hernandez Victoria with designing and constructing a sophisticated cross-border subterranean drug tunnel for the Cártel de Jalisco Nueva Generación , a Mexican syndicate which the U.S. government has ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "CJNG",
+"pub": "2026-10-29T12:00:00+00:00",
+"day": "2026-10-29",
+"bf": 1
 }
 ]

@@ -526,5 +526,17 @@
 "pub": "2026-02-26T08:00:00+00:00",
 "day": "2026-02-26",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/es/usao-sdca/pr/sinaloa-cartel-leader-charged-narcoterrorism-material-support-terrorism-and-drug",
+"title": "Líder del cártel de Sinaloa es acusado de narcoterrorismo, apoyo material al terrorismo y tráfico de drogas",
+"desc": "SAN DIEGO - Una imputación de cargos federales sustitutiva hecha pública hoy le imputa a René Arzate-García, alias “La Rana”, presunto jefe de plaza en Tijuana del Cártel de Sinaloa, los delitos de narcoterrorismo y de proporcionar apoyo material al terrorismo, en relación con el tráfico de cantidad",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-02-26T12:00:00+00:00",
+"day": "2026-02-26",
+"bf": 1
 }
 ]

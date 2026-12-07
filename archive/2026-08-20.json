@@ -730,5 +730,17 @@
 "pub": "2026-08-21T07:00:00+00:00",
 "day": "2026-08-20",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/homeland-security-task-force-ten-defendants-sentenced-south-florida-cocaine",
+"title": "Homeland Security Task Force: Ten Defendants Sentenced in South Florida Cocaine Trafficking Conspiracy",
+"desc": "Ten defendants have been sentenced to federal prison for their roles in a South Florida cocaine trafficking conspiracy that involved cocaine supplied by a Mexican drug cartel and others.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-08-20T12:00:00+00:00",
+"day": "2026-08-20",
+"bf": 1
 }
 ]

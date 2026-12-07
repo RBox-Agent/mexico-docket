@@ -190,5 +190,29 @@
 "pub": "2026-04-18T07:00:00+00:00",
 "day": "2026-04-17",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/high-level-guatemalan-cocaine-trafficker-sentenced-10-years",
+"title": "High-Level Guatemalan Cocaine Trafficker Sentenced to 10 Years",
+"desc": "SAN DIEGO – Jorge Campos-Oliva, aka “Peluda,” an extradited Guatemalan national, was sentenced today to 10 years in federal prison on charges of international cocaine distribution conspiracy. According to public documents, Campos-Oliva was identified as part of a multi-year proactive wiretap investi",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-04-17T12:00:00+00:00",
+"day": "2026-04-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/sinaloa-cartel-driver-carrying-over-two-million-lethal-doses-fentanyl-sentenced-life",
+"title": "Sinaloa Cartel driver carrying over two million lethal doses of fentanyl sentenced to life imprisonment",
+"desc": "A 51-year-old Harlingen resident has been ordered to federal prison for conspiracy to possess with intent to distribute meth and fentanyl",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-04-17T12:00:00+00:00",
+"day": "2026-04-17",
+"bf": 1
 }
 ]

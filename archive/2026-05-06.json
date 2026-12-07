@@ -634,5 +634,41 @@
 "pub": "2026-05-07T07:00:00+00:00",
 "day": "2026-05-06",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/sinaloa-cartel-member-sentenced-another-operation-sweet-silence-case",
+"title": "Sinaloa Cartel Member Sentenced in Another Operation Sweet Silence Case",
+"desc": "COLUMBUS, Ga. – A member of the Sinaloa Cartel was sentenced to prison today because of Operation Sweet Silence, a campaign targeting violent crime and drug trafficking tied to criminal organizations in the Columbus region.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-05-06T12:00:00+00:00",
+"day": "2026-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndwv/pr/illegal-mexican-national-sinaloa-cartel-connections-sentenced",
+"title": "Illegal Mexican National with Sinaloa Cartel Connections Sentenced",
+"desc": "Jose Alberto Camarena Rocha has been sentenced for his role in a drug trafficking organization that sold cocaine, heroin, and fentanyl in the Eastern Panhandle of West Virginia, announced U.S. Attorney Matthew L. Harvey.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-05-06T12:00:00+00:00",
+"day": "2026-05-06",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/recent-indictments-convictions-through-guilty-pleas-and-sentencings-homeland-security",
+"title": "Recent Indictments, Convictions through Guilty Pleas, and Sentencings in Homeland Security Task Force (HSTF) Prosecutions",
+"desc": "SAN JUAN, Puerto Rico – The United States Attorney’s Office for the District of Puerto Rico, W. Stephen Muldrow, United States Attorney, in conjunction with our partner agencies in the Homeland Security Task Force (“HSTF”) announce the following investigative and prosecutorial results for the week o",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-05-06T12:00:00+00:00",
+"day": "2026-05-06",
+"bf": 1
 }
 ]

@@ -778,5 +778,17 @@
 "pub": "2026-02-23T08:00:00+00:00",
 "day": "2026-02-23",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/sinaloa-cartel-leader-charged-massive-drug-trafficking-scheme",
+"title": "Sinaloa Cartel Leader Charged in Massive Drug Trafficking Scheme",
+"desc": "An alleged leader of the Sinaloa Cartel made his initial appearance in federal court today to face charges for leading a large-scale drug trafficking operation responsible for moving fentanyl and other narcotics into the United States.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-02-23T12:00:00+00:00",
+"day": "2026-02-23",
+"bf": 1
 }
 ]

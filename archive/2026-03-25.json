@@ -430,5 +430,29 @@
 "pub": "2026-03-26T07:00:00+00:00",
 "day": "2026-03-25",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/gun-store-owner-indicted-conspiracy-and-attempting-provide-material-support-designated",
+"title": "Gun Store Owner Indicted for Conspiracy and Attempting to Provide Material Support to Designated  Foreign Terrorist Organizations",
+"desc": "PHOENIX, Ariz. – The owner of Grips By Larry, a former federal firearms licensee (FFL) was indicted last week on charges related to providing material support to Cartel de Jalisco Nueva Generacion (“CJNG”) and Cartel de Sinaloa (“CDS”), Mexican cartels that were designated as foreign terrorist organ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "CJNG",
+"pub": "2026-03-25T12:00:00+00:00",
+"day": "2026-03-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdoh/pr/grand-jury-charges-additional-chinese-nationals-pharmaceutical-companies-drug",
+"title": "Grand Jury charges additional Chinese nationals &amp; pharmaceutical companies with drug trafficking &amp; money laundering conspiracies, attempting to provide material support to a foreign terrorist organization",
+"desc": "DAYTON, Ohio – A federal grand jury in Dayton returned charges against six Chinese nationals and two Chinese pharmaceutical companies in narcotics and money laundering conspiracies involving chemical agents used to manufacture and cut fentanyl. Three defendants are also charged with attempting to pr",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-03-25T12:00:00+00:00",
+"day": "2026-03-25",
+"bf": 1
 }
 ]

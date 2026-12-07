@@ -382,5 +382,29 @@
 "pub": "2026-02-03T08:00:00+00:00",
 "day": "2026-02-03",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/chinese-national-extradited-guatemala-face-charges-narcotics-trafficking-money-laundering",
+"title": "Chinese National Extradited from Guatemala to Face Charges of Narcotics Trafficking, Money Laundering and Material Support to Terrorism",
+"desc": "Wenshen Xu, a Chinese national, was extradited from Guatemala to the United States yesterday to face an indictment returned in the Eastern District of Virginia charging him with conspiring to import cocaine into the United States, launder money derived from drug trafficking and provide material supp",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-02-03T12:00:00+00:00",
+"day": "2026-02-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/two-men-sentenced-kidnapping-and-human-smuggling-scheme",
+"title": "Two men sentenced for kidnapping and human smuggling scheme",
+"desc": "Isaias David Jose and Tomas Mateo Gaspar were sentenced to prison for orchestrating a ransom scheme in which they held 11 undocumented immigrants captive residence and extorted their families under threats of violence and cartel retaliation.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-02-03T12:00:00+00:00",
+"day": "2026-02-03",
+"bf": 1
 }
 ]

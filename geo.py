@@ -88,7 +88,7 @@ def score_all(items, now, eff):
 V = r'asesin|matan|mataron|ejecut|ataque|atacad|amenaz|desaparec|secuestr|killed|shot|murder|threat|hallan muert|privad[oa] de la vida|homicidio'
 TOPICS = [
  ('Missing persons & fosas', r'desaparecid|fosas?\b|fosa clandestina|restos humanos|crematorio clandest|inhumaci[oó]n clandest|hallazgo de (?:cuerpos|restos)|localizan (?:cuerpos|restos)|no localizad|desaparici[oó]n|mass grave|disappeared|missing persons'),
- ('Buscadoras & search collectives', r'buscadoras?\b|buscadores\b|madres buscadoras|colectivos? de (?:b[uú]squeda|madres|familiares|desaparecid)|madres en b[uú]squeda|guerreros buscadores|solecito|rastreadoras|searching mothers|search mothers'),
+ ('Madres buscadoras & search collectives', r'buscadoras?\b|buscadores\b|madres buscadoras|colectivos? de (?:b[uú]squeda|madres|familiares|desaparecid)|madres en b[uú]squeda|guerreros buscadores|solecito|rastreadoras|searching mothers|search mothers'),
  ('Journalists & activists attacked', r'(?:periodista|comunicador|reportero|fot[oó]grafo|defensor(?:a)? (?:de derechos|ambiental|del territorio)|activista|l[ií]der (?:social|ind[ií]gena|comunitari[oa])|journalist|activist).{0,80}(?:' + V + r')|(?:' + V + r').{0,60}(?:periodista|comunicador|reportero|activista|defensor(?:a)? (?:de derechos|ambiental)|journalist|activist)'),
  ('Femicide', r'feminicid|femicid'),
  ('Extortion & kidnapping', r'extorsi|secuestr|kidnap|cobro de piso|derecho de piso|extortion'),

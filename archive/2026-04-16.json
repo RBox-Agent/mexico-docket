@@ -166,5 +166,29 @@
 "pub": "2026-04-17T07:00:00+00:00",
 "day": "2026-04-16",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/another-operation-sweet-silence-defendant-convicted-trial",
+"title": "Another Operation Sweet Silence Defendant Convicted at Trial ",
+"desc": "COLUMBUS, Ga. – Fernando Brown, also known as “Nino,” 33 of Columbus, a repeat offender, was convicted today by a federal jury of distributing methamphetamine, cocaine and marijuana while armed. A total of 30 defendants has now either been convicted at trial or pleaded guilty to drug charges resulti",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-04-16T12:00:00+00:00",
+"day": "2026-04-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/two-mexican-nationals-sentenced-working-cartels-distribute-fentanyl",
+"title": "Two Mexican Nationals Sentenced for Working with Cartels to Distribute Fentanyl",
+"desc": "Two Mexican nationals were sentenced for working with the cartel to distribute drugs around Tulsa, announced U.S. Attorney Clint Johnson.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-16T12:00:00+00:00",
+"day": "2026-04-16",
+"bf": 1
 }
 ]

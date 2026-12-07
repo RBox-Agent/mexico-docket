@@ -826,5 +826,17 @@
 "pub": "2026-06-11T07:00:00+00:00",
 "day": "2026-06-10",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/homeland-security-task-force-hstf-investigation-results-federal-charges-drug-trafficking-and",
+"title": "Homeland Security Task Force (HSTF) Investigation Results in Federal Charges of Drug Trafficking and Money Laundering Conspiracies against Prolific Methamphetamine Trafficker Tied to United Cartels",
+"desc": "A federal grand jury in the District of Columbia returned an indictment yesterday against Jaime “Jimmy” Sanchez Soriano, 45, of Mexico, a prolific drug trafficker who imported vast amounts of methamphetamine into the United States.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-06-10T12:00:00+00:00",
+"day": "2026-06-10",
+"bf": 1
 }
 ]

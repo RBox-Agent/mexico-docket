@@ -394,5 +394,17 @@
 "pub": "2026-01-22T08:00:00+00:00",
 "day": "2026-01-22",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ne/pr/mexican-national-sentenced-15-years-imprisonment-methamphetamine-charge",
+"title": "Mexican National Sentenced to 15 years’ Imprisonment for Methamphetamine Charge",
+"desc": "Alberto Ayala-Ordonez, 44, of Sinaloa, Mexico, was sentenced on January 9, 2026, in federal court in Omaha, Nebraska for conspiracy to possess with intent to distribute methamphetamine.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-01-22T12:00:00+00:00",
+"day": "2026-01-22",
+"bf": 1
 }
 ]

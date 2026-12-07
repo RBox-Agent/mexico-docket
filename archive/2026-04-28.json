@@ -730,5 +730,17 @@
 "pub": "2026-04-29T07:00:00+00:00",
 "day": "2026-04-28",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ks/pr/homeland-security-task-force-investigation-leads-seven-defendants-sentenced-prison",
+"title": "Homeland Security Task Force Investigation leads to seven defendants sentenced to prison in methamphetamine trafficking ring tied to Mexico",
+"desc": "A Homeland Security Task Force (HSTF) investigation into a drug trafficking ring connected to a Mexican drug cartel, resulted in convictions and prison sentences for defendants in the Kansas City metro area.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-28T12:00:00+00:00",
+"day": "2026-04-28",
+"bf": 1
 }
 ]

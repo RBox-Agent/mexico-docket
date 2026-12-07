@@ -262,5 +262,17 @@
 "pub": "2026-01-08T08:00:00+00:00",
 "day": "2026-01-08",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/drug-trafficker-sentenced-over-11-years-federal-prison-distributing-hundreds-kilograms",
+"title": "Drug Trafficker Sentenced to Over 11 Years in Federal Prison for Distributing Hundreds of Kilograms on Behalf of Foreign Terrorist Organization",
+"desc": "A drug trafficker was sentenced this week to more than 11 years in federal prison for distributing hundreds of kilograms of methamphetamine and other narcotics on behalf of Cártel de Jalisco Nueva Generación, a foreign terrorist and drug trafficking organization operating in Mexico and the United St",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "CJNG",
+"pub": "2026-01-08T12:00:00+00:00",
+"day": "2026-01-08",
+"bf": 1
 }
 ]

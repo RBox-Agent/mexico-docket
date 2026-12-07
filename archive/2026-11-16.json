@@ -646,5 +646,29 @@
 "pub": "2026-11-16T08:00:00+00:00",
 "day": "2026-11-16",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/es/usao-sdca/pr/presunto-capo-guatemalteco-de-la-cocaina-arrestado-en-san-diego-en-un-caso-del-grupo",
+"title": "Presunto capo guatemalteco de la cocaína arrestado en San Diego en un caso del Grupo de Trabajo de Seguridad Nacional; autoridades federales anuncian dos recompensas de 10 millones de dólares",
+"desc": "SAN DIEGO – Axel Bladimir Montejo Sáenz, alias “Mosh”, alias “Kraken”, presunto capo guatemalteco del narcotráfico acusado de dirigir una operación masiva de tráfico de cocaína como líder de una organización criminal transnacional vinculada a cárteles narcoterroristas, fue arrestado en San Diego por",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-11-16T12:00:00+00:00",
+"day": "2026-11-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/alleged-guatemalan-cocaine-kingpin-arrested-san-diego-homeland-security-task-force",
+"title": "Alleged Guatemalan Cocaine Kingpin Arrested in San Diego in Homeland Security Task Force Case; Feds Announce Two $10 Million Rewards",
+"desc": "SAN DIEGO – Alleged Guatemalan drug kingpin Axel Bladimir Montejo Saenz, aka “Mosh,” aka “Kraken,” who is accused of running a massive cocaine trafficking operation as a leader of a transnational criminal organization with ties to narcoterrorist cartels has been arrested in San Diego by members of t",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-11-16T12:00:00+00:00",
+"day": "2026-11-16",
+"bf": 1
 }
 ]

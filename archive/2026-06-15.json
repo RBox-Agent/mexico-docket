@@ -358,5 +358,17 @@
 "pub": "2026-06-16T07:00:00+00:00",
 "day": "2026-06-15",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/mexican-citizen-sentenced-role-prolific-human-smuggling-organization-moved-aliens-central",
+"title": "Mexican Citizen Sentenced for Role in Prolific Human Smuggling Organization that Moved Aliens from Central Asia, Africa, and the Middle East",
+"desc": "A Mexican national extradited from Mexico was sentenced today to 87 months prison for his role in a smuggling organization that operated for several years at the U.S.-Mexico border.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-06-15T12:00:00+00:00",
+"day": "2026-06-15",
+"bf": 1
 }
 ]

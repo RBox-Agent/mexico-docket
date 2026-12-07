@@ -394,5 +394,29 @@
 "pub": "2026-03-25T07:00:00+00:00",
 "day": "2026-03-24",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/federal-whistleblower-program-hold-corporations-accountable-fraud-material-support",
+"title": "Federal Whistleblower Program to Hold Corporations Accountable for Fraud, Material Support of Cartels, and Criminal Aliens",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "alleged",
+"x": "Other / unspecified cartel",
+"pub": "2026-03-24T12:00:00+00:00",
+"day": "2026-03-24",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/sinaloa-cartel-member-sentenced-distributing-methamphetamine",
+"title": "Sinaloa Cartel Member Sentenced for Distributing Methamphetamine",
+"desc": "MACON, Ga. – A Mexican national and member of the Sinaloa Cartel, who was involved in a major methamphetamine and cocaine distribution organization out of Monroe, Georgia, and discussed his frustration with no longer receiving “busloads” of illegal drugs and preparing for a visit by the son of Sinal",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-03-24T12:00:00+00:00",
+"day": "2026-03-24",
+"bf": 1
 }
 ]

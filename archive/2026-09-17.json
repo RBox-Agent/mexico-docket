@@ -502,5 +502,17 @@
 "pub": "2026-09-18T07:00:00+00:00",
 "day": "2026-09-17",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/high-ranking-sinaloa-cartel-member-pleads-guilty-importing-thousands-kilograms-cocaine",
+"title": "High-Ranking Sinaloa Cartel Member Pleads Guilty to Importing Thousands of Kilograms of Cocaine, Laundering Millions of Dollars for Cartel in Homeland Security Task Force Investigation",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-09-17T12:00:00+00:00",
+"day": "2026-09-17",
+"bf": 1
 }
 ]

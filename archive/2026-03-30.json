@@ -322,5 +322,17 @@
 "pub": "2026-03-31T07:00:00+00:00",
 "day": "2026-03-30",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/12-previously-removed-aliens-charged-illegal-re-entry-us",
+"title": "12 Previously Removed Aliens Charged with Illegal Re-entry into the U.S.",
+"desc": "Federal grand juries returned indictments charging 12 individuals from Honduras, Guatemala and Mexico with violating immigration laws. These cases are part of Operation Take Back America, a nationwide initiative that marshals the full resources of the Department of Justice to repel the invasion of i",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-03-30T12:00:00+00:00",
+"day": "2026-03-30",
+"bf": 1
 }
 ]

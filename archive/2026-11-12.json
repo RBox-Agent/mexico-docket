@@ -286,5 +286,17 @@
 "pub": "2026-11-12T08:00:00+00:00",
 "day": "2026-11-12",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/mexican-drug-trafficker-pleads-guilty-using-minors-aircraft-smuggle-drugs-united",
+"title": "Mexican Drug Trafficker Pleads Guilty Using Minors, Aircraft to Smuggle Drugs into the United States",
+"desc": "SAN DIEGO – Marco Antonio Lopez-Guerrero, who was previously extradited from Mexico to the United States, pleaded guilty in federal court today following a Homeland Security Task Force investigation to charges of conspiring to import methamphetamine.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-11-12T12:00:00+00:00",
+"day": "2026-11-12",
+"bf": 1
 }
 ]

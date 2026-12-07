@@ -550,5 +550,29 @@
 "pub": "2026-04-30T07:00:00+00:00",
 "day": "2026-04-29",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/illegal-alien-who-led-massive-international-drug-and-firearms-trafficking-ring-behind",
+"title": "Illegal Alien Who Led Massive International Drug and Firearms Trafficking Ring from Behind Bars Sentenced to Federal Prison with 14 Others",
+"desc": "Servando Corona Penaloza, who is a Mexican illegal alien and Georgia state prison inmate, was sentenced to 25 years in federal prison for orchestrating the sale of more than 1,000 kilograms of methamphetamine and fentanyl and the purchase of over 200 military-style firearms that were transported to ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-29T12:00:00+00:00",
+"day": "2026-04-29",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdny/pr/governor-sinaloa-and-nine-other-current-and-former-mexican-officials-charged-drug",
+"title": "Governor Of Sinaloa And Nine Other Current And Former Mexican Officials Charged With Drug Trafficking And Weapons Offenses",
+"desc": "United States Attorney for the Southern District of New York, Jay Clayton, and Administrator of the U.S. Drug Enforcement Administration (“DEA”), Terrance C. Cole, announced today the unsealing of an indictment charging RUBEN ROCHA MOYA,&nbsp;ENRIQUE INZUNZA CAZAREZ, ENRIQUE DIAZ VEGA, DAMASO CASTRO",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-29T12:00:00+00:00",
+"day": "2026-04-29",
+"bf": 1
 }
 ]

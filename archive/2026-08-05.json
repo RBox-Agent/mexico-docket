@@ -586,5 +586,29 @@
 "pub": "2026-08-06T07:00:00+00:00",
 "day": "2026-08-05",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/new-charges-and-rewards-announced-capture-andor-conviction-senior-leaders-notorious-mexican",
+"title": "New Charges and Rewards Announced for the Capture and/or Conviction of  Senior Leaders of Notorious Mexican Cartel",
+"desc": "Today the Department of Justice, in coordination with the Drug Enforcement Administration (DEA), Federal Bureau of Investigation (FBI), U.S. Immigration and Customs Enforcement Homeland Security Investigations (HSI),&nbsp;Internal Revenue Service Criminal Investigation (IRS-CI), U.S. Customs and Bor",
+"src": "US DOJ",
+"lane": "fed",
+"st": "investigated",
+"x": "Other / unspecified cartel",
+"pub": "2026-08-05T12:00:00+00:00",
+"day": "2026-08-05",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/belarusian-leader-international-ransomware-scheme-known-ransom-cartel-sentenced-16",
+"title": "Belarusian leader of international ransomware scheme known as “Ransom Cartel” sentenced to 16 years in prison",
+"desc": "Belarusian national Maksim Silnikau, 40, the creator and administrator of the Ransom Cartel ransomware strain, was sentenced to 16 years in prison.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-08-05T12:00:00+00:00",
+"day": "2026-08-05",
+"bf": 1
 }
 ]

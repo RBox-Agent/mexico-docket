@@ -610,5 +610,29 @@
 "pub": "2026-06-26T07:00:00+00:00",
 "day": "2026-06-25",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ks/pr/homeland-security-task-force-investigation-leads-prison-sentence-member-kansas-city-drug",
+"title": "Homeland Security Task Force investigation leads to prison sentence for member of Kansas City drug trafficking ring tied to Mexico ",
+"desc": "A Kansas man was sentenced to 167 months in prison for his role in a transnational drug trafficking organization with ties to a Mexican cartel. The sentence follows a Homeland Security Task Force (HSTF) investigation which has so far led to convictions of approximately a dozen defendants.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-06-25T12:00:00+00:00",
+"day": "2026-06-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/homeland-security-task-force-effort-delivers-alleged-cartel-drug-trafficker-us-custody",
+"title": "Homeland Security Task Force effort delivers alleged cartel drug trafficker into US custody ",
+"desc": "A 46-year-old Mexican national is set to appear in U.S. federal court for significant drug trafficking offenses",
+"src": "US DOJ",
+"lane": "fed",
+"st": "alleged",
+"x": "Other / unspecified cartel",
+"pub": "2026-06-25T12:00:00+00:00",
+"day": "2026-06-25",
+"bf": 1
 }
 ]

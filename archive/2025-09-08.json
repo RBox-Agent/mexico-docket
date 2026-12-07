@@ -574,5 +574,29 @@
 "pub": "2025-09-09T07:00:00+00:00",
 "day": "2025-09-08",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/high-ranking-member-violent-mexican-drug-cartel-sentenced-drug-trafficking-conspiracy-charge",
+"title": "High-Ranking Member of Violent Mexican Drug Cartel Sentenced on Drug Trafficking Conspiracy Charge",
+"desc": "A Mexican national and high-ranking, violent member of the Los Zetas cartel was sentenced today to over 31 years in prison for conspiring to manufacture and distribute large quantities of cocaine and marijuana. He was also ordered to pay $26.5 million in forefeiture.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Zetas / Noreste",
+"pub": "2025-09-08T12:00:00+00:00",
+"day": "2025-09-08",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/lieutenant-sinaloa-and-beltran-leyva-cartels-detained-atlanta-after-years-hiding",
+"title": "Lieutenant in Sinaloa and Beltran-Leyva Cartels Detained in Atlanta After Years of Hiding in Mexico",
+"desc": "Roberto Lopez, a/k/a Shrek, a/k/a NWA, was arraigned and detained in federal court on Friday following his transfer from Mexico to face federal charges of cocaine importation and distribution and money laundering. Lopez, who was hiding in Mexico for more than a decade before his capture, allegedly s",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2025-09-08T12:00:00+00:00",
+"day": "2025-09-08",
+"bf": 1
 }
 ]

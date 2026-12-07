@@ -274,5 +274,29 @@
 "pub": "2026-05-23T07:00:00+00:00",
 "day": "2026-05-22",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/members-transnational-money-laundering-organization-charged-laundering-cartel-funds",
+"title": "Members of Transnational Money Laundering Organization Charged with Laundering Cartel Funds",
+"desc": "An indictment returned in the Eastern District of Virginia was unsealed yesterday charging Ruhuan Zhen and Hongce Wu, both Chinese nationals, with conspiracy to commit money laundering in connection with transnational criminal organizations, including the Sinaloa Cartel and the Cartel de Jalisco Nue",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-05-22T12:00:00+00:00",
+"day": "2026-05-22",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/philippines-national-arrested-federal-criminal-complaint-charging-him-importing",
+"title": "Philippines National Arrested on Federal Criminal Complaint Charging Him with Importing Quarter Ton of Cocaine from Ecuador ",
+"desc": "A Philippines man has been arrested on a federal criminal complaint charging him with smuggling 227 kilograms (500 pounds) of cocaine on an oil tanker inbound from Ecuador to El Segundo, narcotics that were intended to be delivered to a Mexican drug cartel, the Justice Department announced today.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-05-22T12:00:00+00:00",
+"day": "2026-05-22",
+"bf": 1
 }
 ]

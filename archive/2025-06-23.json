@@ -202,5 +202,17 @@
 "pub": "2025-06-24T07:00:00+00:00",
 "day": "2025-06-23",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/alleged-sinaloa-cartel-drug-trafficker-extradited-colombia",
+"title": "Alleged Sinaloa Cartel Drug Trafficker Extradited from Colombia",
+"desc": "SAN DIEGO – Alleged Sinaloa Cartel cell leader Brian Donaciano Olguin-Verdugo, aka Pitt, who is believed responsible for trafficking large amounts of cocaine into the United States from Mexico, appeared in federal court today following his extradition from Colombia.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2025-06-23T12:00:00+00:00",
+"day": "2025-06-23",
+"bf": 1
 }
 ]

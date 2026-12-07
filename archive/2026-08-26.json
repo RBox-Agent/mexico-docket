@@ -874,5 +874,29 @@
 "pub": "2026-08-27T07:00:00+00:00",
 "day": "2026-08-26",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/cartel-commanders-charged-international-cocaine-and-methamphetamine-trafficking-conspiracy",
+"title": "Cartel Commanders Charged with International Cocaine and Methamphetamine Trafficking Conspiracy and Firearm Offenses",
+"desc": "A federal grand jury in the District of Columbia returned an indictment today charging Ramon Alvarez Ayala, 44, and Rafael Alvarez Ayala, 42, both Mexican nationals, with conspiracy to distribute cocaine and methamphetamine for importation into the United States and possessing a firearm, including a",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-08-26T12:00:00+00:00",
+"day": "2026-08-26",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/convictions-through-guilty-pleas-and-sentencings-homeland-security-task-force-hstf-7",
+"title": "Convictions through Guilty Pleas and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (August 17 through August 21, 2026)",
+"desc": "SAN JUAN, Puerto Rico – The United States Attorney’s Office for the District of Puerto Rico, Héctor Ramírez-Carbó, Acting United States Attorney, in conjunction with our partner agencies in the Homeland Security Task Force (“HSTF”) announce the following prosecutorial results for the week of August ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-08-26T12:00:00+00:00",
+"day": "2026-08-26",
+"bf": 1
 }
 ]

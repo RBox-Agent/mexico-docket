@@ -166,5 +166,29 @@
 "pub": "2025-06-21T07:00:00+00:00",
 "day": "2025-06-20",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/co-founder-los-cuinis-drug-cartel-sentenced-30-years-prison-high-ranking-cartel-de-jalisco",
+"title": "Co-Founder of Los Cuinis Drug Cartel Sentenced to 30 Years in Prison; High-Ranking Cartel de Jalisco Nueva Generación (CJNG) Operative Pleads Guilty",
+"desc": "Today, a Mexican national and the co-founder of the armed, violent, and prolific Los Cuinis drug cartel was sentenced to 30 years in prison for his role in a major drug trafficking conspiracy.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "CJNG",
+"pub": "2025-06-20T12:00:00+00:00",
+"day": "2025-06-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/high-ranking-member-violent-mexican-drug-cartel-sentenced-35-years-prison-his-role",
+"title": "High-Ranking Member of Violent Mexican Drug Cartel Sentenced to 35 Years in Prison for His Role in an International Drug Trafficking Conspiracy",
+"desc": "A Mexican national and violent member of Los Zetas cartel was sentenced today to 35 years in prison and ordered to forfeit $792 million for conspiring to manufacture and distribute large quantities of cocaine and marijuana knowing that the drugs would be unlawfully imported into the United States.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Zetas / Noreste",
+"pub": "2025-06-20T12:00:00+00:00",
+"day": "2025-06-20",
+"bf": 1
 }
 ]

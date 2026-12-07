@@ -250,5 +250,17 @@
 "pub": "2025-08-05T07:00:00+00:00",
 "day": "2025-08-04",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edca/pr/mexican-national-sentenced-over-3-years-prison-possessing-200000-fentanyl-pills-intent",
+"title": "Mexican National Sentenced to Over 3 Years in Prison for Possessing 200,000 Fentanyl Pills with Intent to Distribute",
+"desc": "Miguel Obed Romero Reyes, 26, of Sinaloa, Mexico, was sentenced today to three years and five months in prison for trafficking large amounts of fentanyl",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-08-04T12:00:00+00:00",
+"day": "2025-08-04",
+"bf": 1
 }
 ]

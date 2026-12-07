@@ -274,5 +274,41 @@
 "pub": "2026-04-21T07:00:00+00:00",
 "day": "2026-04-20",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/senior-executive-sentenced-12-years-prison-leading-money-laundering-operation",
+"title": "Senior Executive Sentenced to 12 Years in Prison for Leading a Money Laundering Operation for Transnational Criminal Organizations",
+"desc": "Alain Bibliowicz Mitrani, a resident of Miami, Florida and a citizen of France and Colombia, was sentenced today by&nbsp;United States District Judge Carol Bagley Amon in federal court in Brooklyn to 12 years in prison for his role&nbsp;in a sprawling money laundering and fraud operation.&nbsp; The ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-20T12:00:00+00:00",
+"day": "2026-04-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/op-sweet-silence-ends-zohannon-gang-seizes-guns-and-drugs-columbus",
+"title": "Op Sweet Silence Ends Zohannon Gang, Seizes Guns and Drugs in Columbus",
+"desc": "COLUMBUS, Ga. – Federal authorities and law enforcement today announced the sweeping takedown of the Zohannon Gang and its associates in Columbus, the result of Operation Sweet Silence, a campaign targeting violent crime and drug trafficking tied to criminal organizations, including Mexican cartels,",
+"src": "US DOJ",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-20T12:00:00+00:00",
+"day": "2026-04-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sc/pr/rock-hill-cartel-connected-kingpin-sentenced-25-years-federal-prison-trafficking",
+"title": "Rock Hill Cartel-Connected Kingpin Sentenced to 25 Years in Federal Prison for Trafficking Hundreds of Kilograms of Fentanyl, Cocaine",
+"desc": "COLUMBIA, S.C. &nbsp;— Timothy Markee Gayton, 34, of Rock Hill, has been sentenced to 25 years in federal prison for his role in two drug trafficking schemes.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-20T12:00:00+00:00",
+"day": "2026-04-20",
+"bf": 1
 }
 ]

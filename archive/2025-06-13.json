@@ -46,5 +46,17 @@
 "pub": "2025-06-14T07:00:00+00:00",
 "day": "2025-06-13",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/cartel-enforcer-sentenced-28-years-drug-trafficking-and-violence",
+"title": "Cartel Enforcer Sentenced to 28 Years for Drug Trafficking and Violence",
+"desc": "SAN DIEGO – Edgar Herrera Pardo, aka Caiman, an admitted violent cartel enforcer who ordered the killing of a Tijuana police officer, was sentenced in federal court today to 28 years in prison for trafficking large quantities of methamphetamine and heroin into the United States.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-06-13T12:00:00+00:00",
+"day": "2025-06-13",
+"bf": 1
 }
 ]

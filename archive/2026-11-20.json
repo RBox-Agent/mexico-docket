@@ -574,5 +574,17 @@
 "pub": "2026-11-20T08:00:00+00:00",
 "day": "2026-11-20",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ks/pr/drug-trafficker-sentenced-120-months-prison-after-hstf-investigation",
+"title": "Drug trafficker tied to Mexican Cartel sentenced to 10 years in prison following a Homeland Task Force investigation",
+"desc": "A Homeland Security Task Force (HSTF) investigation into a drug trafficking ring tied to a Mexican cartel led federal agents to seize nearly 5,000 grams of methamphetamine at stash houses in Kansas and Missouri.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-11-20T12:00:00+00:00",
+"day": "2026-11-20",
+"bf": 1
 }
 ]

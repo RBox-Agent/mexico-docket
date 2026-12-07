@@ -850,5 +850,29 @@
 "pub": "2026-09-10T07:00:00+00:00",
 "day": "2026-09-09",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/man-sentenced-20-years-imprisonment-supervisory-role-methamphetamine-trafficking",
+"title": "Man Sentenced to 20 Years’ Imprisonment for Supervisory Role in Methamphetamine Trafficking Conspiracy Linked to Sureños and Sinaloa Cartel",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-09-09T12:00:00+00:00",
+"day": "2026-09-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/lieutenant-sinaloa-and-beltran-leyva-cartels-sentenced-federal-prison",
+"title": "Lieutenant in Sinaloa and Beltran-Leyva Cartels Sentenced to Federal Prison",
+"desc": "Roberto Lopez, a/k/a Shrek, a/k/a NWA, was sentenced to nearly two decades in federal prison following his convictions for cocaine trafficking and money laundering. Lopez, who was hiding in Mexico for more than a decade before his capture and expulsion to the United States, smuggled weapons to Mexic",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-09-09T12:00:00+00:00",
+"day": "2026-09-09",
+"bf": 1
 }
 ]

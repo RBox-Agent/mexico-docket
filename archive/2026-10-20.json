@@ -1174,5 +1174,29 @@
 "pub": "2026-10-21T07:00:00+00:00",
 "day": "2026-10-20",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/sinaloa-cartel-drug-transporter-pleads-guilty-international-drug-trafficking",
+"title": "Sinaloa Cartel Drug Transporter Pleads Guilty to International Drug Trafficking",
+"desc": "Juan Hernandez Ochoa, 51, of Mexico, pleaded guilty today to conspiracy to distribute methamphetamine and marijuana for unlawful importation into the United States.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-10-20T12:00:00+00:00",
+"day": "2026-10-20",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-id/pr/illegal-alien-and-drug-trafficker-sentenced-30-years-prison",
+"title": "Illegal Alien and Drug Trafficker sentenced to 30 years prison following a Homeland Security Task Force Initiative",
+"desc": "Leonel Burgos-Chavez, 43, of Sinaloa, Mexico, was sentenced to 360 months in federal prison for distributing methamphetamine and fentanyl, U.S. Attorney John C. Shirts announced today.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-10-20T12:00:00+00:00",
+"day": "2026-10-20",
+"bf": 1
 }
 ]

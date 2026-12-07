@@ -394,5 +394,17 @@
 "pub": "2026-06-05T07:00:00+00:00",
 "day": "2026-06-04",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/homeland-security-task-force-investigation-leads-sentencing-illegal-alien-mexico",
+"title": "Homeland Security Task Force Investigation Leads to the Sentencing of Illegal Alien from Mexico Operating as Local Leader of Drug Trafficking Organization with Ties to CJNG Cartel",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "CJNG",
+"pub": "2026-06-04T12:00:00+00:00",
+"day": "2026-06-04",
+"bf": 1
 }
 ]

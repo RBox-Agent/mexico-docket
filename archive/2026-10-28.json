@@ -910,5 +910,17 @@
 "pub": "2026-10-29T04:00:00+00:00",
 "day": "2026-10-28",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nj/pr/illegal-alien-associated-mexican-cartel-pleads-guilty-drug-trafficking-conspiracy",
+"title": "Illegal Alien Associated with Mexican Cartel Pleads Guilty to Drug Trafficking Conspiracy",
+"desc": "A Mexican national admitted to a cocaine trafficking conspiracy.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-10-28T12:00:00+00:00",
+"day": "2026-10-28",
+"bf": 1
 }
 ]

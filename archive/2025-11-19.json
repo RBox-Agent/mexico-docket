@@ -418,5 +418,29 @@
 "pub": "2025-11-19T08:00:00+00:00",
 "day": "2025-11-19",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/sinaloa-cartel-senior-lieutenant-pleads-guilty",
+"title": "Sinaloa Cartel Senior Lieutenant Pleads Guilty",
+"desc": "Phoenix, Ariz. – Jose Guadalupe Tapia-Quintero, 54, of San Francisco de Tacuichamona, Sinaloa, Mexico pleaded guilty on November 17, 2025 for Conspiracy to Distribute Methamphetamine with Intent to Import into the United States&nbsp;and Conspiracy to Commit Concealment Money Laundering. Sentencing i",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2025-11-19T12:00:00+00:00",
+"day": "2025-11-19",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/drug-trafficker-zhi-dong-zhang-aka-brother-wang-returned-mexico-face-international",
+"title": "Drug Trafficker Zhi Dong Zhang, A.K.A. “Brother Wang,” Returned from Mexico to Face International Narcotics and Money Laundering Charges in New York and Georgia",
+"desc": "22-cr-294_nd_ga_superseding_indictment.pdf BROOKLYN, NY – Zhi Dong Zhang, also known as “GG,” “Kun Li Hernandez,” “Chang Li Gong Sun” and “Memo,” “Brother Wang,” “BW,” “Pancho,” “HeHe,” “HaHa,” “Chino,” and “Summor Ownor,” was arraigned today before United States Magistrate Judge Clay H. Kaminsky at",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2025-11-19T12:00:00+00:00",
+"day": "2025-11-19",
+"bf": 1
 }
 ]

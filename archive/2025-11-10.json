@@ -250,5 +250,17 @@
 "pub": "2025-11-10T08:00:00+00:00",
 "day": "2025-11-10",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wy/pr/wyoming-citizen-and-load-coordinator-sinaloa-cartel-sentenced-drug-trafficking",
+"title": "Wyoming citizen and load coordinator for Sinaloa Cartel sentenced for drug trafficking",
+"desc": "U.S. Attorney Darin Smith announced that Gabriel Seth Rodgers, 26, who had been residing in Culiacan, Sinaloa, Mexico, was sentenced to 30 years’ imprisonment with 10 years of supervised release to follow for charges related to the distribution of methamphetamine, fentanyl, and cocaine.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2025-11-10T12:00:00+00:00",
+"day": "2025-11-10",
+"bf": 1
 }
 ]

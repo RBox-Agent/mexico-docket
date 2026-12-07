@@ -262,5 +262,17 @@
 "pub": "2025-07-31T07:00:00+00:00",
 "day": "2025-07-30",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edva/pr/bulgarian-arms-trafficker-and-three-others-indicted-conspiring-supply-military-grade",
+"title": "Bulgarian arms trafficker and three others indicted for conspiring to supply military-grade weaponry to Mexican drug cartels",
+"desc": "A Bulgarian arms trafficker and three other foreign nationals have been indicted for conspiring to supply military-grade weaponry to Mexican drug cartels.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2025-07-30T12:00:00+00:00",
+"day": "2025-07-30",
+"bf": 1
 }
 ]

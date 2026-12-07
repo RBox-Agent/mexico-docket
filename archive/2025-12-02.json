@@ -274,5 +274,29 @@
 "pub": "2025-12-02T08:00:00+00:00",
 "day": "2025-12-02",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/joaquin-guzman-lopez-son-el-chapo-and-leader-sinaloa-cartel-pleads-guilty-federal-drug",
+"title": "Joaquin Guzman Lopez — Son of ‘El Chapo’ and a Leader of Sinaloa Cartel — Pleads Guilty to Federal Drug Charges in Chicago",
+"desc": "Joaquin Guzman Lopez, who succeeded his father, Joaquin Guzman Loera, also known as “El Chapo,” as one of the leaders of the Sinaloa Cartel in Mexico, pleaded guilty yesterday to federal drug charges.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2025-12-02T12:00:00+00:00",
+"day": "2025-12-02",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/joaquin-guzman-lopez-son-el-chapo-and-head-sinaloa-cartel-pleads-guilty-federal-drug",
+"title": "Joaquin Guzman Lopez—Son of “El Chapo” and a Head of Sinaloa Cartel—Pleads Guilty to Federal Drug Charges in Chicago",
+"desc": "\"Joaquin Guzman Lopez’s guilty plea is the latest step in our efforts to bring to justice drug lords and other dangerous criminals,\" said U.S. Attorney Andrew S. Boutros.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2025-12-02T12:00:00+00:00",
+"day": "2025-12-02",
+"bf": 1
 }
 ]

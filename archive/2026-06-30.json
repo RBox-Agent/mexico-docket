@@ -538,5 +538,29 @@
 "pub": "2026-07-01T07:00:00+00:00",
 "day": "2026-06-30",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/chinese-national-pleads-guilty-narcotics-trafficking-money-laundering-and-material-support",
+"title": "Chinese National Pleads Guilty to Narcotics Trafficking, Money Laundering, and Material Support to Terrorism in Homeland Security Task Force Investigation",
+"desc": "A Honduras-based Chinese national extradited from Guatemala pleaded guilty today to conspiring to import cocaine into the United States, conspiring to launder money derived from drug trafficking, and to providing material support to a designated Foreign Terrorist Organization, specifically the Cárte",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-06-30T12:00:00+00:00",
+"day": "2026-06-30",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/human-smuggler-who-assaulted-aliens-sentenced-72-months-prison",
+"title": "Human Smuggler Who Assaulted Aliens  Sentenced to 72 Months in Prison",
+"desc": "TUCSON, Ariz. – Miguel Martinez-Meraz, 56, of Rancho San Felipe, Jalisco, Mexico, was sentenced last week by United States Chief District Judge Jennifer G. Zipps to 72 months in prison. Martinez-Meraz previously pleaded guilty to Transportation of an Illegal Alien for Profit and Reentry of a Removed",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-06-30T12:00:00+00:00",
+"day": "2026-06-30",
+"bf": 1
 }
 ]

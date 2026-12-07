@@ -646,5 +646,29 @@
 "pub": "2026-07-08T07:00:00+00:00",
 "day": "2026-07-07",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/alleged-leader-violent-wing-sinaloa-cartel-charged-narcoterrorism-material-support",
+"title": "Alleged Leader of a Violent Wing of the Sinaloa Cartel Charged with Narcoterrorism, Material Support of Terrorism and Drug Trafficking",
+"desc": "SAN DIEGO – An indictment unsealed today charges Carlos Paez Pereda, aka “Carlitos,” aka “Carlitos Rugrats,” alleged high-ranking lieutenant and leader of a violent wing of the Sinaloa Cartel called “Los Rugrats,” with Narcoterrorism and Material Support of Terrorism in connection with trafficking m",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-07-07T12:00:00+00:00",
+"day": "2026-07-07",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/hstf-investigation-leads-lengthy-prison-sentence-illegal-alien-mexico-who-trafficked",
+"title": "HSTF Investigation Leads to Lengthy Prison Sentence for Illegal Alien from Mexico Who Trafficked Methamphetamine Supplied by the Sinaloa Cartel",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "investigated",
+"x": "Sinaloa Cartel",
+"pub": "2026-07-07T12:00:00+00:00",
+"day": "2026-07-07",
+"bf": 1
 }
 ]

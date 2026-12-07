@@ -358,5 +358,17 @@
 "pub": "2026-02-25T08:00:00+00:00",
 "day": "2026-02-25",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/north-carolina-family-members-plead-guilty-trafficking-firearms-mexican-cartel",
+"title": "North Carolina Family Members Plead Guilty to Trafficking Firearms to Mexican Cartel ",
+"desc": "A North Carolina man and his two sons pleaded guilty in a federal court in Del Rio to conspiring to traffic firearms to the Sinaloa Cartel",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-02-25T12:00:00+00:00",
+"day": "2026-02-25",
+"bf": 1
 }
 ]

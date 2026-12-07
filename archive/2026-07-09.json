@@ -466,5 +466,29 @@
 "pub": "2026-07-10T07:00:00+00:00",
 "day": "2026-07-09",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/two-georgians-guilty-athens-fentanyl-meth-ring-linked-cartel",
+"title": "Two Georgians Guilty in Athens Fentanyl, Meth Ring Linked to Cartel",
+"desc": "ATHENS, Ga. – A federal jury convicted two Georgia residents for their roles in an armed drug trafficking network linked to a cartel that distributed fentanyl, methamphetamine, and other controlled substances throughout the Athens community, with the Homeland Security Task Force investigation led by",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-09T12:00:00+00:00",
+"day": "2026-07-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wy/pr/media-advisory-0",
+"title": "MEDIA ADVISORY",
+"desc": "Law enforcement leaders and the U.S. Attorney's Office are joining forces to disrupt drug trafficking, reduce substance abuse, and hold offenders accountable. Hear the latest data and trends on Wyoming's drug landscape, the growing threat posed by cartels and traffickers, and the coordinated efforts",
+"src": "US DOJ",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-09T12:00:00+00:00",
+"day": "2026-07-09",
+"bf": 1
 }
 ]

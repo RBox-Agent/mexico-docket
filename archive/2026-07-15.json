@@ -1198,5 +1198,29 @@
 "pub": "2026-07-16T07:00:00+00:00",
 "day": "2026-07-15",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ednc/pr/cartel-partner-gets-30-year-federal-sentence-guns-and-meth",
+"title": "Cartel Partner Gets 30 Year Federal Sentence for Guns and Meth ",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-15T12:00:00+00:00",
+"day": "2026-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/human-smuggler-cartel-ties-sentenced-trafficking-fentanyl-laced-xylazine-part-homeland",
+"title": "Human smuggler with cartel ties sentenced for trafficking fentanyl laced with xylazine as part of Homeland Security Task Force investigation",
+"desc": "A 24-year-old Laredo man has been ordered to federal prison for conspiracy to possess with intent to distribute fentanyl.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-15T12:00:00+00:00",
+"day": "2026-07-15",
+"bf": 1
 }
 ]

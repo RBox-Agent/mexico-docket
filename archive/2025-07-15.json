@@ -250,5 +250,29 @@
 "pub": "2025-07-16T07:00:00+00:00",
 "day": "2025-07-15",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/pakistani-leader-international-alien-smuggling-organization-extradited-mexico",
+"title": "Pakistani Leader of International Alien Smuggling Organization Extradited from Mexico",
+"desc": "A Pakistani man made his initial appearance in court in Tucson, Arizona, today after being extradited from Mexico to face charges relating to his role in leading an international alien smuggling organization.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2025-07-15T12:00:00+00:00",
+"day": "2025-07-15",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-nm/pr/dropout-white-supremacist-gang-sentenced-drug-and-firearms-trafficking",
+"title": "Dropout of White Supremacist Gang Sentenced for Drug and Firearms Trafficking",
+"desc": "James Casady Cangro , a key figure in a Sinaloa Cartel-linked drug and firearms trafficking ring tied to white supremacist gangs, was sentenced to 11 years in prison for his role in distributing fentanyl, methamphetamine, and illegal firearms in Albuquerque.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2025-07-15T12:00:00+00:00",
+"day": "2025-07-15",
+"bf": 1
 }
 ]

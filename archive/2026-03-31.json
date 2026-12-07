@@ -382,5 +382,17 @@
 "pub": "2026-04-01T07:00:00+00:00",
 "day": "2026-03-31",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/two-illegal-aliens-arrested-more-100-pounds-methamphetamine",
+"title": "Two Illegal Aliens Arrested with More than 100 Pounds of Methamphetamine",
+"desc": "Two illegal aliens were arrested and charged with conspiring with a cartel to distribute more than 100 pounds of methamphetamine in the Northern District of Oklahoma.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-03-31T12:00:00+00:00",
+"day": "2026-03-31",
+"bf": 1
 }
 ]

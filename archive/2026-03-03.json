@@ -358,5 +358,29 @@
 "pub": "2026-03-03T08:00:00+00:00",
 "day": "2026-03-03",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/alleged-boss-violent-sinaloa-cartel-indicted-chicago-drug-firearm-and-material-support",
+"title": "Alleged Boss of Violent Sinaloa Cartel Indicted in Chicago on Drug, Firearm, and Material Support of Terrorism Charges",
+"desc": "“The indictment of El Chuta should leave no doubt that this Administration is going to aggressively pursue transnational criminal organizations,” said U.S. Attorney Andrew S. Boutros.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-03-03T12:00:00+00:00",
+"day": "2026-03-03",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/alleged-boss-violent-sinaloa-cartel-indicted-drug-firearm-and-material-support",
+"title": "Alleged Boss of Violent Sinaloa Cartel Indicted on Drug, Firearm and Material Support of Terrorism Charges",
+"desc": "CHICAGO — A federal grand jury in Chicago has indicted an alleged boss of the violent Sinaloa Cartel in Mexico on drug, firearm, and material support of terrorism charges. JESUS OMAR IBARRA FELIX led an armed security group known as the Las Fuerzas Especiales de Chuta (FECH), which engaged in armed ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-03-03T12:00:00+00:00",
+"day": "2026-03-03",
+"bf": 1
 }
 ]

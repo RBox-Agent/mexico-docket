@@ -358,5 +358,29 @@
 "pub": "2026-11-13T08:00:00+00:00",
 "day": "2026-11-13",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/mexican-cartel-leader-known-tony-montana-sentenced-armed-drug-trafficking-part-homeland",
+"title": "Mexican Cartel Leader Known As “Tony Montana” Sentenced for Armed Drug Trafficking as Part of Homeland Security Task Force Initiative",
+"desc": "Antonio Oseguera Cervantes, 67, of Michoacán, Mexico, a career drug trafficker for several Mexican cartels, was sentenced today to 270 months in prison for international drug trafficking and firearm offenses.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-11-13T12:00:00+00:00",
+"day": "2026-11-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/money-launderer-sentenced-laundering-52-million-sinaloa-cartel-part-ongoing-homeland",
+"title": "Money Launderer Sentenced for Laundering $52 Million for the Sinaloa Cartel as Part of Ongoing Homeland Security Task Force Investigation",
+"desc": "SAN DIEGO – Hector Paez-Garcia, who was previously extradited from Panama to the United States on money laundering charges, was sentenced in federal court today to 41 months in custody as part of a Homeland Security Task Force investigation.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-11-13T12:00:00+00:00",
+"day": "2026-11-13",
+"bf": 1
 }
 ]

@@ -658,5 +658,17 @@
 "pub": "2026-04-28T07:00:00+00:00",
 "day": "2026-04-27",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwi/pr/cartel-member-sentenced-22-years-federal-prison-fentanyl-trafficking",
+"title": "Cartel Member Sentenced to 22 Years in Federal Prison for Fentanyl Trafficking ",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-27T12:00:00+00:00",
+"day": "2026-04-27",
+"bf": 1
 }
 ]

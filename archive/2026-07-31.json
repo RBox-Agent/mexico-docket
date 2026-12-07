@@ -466,5 +466,17 @@
 "pub": "2026-08-01T07:00:00+00:00",
 "day": "2026-07-31",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/brother-notorious-mexican-cartel-leader-pleads-guilty-international-drug-trafficking-and",
+"title": "Brother of Notorious Mexican Cartel Leader Pleads Guilty to  International Drug Trafficking and Firearm Offenses",
+"desc": "A Mexican national pleaded guilty today to conspiracy to distribute cocaine and methamphetamine for unlawful importation into the United States, and using, carrying, and possessing a firearm in furtherance of the drug trafficking conspiracy.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-31T12:00:00+00:00",
+"day": "2026-07-31",
+"bf": 1
 }
 ]

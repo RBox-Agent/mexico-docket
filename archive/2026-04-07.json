@@ -550,5 +550,17 @@
 "pub": "2026-04-08T07:00:00+00:00",
 "day": "2026-04-07",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/co-founder-cjng-pleads-guilty-federal-drug-trafficking-conspiracy",
+"title": "Co-Founder of CJNG Pleads Guilty to Federal Drug Trafficking Conspiracy",
+"desc": "A California man and co-founder of the Cartel de Jalisco Nueva Generacion, one of the world’s most prolific cartels and a designated foreign terrorist organization, pleaded guilty today to federal narcotics charges.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "CJNG",
+"pub": "2026-04-07T12:00:00+00:00",
+"day": "2026-04-07",
+"bf": 1
 }
 ]

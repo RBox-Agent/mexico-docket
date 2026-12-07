@@ -1066,5 +1066,29 @@
 "pub": "2026-07-22T07:00:00+00:00",
 "day": "2026-07-21",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ks/pr/leader-delivery-service-drug-trafficking-ring-sentenced-prison",
+"title": "Leader of “delivery service” drug trafficking ring sentenced to prison ",
+"desc": "An illegal alien from Mexico was sentenced to 20 years in prison as the ringleader of a drug trafficking ring supplied by a Mexican cartel",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-21T12:00:00+00:00",
+"day": "2026-07-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndtx/pr/amarillo-man-charged-conspiracy-provide-firearms-sinaloa-cartel-and-others-charged",
+"title": "Amarillo man charged with conspiracy to provide firearms to the Sinaloa Cartel and others charged with related crimes",
+"desc": "United States Attorney Ryan Raybould announced that a federal grand jury in the Northern District of Texas returned a twelve-count indictment against an Amarillo man for conspiracy to provide firearms to the Sinaloa Cartel and three others charged with related crimes on June 25.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-07-21T12:00:00+00:00",
+"day": "2026-07-21",
+"bf": 1
 }
 ]

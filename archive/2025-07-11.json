@@ -130,5 +130,17 @@
 "pub": "2025-07-12T07:00:00+00:00",
 "day": "2025-07-11",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndil/pr/ovidio-guzman-lopez-son-el-chapo-and-head-sinaloa-cartel-pleads-guilty-federal-drug",
+"title": "Ovidio Guzman Lopez—Son of “El Chapo” and a Head of Sinaloa Cartel—Pleads Guilty to Federal Drug Charges in Chicago",
+"desc": "The guilty plea resolves charges brought by federal grand juries in Chicago and New York City.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2025-07-11T12:00:00+00:00",
+"day": "2025-07-11",
+"bf": 1
 }
 ]

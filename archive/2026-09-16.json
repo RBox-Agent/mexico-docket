@@ -682,5 +682,17 @@
 "pub": "2026-09-17T07:00:00+00:00",
 "day": "2026-09-16",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/illegal-alien-charged-providing-material-support-gulf-cartel-foreign-terrorist",
+"title": "Illegal alien charged with providing material support to Gulf Cartel—a foreign terrorist organization",
+"desc": "A 21-year-old Mexican national has been indicted for allegedly providing material support to a designated foreign terrorist organization",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Gulf Cartel",
+"pub": "2026-09-16T12:00:00+00:00",
+"day": "2026-09-16",
+"bf": 1
 }
 ]

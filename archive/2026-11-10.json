@@ -526,5 +526,29 @@
 "pub": "2026-11-10T08:00:00+00:00",
 "day": "2026-11-10",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/fugitive-south-la-gang-member-living-mexico-and-cartel-plaza-boss-charged-using",
+"title": "Fugitive South L.A. Gang Member Living in Mexico and Cartel Plaza Boss Charged with Using Political Ties to Help Canadian Olympian Traffic Drugs and Evade Capture",
+"desc": "A reputed 38th Street gang member and fugitive living in Mexico has been charged in a six-count federal indictment with helping former Olympic snowboarder Ryan James Wedding run a billion-dollar drug trafficking operation and obtaining law-enforcement sensitive information to help Wedding avoid dete",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-11-10T12:00:00+00:00",
+"day": "2026-11-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/former-mexican-soccer-player-charged-54m-international-counterfeit-watch-trafficking",
+"title": "Former Mexican soccer player charged in $5.4M international counterfeit watch trafficking scheme",
+"desc": "A 45-year-old Mexican citizen has been charged in connection with trafficking in counterfeit goods",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-11-10T12:00:00+00:00",
+"day": "2026-11-10",
+"bf": 1
 }
 ]

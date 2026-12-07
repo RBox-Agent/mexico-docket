@@ -202,5 +202,29 @@
 "pub": "2026-01-16T08:00:00+00:00",
 "day": "2026-01-16",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/high-ranking-sinaloa-cartel-member-extradited-mexico-atlanta-face-cocaine-trafficking",
+"title": "High-Ranking Sinaloa Cartel Member Extradited from Mexico to Atlanta to Face Cocaine Trafficking Charges",
+"desc": "Following his extradition from Mexico to the United States, Roberto Najera Gutierrez, also known as “Kunfu Panda” and “La Gallina,” pleaded not guilty in the Northern District of Georgia to a federal charge of conspiring to manufacture and distribute cocaine that he knew would be imported into the U",
+"src": "US DOJ",
+"lane": "fed",
+"st": "cleared",
+"x": "Sinaloa Cartel",
+"pub": "2026-01-16T12:00:00+00:00",
+"day": "2026-01-16",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/high-ranking-sinaloa-cartel-member-extradited-atlanta-face-cocaine-trafficking-charges",
+"title": "High-ranking Sinaloa Cartel member extradited to Atlanta to face cocaine trafficking charges",
+"desc": "Following his extradition from Mexico to the United States, Roberto Najera Gutierrez, a/k/a Kunfu Panda and a/k/a La Gallina, pleaded not guilty in the Northern District of Georgia to a federal charge of conspiring to manufacture and distribute cocaine that he knew would be imported into the United ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "cleared",
+"x": "Sinaloa Cartel",
+"pub": "2026-01-16T12:00:00+00:00",
+"day": "2026-01-16",
+"bf": 1
 }
 ]

@@ -826,5 +826,17 @@
 "pub": "2026-10-27T07:00:00+00:00",
 "day": "2026-10-26",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdtx/pr/homeland-security-task-force-investigation-el-paso-charges-13-allegedly-transporting",
+"title": "Homeland Security Task Force Investigation in El Paso Charges 13 for Allegedly Transporting Stolen Vehicles from U.S. to Cartels in Mexico",
+"desc": "13 individuals are facing federal charges in El Paso for allegedly transporting stolen vehicles from the U.S. into Mexico",
+"src": "US DOJ",
+"lane": "fed",
+"st": "investigated",
+"x": "Other / unspecified cartel",
+"pub": "2026-10-26T12:00:00+00:00",
+"day": "2026-10-26",
+"bf": 1
 }
 ]

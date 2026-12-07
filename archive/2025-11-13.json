@@ -442,5 +442,41 @@
 "pub": "2025-11-13T08:00:00+00:00",
 "day": "2025-11-13",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/colombian-national-sentenced-over-seven-years-prison-participation-international-money",
+"title": "Colombian National Sentenced to Over Seven Years in Prison for Participation in International Money Laundering Conspiracy",
+"desc": "BOSTON – A Colombian man was sentenced on Oct. 28, 2025 in federal court in Boston for his involvement in a sophisticated international money laundering organization that laundered more than $6 million in drug trafficking proceeds from Colombian cartels through the United States, Caribbean and Europ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-11-13T12:00:00+00:00",
+"day": "2025-11-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/florida-woman-sentenced-role-international-money-laundering-conspiracy",
+"title": "Florida Woman Sentenced for Role in International Money Laundering Conspiracy",
+"desc": "BOSTON – A Florida woman was sentenced on Oct. 15, 2025 in federal court in Boston for her involvement in a sophisticated international money laundering organization that laundered more than $6 million in drug trafficking proceeds from Colombian cartels through the United States, Caribbean and Europ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-11-13T12:00:00+00:00",
+"day": "2025-11-13",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdga/pr/leader-georgia-armed-meth-trafficking-organization-sentenced-30-years",
+"title": "Leader of Georgia Armed Meth Trafficking Organization Sentenced to 30 Years",
+"desc": "ALBANY, Ga. – The incarcerated intermediary between an Atlanta-based Mexican drug cartel supplying methamphetamine into Southwest Georgia and distributors working for him in the region was sentenced to serve three decades in federal prison, resulting from an Operation Take Back America investigation",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-11-13T12:00:00+00:00",
+"day": "2025-11-13",
+"bf": 1
 }
 ]

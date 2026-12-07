@@ -322,5 +322,29 @@
 "pub": "2025-07-11T07:00:00+00:00",
 "day": "2025-07-10",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edny/pr/leader-mexican-sex-trafficking-organization-sentenced-188-months-prison",
+"title": "Leader of Mexican Sex Trafficking Organization Sentenced to 188 Months in Prison",
+"desc": "Earlier today, at the federal courthouse in Brooklyn, Hugo Hernandez-Velazquez was sentenced by United States District Judge William F. Kuntz to 188 months’ imprisonment for sex trafficking multiple victims by force, fraud, and coercion.&nbsp; The defendant was extradited from Mexico to the United S",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-07-10T12:00:00+00:00",
+"day": "2025-07-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ma/pr/colombian-money-launderer-sentenced-over-eight-years-prison-role-international-money",
+"title": "Colombian Money Launderer Sentenced to Over Eight Years in Prison for Role in International Money Laundering Conspiracy",
+"desc": "BOSTON – A Colombian national was sentenced yesterday in federal court in Boston for his involvement in a sophisticated international money laundering organization that laundered more than $6 million in drug trafficking proceeds from Colombian cartels through the United States, Caribbean and Europea",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-07-10T12:00:00+00:00",
+"day": "2025-07-10",
+"bf": 1
 }
 ]

@@ -334,5 +334,17 @@
 "pub": "2026-04-09T07:00:00+00:00",
 "day": "2026-04-08",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/illegal-alien-sentenced-cartel-linked-conspiracy-smuggle-over-1900-aliens",
+"title": "Illegal alien sentenced for cartel-linked conspiracy to smuggle over 1900 aliens ",
+"desc": "A 27-year-old Mexican national illegally residing in Laredo has been ordered to federal prison for her role in a multi-year conspiracy to smuggle illegal aliens for financial gain",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-04-08T12:00:00+00:00",
+"day": "2026-04-08",
+"bf": 1
 }
 ]

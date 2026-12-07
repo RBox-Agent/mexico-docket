@@ -286,5 +286,17 @@
 "pub": "2026-07-18T07:00:00+00:00",
 "day": "2026-07-17",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/agricultural-company-pay-over-10m-resolve-foreign-bribery-case",
+"title": "Agricultural Company to Pay Over $10M to Resolve Foreign Bribery Case ",
+"desc": "The Scoular Company (Scoular), an agricultural supply chain company based in Omaha, Nebraska, will pay over $10 million to resolve an investigation by the Justice Department into a years-long scheme in which it relied on bribery of Mexican officials to deliver trains of goods across the U.S.-Mexico ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-07-17T12:00:00+00:00",
+"day": "2026-07-17",
+"bf": 1
 }
 ]

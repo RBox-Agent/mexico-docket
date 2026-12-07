@@ -322,5 +322,29 @@
 "pub": "2026-02-17T08:00:00+00:00",
 "day": "2026-02-17",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/fifth-defendant-convicted-statewide-methamphetamine-trafficking-conspiracy-linked",
+"title": "Fifth Defendant Convicted in Statewide Methamphetamine Trafficking Conspiracy Linked to Sinaloa Cartel ",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-02-17T12:00:00+00:00",
+"day": "2026-02-17",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/alleged-major-sinaloa-cartel-drug-trafficker-appears-san-diego-court",
+"title": "Alleged Major Sinaloa Cartel Drug Trafficker Appears in San Diego Court",
+"desc": "SAN DIEGO – Alleged Sinaloa Cartel member Miguel Angel Valdez Ruiz, aka Flaco, made his initial appearance in federal court today following his arrest on charges that he participated in an international conspiracy to traffic cocaine from Ecuador, Colombia, Panama, and Mexico into the United States. ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-02-17T12:00:00+00:00",
+"day": "2026-02-17",
+"bf": 1
 }
 ]

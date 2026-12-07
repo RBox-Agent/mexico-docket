@@ -142,5 +142,29 @@
 "pub": "2025-06-19T07:00:00+00:00",
 "day": "2025-06-18",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ak/pr/four-months-operation-take-back-america-results-criminal-charges-against-39-defendants",
+"title": "Four months of Operation Take Back America results in criminal charges against 39 defendants in Alaska",
+"desc": "ANCHORAGE, Alaska – U.S. Attorney Michael J. Heyman announced today the immediate success of Operation Take Back America in Alaska. In just over four months since its inception, the District of Alaska has already criminally charged 39 defendants under Operation Take Back America, a nationwide initia",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2025-06-18T12:00:00+00:00",
+"day": "2025-06-18",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/cartel-firearms-traffickers-sent-federal-prison",
+"title": "Cartel firearms traffickers sent to federal prison",
+"desc": "Two men have been sentenced for attempting to traffic firearms into Mexico on behalf of Jalisco New Generation Cartel (CJNG)",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "CJNG",
+"pub": "2025-06-18T12:00:00+00:00",
+"day": "2025-06-18",
+"bf": 1
 }
 ]

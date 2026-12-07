@@ -322,5 +322,17 @@
 "pub": "2026-06-19T07:00:00+00:00",
 "day": "2026-06-18",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/leader-drug-trafficking-organization-linked-mexican-cartels-sentenced-homeland",
+"title": "Leader of drug trafficking organization linked to Mexican cartels sentenced in Homeland Security Task Force case",
+"desc": "&nbsp;A 28-year-old Mexican national who illegally resided in Cleveland has been ordered to federal prison for his role in a conspiracy involving large quantities of cocaine",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-06-18T12:00:00+00:00",
+"day": "2026-06-18",
+"bf": 1
 }
 ]

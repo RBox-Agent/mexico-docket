@@ -550,5 +550,29 @@
 "pub": "2026-08-13T07:00:00+00:00",
 "day": "2026-08-12",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdfl/pr/jury-convicted-two-sinaloa-cartel-directed-south-florida-drug-robbery-plot",
+"title": "Jury Convicted Two in Sinaloa Cartel-Directed South Florida Drug Robbery Plot",
+"desc": "A federal jury has convicted two Orlando men for their roles in a Sinaloa Cartel-directed plot to steal 45 kilograms of methamphetamine, 30 kilograms of fentanyl, and drug proceeds from what they believed was a South Florida drug trafficker.&nbsp;",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-08-12T12:00:00+00:00",
+"day": "2026-08-12",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdnc/pr/illegal-alien-mexico-ties-sinaloa-cartel-sentenced-prison-trafficking-more-133000",
+"title": "Illegal Alien from Mexico with Ties to the Sinaloa Cartel Sentenced to Prison for Trafficking more than 133,000 Counterfeit Pills Containing Fentanyl ",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-08-12T12:00:00+00:00",
+"day": "2026-08-12",
+"bf": 1
 }
 ]

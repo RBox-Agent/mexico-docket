@@ -334,5 +334,17 @@
 "pub": "2025-11-18T08:00:00+00:00",
 "day": "2025-11-18",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdca/pr/alleged-sinaloa-cartel-methamphetamine-trafficker-extradited-mexico",
+"title": "Alleged Sinaloa Cartel Methamphetamine Trafficker Extradited from Mexico",
+"desc": "SAN DIEGO – Marco Antonio Lopez-Guerrero, an alleged Mexicali-based methamphetamine trafficker linked to the Sinaloa Cartel, was extradited from Mexico on October 24th to face drug and firearms charges. Lopez-Guerrero was indicted by a federal grand jury in the Southern District of California in Jul",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2025-11-18T12:00:00+00:00",
+"day": "2025-11-18",
+"bf": 1
 }
 ]

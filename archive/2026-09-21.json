@@ -742,5 +742,17 @@
 "pub": "2026-09-22T07:00:00+00:00",
 "day": "2026-09-21",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ks/pr/hstf-operation-leads-more-dozen-defendants-kansas-sentenced-working-mexican-drug-cartel",
+"title": "HSTF Operation leads to more than a dozen defendants in Kansas sentenced for working for Mexican drug cartel ",
+"desc": "A Homeland Security Task Force (HSTF) led operation yielded the dismantling of a drug trafficking ring in Kansas operated on behalf of a Mexican drug cartel.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-09-21T12:00:00+00:00",
+"day": "2026-09-21",
+"bf": 1
 }
 ]

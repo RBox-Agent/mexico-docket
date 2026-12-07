@@ -334,5 +334,17 @@
 "pub": "2025-12-01T08:00:00+00:00",
 "day": "2025-12-01",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edpa/pr/homeland-security-task-force-established-eastern-district-pennsylvania-eliminate",
+"title": "Homeland Security Task Force Established in the Eastern District of Pennsylvania to Eliminate Cartels, Transnational Criminal Organizations ",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2025-12-01T12:00:00+00:00",
+"day": "2025-12-01",
+"bf": 1
 }
 ]

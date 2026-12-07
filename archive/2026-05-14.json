@@ -370,5 +370,17 @@
 "pub": "2026-05-15T07:00:00+00:00",
 "day": "2026-05-14",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/high-ranking-cjng-leader-charged-federal-drug-trafficking-conspiracy-firearm-offenses-and",
+"title": "High-Ranking CJNG Leader Charged with Federal Drug Trafficking Conspiracy, Firearm Offenses, and Money Laundering Conspiracy",
+"desc": "A federal grand jury in the District of Columbia returned a superseding indictment yesterday against Audias Flores Silva, also known as “Jardinero,” 45, of Mexico, a high-ranking leader of the Mexico-based drug trafficking organization the Cartel de Jalisco Nueva Generacion (CJNG).",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "CJNG",
+"pub": "2026-05-14T12:00:00+00:00",
+"day": "2026-05-14",
+"bf": 1
 }
 ]

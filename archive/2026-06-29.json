@@ -598,5 +598,17 @@
 "pub": "2026-06-30T07:00:00+00:00",
 "day": "2026-06-29",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/member-vast-international-alien-smuggling-organization-pleads-guilty",
+"title": "Member of Vast International Alien Smuggling Organization Pleads Guilty",
+"desc": "A Mexican man extradited from Mexico pleaded guilty today for conspiring to smuggle thousands of aliens from multiple countries into the United States for financial gain.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-06-29T12:00:00+00:00",
+"day": "2026-06-29",
+"bf": 1
 }
 ]

@@ -274,5 +274,17 @@
 "pub": "2026-03-04T08:00:00+00:00",
 "day": "2026-03-04",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/six-plead-guilty-and-two-others-charged-illegal-re-entry-us",
+"title": "Six Plead Guilty to, and Two Others Charged with, Illegal Re-entry into the U.S.",
+"desc": "The United States Attorney’s Office announced immigration enforcement actions in the Northern District of Ohio. These are separate cases and are not related. These cases are part of Operation Take Back America, a nationwide initiative that marshals the full resources of the Department of Justice to ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-03-04T12:00:00+00:00",
+"day": "2026-03-04",
+"bf": 1
 }
 ]

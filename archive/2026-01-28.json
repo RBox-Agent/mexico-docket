@@ -322,5 +322,17 @@
 "pub": "2026-01-28T08:00:00+00:00",
 "day": "2026-01-28",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdmo/pr/sinaloa-mexico-man-sentenced-20-years-fentanyl-conspiracy",
+"title": "Sinaloa, Mexico Man Sentenced to 20 years for Fentanyl Conspiracy",
+"desc": "A Sinaloa, Mexico man was sentenced in federal court on Jan. 27, 2026, for his involvement in a fentanyl drug conspiracy.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-01-28T12:00:00+00:00",
+"day": "2026-01-28",
+"bf": 1
 }
 ]

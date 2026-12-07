@@ -610,5 +610,17 @@
 "pub": "2026-01-23T08:00:00+00:00",
 "day": "2026-01-23",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edwi/pr/cartel-member-convicted-fentanyl-distribution-and-obstruction",
+"title": "Cartel Member Convicted of Fentanyl Distribution and Obstruction ",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-01-23T12:00:00+00:00",
+"day": "2026-01-23",
+"bf": 1
 }
 ]

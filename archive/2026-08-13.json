@@ -346,5 +346,17 @@
 "pub": "2026-08-14T07:00:00+00:00",
 "day": "2026-08-13",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mn/pr/man-sentenced-260-months-imprisonment-role-methamphetamine-trafficking-conspiracy-linked",
+"title": "Man Sentenced to 260 Months’ Imprisonment for Role in Methamphetamine Trafficking Conspiracy Linked to Sinaloa Cartel",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-08-13T12:00:00+00:00",
+"day": "2026-08-13",
+"bf": 1
 }
 ]

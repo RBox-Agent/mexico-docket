@@ -754,5 +754,29 @@
 "pub": "2026-08-12T07:00:00+00:00",
 "day": "2026-08-11",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-mdfl/pr/homeland-security-task-force-announces-indictment-and-arrests-four-cjng-members-narco",
+"title": "Homeland Security Task Force Announces the Indictment and Arrests of  Four CJNG Members for Narco-terrorism, Drug Trafficking,  and Firearms Trafficking Offenses",
+"desc": "U.S. Attorney Gregory W. Kehoe announces the return of an indictment charging Edgar Alejandro Lopez Velasco, Noe Diaz Jimenez, Leobardo Gaxiola Lopez, and Jose Miguel Alvarado Morales. All affiliated with the Jalisco New Generation Cartel (CJNG), a foreign terrorist organization and one of the most ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "CJNG",
+"pub": "2026-08-11T12:00:00+00:00",
+"day": "2026-08-11",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/six-illegal-aliens-sentenced-four-charged-immigration-offenses",
+"title": "Six Illegal Aliens Sentenced, Four Charged for Immigration Offenses",
+"desc": "The United States Attorney’s Office has announced immigration enforcement actions in the Northern District of Ohio. These are separate cases and are not related. These cases are part of Operation Take Back America, a nationwide initiative that marshals the full resources of the Department of Justice",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-08-11T12:00:00+00:00",
+"day": "2026-08-11",
+"bf": 1
 }
 ]

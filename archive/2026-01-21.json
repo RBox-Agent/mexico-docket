@@ -538,5 +538,41 @@
 "pub": "2026-01-21T08:00:00+00:00",
 "day": "2026-01-21",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-dc/pr/leader-terrorist-designated-mexican-drug-cartel-indicted-washington-dc",
+"title": "Leader of Terrorist-Designated Mexican Drug Cartel Indicted in Washington D.C.",
+"desc": "Armando Gomez Nunez, a Mexican national and senior leader of the Cartel de Jalisco Nueva Generacion (CJNG), was charged in a two-count indictment unsealed today in U.S. District Court with conspiracy to distribute cocaine, fentanyl, and methamphetamine for importation into the United States and carr",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "CJNG",
+"pub": "2026-01-21T12:00:00+00:00",
+"day": "2026-01-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/high-ranking-members-two-mexican-cartels-appear-southern-district-texas-drug",
+"title": "High-ranking members of two Mexican cartels appear in the Southern District of Texas on drug trafficking indictments",
+"desc": "Two members of prolific transnational criminal organizations have appeared in Houston federal court for significant drug trafficking offenses and/or allegedly running a continuing criminal enterprise",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-01-21T12:00:00+00:00",
+"day": "2026-01-21",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/sinaloa-cartel-driver-convicted-role-drug-trafficking-operation",
+"title": "Sinaloa cartel driver convicted for role in drug trafficking operation",
+"desc": "A 51-year-old Harlingen resident has been convicted for conspiracy to possess with intent to distribute methamphetamine and fentanyl",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Sinaloa Cartel",
+"pub": "2026-01-21T12:00:00+00:00",
+"day": "2026-01-21",
+"bf": 1
 }
 ]

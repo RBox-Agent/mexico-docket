@@ -706,5 +706,17 @@
 "pub": "2026-07-03T07:00:00+00:00",
 "day": "2026-07-02",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edtn/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-providing-material",
+"title": "Two High Ranking Members Of The United Cartels Charged With Drug Trafficking, Providing Material Support To A Foreign Terrorist Organization, And Firearms Offenses As Part Of Homeland Security Task Force (HSTF) Initiative",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-07-02T12:00:00+00:00",
+"day": "2026-07-02",
+"bf": 1
 }
 ]

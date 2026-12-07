@@ -274,5 +274,41 @@
 "pub": "2026-03-10T07:00:00+00:00",
 "day": "2026-03-09",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-az/pr/mexican-national-found-guilty-being-illegal-alien-possession-firearm-after-overstaying",
+"title": "Mexican National Found Guilty of Being an Illegal Alien in Possession of a Firearm after Overstaying Visa",
+"desc": "PHOENIX, Ariz. – A Mexican national who overstayed his visa and illegally possessed a semi-automatic pistol and ammunition has been convicted by a federal jury. Luis Donaldo Garcia Lopez, 31, of Guasave, Sinaloa, Mexico, was found guilty of Alien in Possession of a Firearm and Ammunition, following ",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-03-09T12:00:00+00:00",
+"day": "2026-03-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/prolific-fentanyl-dealer-alleged-cartel-ties-faces-federal-charges",
+"title": "Prolific fentanyl dealer with alleged cartel ties faces federal charges",
+"desc": "Kevin Martinez appeared in federal court earlier today on charges related to his alleged distribution of significant quantities of fentanyl in the metro-Atlanta area. Martinez allegedly operated under the direction of the La Nueva Familia Michoacana drug cartel.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "alleged",
+"x": "Other / unspecified cartel",
+"pub": "2026-03-09T12:00:00+00:00",
+"day": "2026-03-09",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/mexican-national-sentenced-cartel-linked-smuggling-resulting-death",
+"title": "Mexican national sentenced in cartel-linked smuggling resulting in death",
+"desc": "A 24-year-old Mexican national has been sentenced for his role in bringing illegal aliens into the United States resulting in death",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-03-09T12:00:00+00:00",
+"day": "2026-03-09",
+"bf": 1
 }
 ]

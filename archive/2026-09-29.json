@@ -742,5 +742,17 @@
 "pub": "2026-09-30T07:00:00+00:00",
 "day": "2026-09-29",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/mexican-couple-extradited-mexico-smuggling-unaccompanied-alien-children-united-states",
+"title": "Mexican Couple Extradited from Mexico for Smuggling Unaccompanied Alien Children into the United States",
+"desc": "Two Mexican nationals were arraigned in the Western District of Texas after being extradited from Mexico to face charges for smuggling unaccompanied alien children into the United States.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-09-29T12:00:00+00:00",
+"day": "2026-09-29",
+"bf": 1
 }
 ]

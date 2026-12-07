@@ -370,5 +370,17 @@
 "pub": "2026-05-22T07:00:00+00:00",
 "day": "2026-05-21",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-co/pr/treasury-department-designates-sinaloa-connected-mexican-national-indicted-colorado",
+"title": "Treasury Department Designates Sinaloa-Connected Mexican National Indicted In Colorado",
+"desc": "DENVER –&nbsp; The United States Attorney’s Office for the District of Colorado announces that the Department of the Treasury Office of Foreign Assets Control (OFAC) has designated two distinct networks linked to the Sinaloa Cartel and its fentanyl trafficking activities. An OFAC designation means t",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-05-21T12:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
 }
 ]

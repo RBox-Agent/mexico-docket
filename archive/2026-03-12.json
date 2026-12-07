@@ -250,5 +250,17 @@
 "pub": "2026-03-13T07:00:00+00:00",
 "day": "2026-03-12",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/opa/pr/fbi-ten-most-wanted-fugitive-charged-double-homicide-apprehended-mexico",
+"title": "FBI Ten Most Wanted Fugitive Charged in Double Homicide Apprehended in Mexico",
+"desc": "Samuel Ramirez Jr., 33, of Federal Way, Washington, was apprehended without incident on Tuesday, March 10, at 11:13 a.m. PT in Culiacán, Sinaloa, Mexico, only one hour and 13 minutes after being announced as the 538th addition to the FBI’s Ten Most Wanted Fugitives list. The previous record for shor",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-03-12T12:00:00+00:00",
+"day": "2026-03-12",
+"bf": 1
 }
 ]

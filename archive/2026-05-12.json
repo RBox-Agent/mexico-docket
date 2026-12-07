@@ -478,5 +478,17 @@
 "pub": "2026-05-13T07:00:00+00:00",
 "day": "2026-05-12",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndok/pr/foreign-national-drug-courier-sentenced-conspiring-cartel-distribute-fentanyl-oklahoma",
+"title": "Foreign National Drug Courier Sentenced for Conspiring with Cartel to Distribute Fentanyl in Oklahoma",
+"desc": "A foreign national living in East Tulsa was sentenced for conspiring with the cartel to distribute fentanyl in Oklahoma, announced U.S. Attorney Clint Johnson.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-05-12T12:00:00+00:00",
+"day": "2026-05-12",
+"bf": 1
 }
 ]

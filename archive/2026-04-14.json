@@ -442,5 +442,29 @@
 "pub": "2026-04-15T07:00:00+00:00",
 "day": "2026-04-14",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-cdca/pr/4-sinaloa-cartel-linked-defendants-arrested-federal-indictment-alleging-they-operated",
+"title": "4 Sinaloa Cartel-Linked Defendants Arrested on Federal Indictment Alleging They Operated Family-Run Drug and Gun Trafficking Ring",
+"desc": "Law enforcement today arrested four Sinaloa Cartel-linked defendants – all members of the same family, three of them illegal aliens from Mexico – who are charged in a 29-count federal grand jury indictment alleging they trafficked fentanyl, pound quantities of methamphetamine, and firearms, includin",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2026-04-14T12:00:00+00:00",
+"day": "2026-04-14",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndoh/pr/illegal-aliens-sentenced-re-entering-us-without-authorization",
+"title": "Illegal Aliens Sentenced for Re-entering the U.S. Without Authorization",
+"desc": "Five aliens have been sentenced for illegally entering the United States after being previously deported from the country. Upon completion of their sentences, they will be subject to a detainer from United States Immigration and Customs Enforcement and will be taken into administrative immigration c",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-04-14T12:00:00+00:00",
+"day": "2026-04-14",
+"bf": 1
 }
 ]

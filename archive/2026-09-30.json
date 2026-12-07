@@ -586,5 +586,17 @@
 "pub": "2026-10-01T07:00:00+00:00",
 "day": "2026-09-30",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edmo/pr/illegal-alien-who-distributed-cartel-cocaine-st-louis-area-sentenced-20-years-prison",
+"title": "Illegal Alien who Distributed Cartel Cocaine in St. Louis Area Sentenced to 20 Years in Prison",
+"desc": "Jose Luis Mata-Cedillo was involved in the receipt of at least 37 kilograms of cocaine and 50 kilograms of methamphetamine.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-09-30T12:00:00+00:00",
+"day": "2026-09-30",
+"bf": 1
 }
 ]

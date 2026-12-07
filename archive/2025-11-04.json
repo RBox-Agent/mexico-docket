@@ -286,5 +286,17 @@
 "pub": "2025-11-04T08:00:00+00:00",
 "day": "2025-11-04",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-sdtx/pr/mexican-gang-member-sentenced-illegally-acquiring-multiple-firearms",
+"title": "Mexican gang member sentenced for illegally acquiring multiple firearms",
+"desc": "A 40-year-old member of the Hermanos de Pistoleros Latinos gang has been sentenced for orchestrating a straw-purchasing scheme that funneled dozens of firearms to a Mexican cartel",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2025-11-04T12:00:00+00:00",
+"day": "2025-11-04",
+"bf": 1
 }
 ]

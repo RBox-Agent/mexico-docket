@@ -70,5 +70,29 @@
 "pub": "2025-07-26T07:00:00+00:00",
 "day": "2025-07-25",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndca/pr/us-attorneys-office-ramps-prosecution-illegal-re-entry-united-states-following",
+"title": "U.S. Attorney’s Office Ramps Up Prosecution Of Illegal Re-Entry Into The United States Following Deportation",
+"desc": "SAN JOSE – In the latest example of federal prosecutors’ increased focus on defendants alleged to have been found in the United States following removal, a federal grand jury yesterday returned an indictment charging Jesus Alexis Cervantes-Luna, aka “Sinaloa,” with one count of illegal reentry follo",
+"src": "US DOJ",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2025-07-25T12:00:00+00:00",
+"day": "2025-07-25",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-ndga/pr/la-nueva-familia-michoacana-drug-cartel-member-sentenced-federal-prison",
+"title": "La Nueva Familia Michoacana Drug Cartel Member Sentenced to Federal Prison",
+"desc": "Pablo Tabares-Martinez, 50, a member of the La Nueva Familia Michoacana drug cartel who was arrested in Guatemala and extradited to the United States, will serve a ten-year prison sentence following his conviction for conspiracy to possess with intent to distribute methamphetamine.",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "Familia Michoacana",
+"pub": "2025-07-25T12:00:00+00:00",
+"day": "2025-07-25",
+"bf": 1
 }
 ]

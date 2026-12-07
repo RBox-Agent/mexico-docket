@@ -394,5 +394,29 @@
 "pub": "2026-02-10T08:00:00+00:00",
 "day": "2026-02-10",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-edla/pr/us-attorneys-office-fbi-and-hsi-announce-creation-regional-homeland-security-task",
+"title": "U.S. Attorney’s Office, FBI, and HSI Announce creation of Regional Homeland Security Task Force to Combat Violent Crime and Transnational Organized Crime",
+"desc": "New Orleans - Today, the U.S. Attorney’s Office for the Eastern District of Louisiana, the Federal Bureau of Investigation (FBI) New Orleans Field Office, and Homeland Security Investigations (HSI) New Orleans, announced the outcome of a major violent crime abatement operation leading up to the Mard",
+"src": "US DOJ",
+"lane": "fed",
+"st": "investigated",
+"x": "Other / unspecified cartel",
+"pub": "2026-02-10T12:00:00+00:00",
+"day": "2026-02-10",
+"bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-wdla/pr/eleven-members-drug-trafficking-organization-linked-gulf-cartel-indicted-drug",
+"title": "Eleven Members of Drug Trafficking Organization Linked to Gulf Cartel Indicted for Drug Trafficking in Central Louisiana",
+"desc": "",
+"src": "US DOJ",
+"lane": "fed",
+"st": "charged",
+"x": "Gulf Cartel",
+"pub": "2026-02-10T12:00:00+00:00",
+"day": "2026-02-10",
+"bf": 1
 }
 ]

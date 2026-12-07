@@ -418,5 +418,17 @@
 "pub": "2026-06-04T07:00:00+00:00",
 "day": "2026-06-03",
 "bf": 1
+},
+{
+"link": "https://www.justice.gov/usao-pr/pr/indictments-convictions-through-guilty-pleas-and-sentencings-homeland-security-task-2",
+"title": "Indictments, Convictions through Guilty Pleas, and Sentencings in Homeland Security Task Force (HSTF) Prosecutions (May 26 through May 29, 2026)",
+"desc": "SAN JUAN, Puerto Rico – The United States Attorney’s Office for the District of Puerto Rico, W. Stephen Muldrow, United States Attorney, in conjunction with our partner agencies in the Homeland Security Task Force (“HSTF”) announce the following investigative and prosecutorial results for the week o",
+"src": "US DOJ",
+"lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2026-06-03T12:00:00+00:00",
+"day": "2026-06-03",
+"bf": 1
 }
 ]
