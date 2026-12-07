@@ -9,3 +9,8 @@ Backfill: `backfill.py` walks Google News date windows (weekly, back to Jan 2015
 ## License
 
 MIT. Free to use, just credit RickintheBox.
+
+## Data files
+
+- `data/homicidios_inegi_datamx.csv`: INEGI homicide series (datamx.io mirror, CC0).
+- `data/sesnsp_IDVFC_NM_dic25.csv`: SESNSP victims file (Latin-1), static copy through December 2025, supplied by the site owner. It is not refreshed automatically. To update, replace the file; the build aggregates it into `numbers/sesnsp.json`.
