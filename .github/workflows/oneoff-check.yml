@@ -1,0 +1,17 @@
+name: oneoff-check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: DOJ feed
+        run: |
+          curl -s -m 30 -A 'Mozilla/5.0' -o doj.xml -w 'DOJ http %{http_code} bytes %{size_download}\n' 'https://www.justice.gov/news/rss?type=press_release&m=1' || true
+          head -c 200 doj.xml || true
+      - name: SESNSP csv
+        run: |
+          curl -s -m 120 -L -A 'Mozilla/5.0' -o idv.csv -w 'SESNSP http %{http_code} bytes %{size_download}\n' 'https://repodatos.atdt.gob.mx/api_update/sesnsp/incidencia_delictiva/IDVFC_NM_dic25.csv' || true
+          head -c 300 idv.csv || true
