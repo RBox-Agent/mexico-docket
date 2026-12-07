@@ -1,5 +1,41 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQ01UbXpROVN0bDZjVVBLZHRILWx2Q3hOMU5WVEdyeklxMk93VUpyd05BQXd1YlZBV29Vb3VWQVpQNWp0ZVBkdl9yT2JVU3ZMX1Qwb2FPOWVvY0pOYUdGWElzejN3cGt1OEJRQ2V2THdXdU9PQjRnOGVfZGxkbDJhbHRYWV9MTk5Bb2I2MnZlT2RIb05WaFBraUxkcW5OUmpHYjJWRThCQTkxbTNwRzFGdEhnbFJtUWNXMEJLaU5ieUNhY25iNmp4NWdmYUY4akRqS0E?oc=5",
+"title": "Conmoción por el rapto y asesinato de Aldito, un bebé recién nacido, en Lindavista",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-07-29T07:00:00+00:00",
+"day": "2022-07-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPSVkzd1ZWazdTUmQ2VU0zVHJ5aHJJTUM0QVlTZ0NnZlM4LW9FXzQzNGZ0RE82NjBEaVRQMFAxTlR5ZE13N05xOG1fS0tfOEhmWGZLWUtrcTJRcDBrZWlZVjBfWTF1RnUzc1NxcFhzd0s1LXlLM1BxX2tncmlqam41N1E4VlVUeUw3cHRQNElUVWRiZUJyN1NWZ0loWHZYX0FJQ0lQSDl4UUxaSzBSTGhpdWVlaEczZ1pYU0lySkJxX3dHT3JfZERUcU4zUm9MMjBXSXB3RHlIQ2RiaEZNZEVTZ9IB-wFBVV95cUxOSG5talROck9KYlBKRDRoZWhmNjlJLXZ0Y0lvNkZKQ1pnQmw1alRseXkzYm1sdVJCaFNCOU5jZHk5YWYwVjVadGhfQU5Sd2Nhc1pxYnA3RGhjYTlnLXNaTkplSkJWbjRyU2p0ZDNLRklJNURyZmFyS3F3UlluWTR2OXJSOEZEZ3NPWjZ3NTdSSXd0UmlmMFN6ejdVN0ZMUGM3cU9lcTY3dzdVYy03a25lbHA2TEFicmhDRElCcllkUFlDSU1GaUl4WWV0WjFyNnU4SGozRWQ3Q1JkaXM5Z0NjUjRKUkZZb181alVONE1yUDQ3YzdkTlltYUZ4dw?oc=5",
+"title": "Feminicidio de Margarita Ceceña: autoridades buscan a otros dos presuntos responsables; suman seis",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2022-07-29T07:00:00+00:00",
+"day": "2022-07-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPd0tZVno4di1xRnF5SDNtYVpqdTBISElGNUdwTGQ4OWJYMmI2OW5ubHhOSklKeklvcXB3WGprVTI1NFZvdzZ4QW81cWFFOWZlV091eVhhOWM3YXBmbTRLTXRRNkV5aHB6RFZfWU1oMWRqSGVCVHFVNWNrajdLR1FwbEdTRURRRXp3YXdVZEszRTV0T2N4ZG5qbDNBMnJNN3d3cW9UOVlqZXJzQWhxMEVXX255OHhFV0pUY3lTUGZuejhnZWZEQUhfeHhUdHh5cUdlNzhpOGw4Q05qT0VPZ3kyRmhB0gH8AUFVX3lxTE5uMGZwSEt6WTExM01sbjcyWWQyeG01czROWHpPTFNWa200YVNyempNUzVpZ2FISWt1NHZVR1hvWnNheVVoVE1USUYyRFpSSmxGTDlQeFJ4QnFwbHhOTHZFeXVGTkVnWkFiY1BUU2R4YkVlU2M4QUVYeEl5YkVwWkh4cDd3SGxMZFIwMzcyeGlLS05mT3RYdHh5YkFvdldyX3p1bEFhYzRuYnZsVXlpOEk4ZTkyS3BiUDY3bmlCM1ZGRHpybnF0ZXFwNDFPaUEwRTRTUHFiNXZveEJCbjAwVXQxNGgtT1ZkTGFvWVlJLUxuU01UcmVObV9kdUU0NA?oc=5",
+"title": "Joven de 17 años fue arrestado por el supuesto asesinato a sangre fría de un hombre en Iztapalapa",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2022-07-29T07:00:00+00:00",
+"day": "2022-07-28",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZzRTZlV3UFB0RHlSNFIydDZSNEV6QWRpdlFvbTR4VlNNaG5IR3UyYVVDcWdTN215bGx3MUVTY1hCRm82Nkg0VlFXejk4RVVnWkRlVFNMTThpeldDeU9YTDR3SGdSTDZ0YUJBMlBjMVRZQjJSSkpta0ExWS1yWlp3b0dDV1pzVlpMSGZGY21pdEZRXzJNcC1XWUh3TC1PT19hdkVWUXh0d0lEbVR4LURzZUdnM3h5OHVWdVRsczA0VE9nVXB2LUVNV2twVmZVeEhQRXI2WnRNcF9fZEg4U3ZnbzFBOFpFQ1hpWHF3?oc=5",
 "title": "Juez de NL envió a la FGR investigación contra El Bronco por presuntos delitos electorales",
 "desc": "",
@@ -36,6 +72,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdVRCRk9reTBJMWM5MlhTTlNORy02UlFFTjR0YmJraGNBdXQtZ0JGVHVxLUpRSmZja2ZFcENrV0l1TVZQNGpXZW5PVDZfUU5KTlN2TjVydE15VzZVaGNWaGJMN2JzZkVYQXlsVUMzMG5UWHROLUN2VzlYR21hMjZXdksyLWlqbTNzVEtGNThmQ1RubDRTd0pOWWs2VTdtdjhfVzRxbzJaNXpZajhqbFBtQW1n?oc=5",
+"title": "Envían carta abierta a la Fiscalía de Jalisco por el feminicidio de Luz Raquel",
+"desc": "",
+"src": "N+",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-07-29T07:00:00+00:00",
+"day": "2022-07-28",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUlBTU2NWTlZVQUFiOXZsNHRneWJsd0lEWnhzN1FOT241YW5vbzR3bU5yUGtUZVgzMEx2UFM2aTJYY2JpdlhOX2JVT2lpYVhyQjJLRTY0YjFmMzZiMWxNWEEzUkxielJ1VGpPVXBodVZWSGNTdjdmV05yak1aWVlZY0o4Y3Z0cUpmdlNhYmtjaV90d3Y0eHZvNjZiaFFtUU1lT0MyVGZSVnNIcE41Wk9iTlR1d3c0R2xzLUNQY3hRUWtlemln0gHKAUFVX3lxTFBFOW9YWmc2MlJ3T05KSTZXZHlmZHJscy1zZDFqLXNEekF0Tm9LOFF0SFc0NVpUZFVwMExPOWhxUC1rRjAwV3lKRVRwODRRN3A4SU9KTEU5MGs3UTdHX0kyVHBQemNmNXNvTGU1bU1QdURKME8tWW1maVJGcS1WRHFIcWtjcE0xQVVpcGRCYWpCMVNPbG45RW90bTRqYkdFa2NlWjYwZ2dJclNZVnl5c2NZZk8xZUJ0X1lPOC1QUm83Nzd5ZF9Ndmg3X1E?oc=5",
 "title": "20 años de cárcel para el autor intelectual del asesinato del periodista José Silvestre",
 "desc": "",
@@ -55,6 +103,30 @@
 "lane": "org",
 "st": "reported",
 "x": "Sinaloa Cartel",
+"pub": "2022-07-29T07:00:00+00:00",
+"day": "2022-07-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1h6UDVxT3BXMlZGd1JHNXZiMmh0bE00WmRiME9HYXhwb2NsbkxFX1BvYWVSVXNsVUQ4YlpWcGNWRXFleHlPVW5ORlloSXhPWFk2Rlh6ajZwTTQ4TFRMWm5xRTRFZE9ESktrYU1GZjZMc25fZHBJcF9ZdVRleWw2bm1OUXBtZkRFUEdiRGM4RDYwMkQ1SFpNLWVlZzh4MkJJMlQwVHRDd0xmcFlXMW1UeV9MUDJuTUFLUWF6TVpQcUNEbldLT2Jr0gHMAUFVX3lxTFAxQnZHNEhZTm5ObDVwbVRtVXdxLVZSb1BiYmNEdjVwQ2NOQ2hxQ21fTXNhMWVoMzc2LV9xYzBPNXJrdEc1SmJNTF8zT0FuYXY5X2tNYV90RzBDMDhiZVBqWGVPNXQtMHlmeGpDMXVoeTA1X2w2VHMxZVA3d0paWWJPdWVNYUxEVE5vTXhMdE9ja0lqdmpZZk5JV1poQ1otcWFGT0t2WXI4Nzg5d24yaWR3d0NZaDM3SkpGaXBZTHVnbll4OUd1REtVMjdhUA?oc=5",
+"title": "Fiscalía de Morelos gira dos nuevas órdenes de captura por feminicidio de Margarita Ceceña",
+"desc": "",
+"src": "Excélsior",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-07-29T07:00:00+00:00",
+"day": "2022-07-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQY0ptcHVfNFpHdnZTV0NrU0ZnVERDN25WTkxnVzhqZFNmNFhiRlY1RHY2RTJaY18zS25PQmVYNG9VQmhpNnpPOGh2bU0xdmVlQlpPOEZyRFY3ZzBvcUFaMVQ2b2JjU08tZ2tUZ1dLb001eGZLNDN0NEFvdUItSWZhQlJidFdVTEVON0NZcmwtMU9FQVpqVWtsT3ZISlRwMmpNMGZtN1huM2prbzI2RDRIbkhaaFp2dGVreVNBd2dwZGhhTk81Zld3LdIBzgFBVV95cUxPS2syOFFneDhOWDNKajZ6b1dRMmI1YlByTEsyVVFwaUZBN19QM1pRTHFlMFdsSERUMGdJb3d2Q0dEeHBOdlpHQV9uZXIwVUpXMTRDR0Y3WWVFdlVGaXp0VnVvNV93OUd1Y1RuVjBSMGh3bk9OUVkxLXBVRDFwRktDTHFwY1lPQi15U2xNX2UwNjhUY0tBdS1lNXdNZURJWnFzamR2eENkMURoS0hjZ2ozRkNqZjlRcEZaWTF0WHNtSHdYcnFVTllyTXpJWERLQQ?oc=5",
+"title": "Giran orden de aprehensión contra feminicida Margarita Ceceña",
+"desc": "",
+"src": "El Diario de Chihuahua",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2022-07-29T07:00:00+00:00",
 "day": "2022-07-28",
 "bf": 1

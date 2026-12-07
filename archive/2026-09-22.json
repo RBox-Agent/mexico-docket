@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxObUdGTlFTdFdtMTAyaFVjOENtbk9ocnc2UkFoVkZKM0U5dHJfbkh5SlhaZHpsNTZHSnhjYmlTNlhzU0dmRFM4akFBa0xNdDV5RFdoTDdib1NrX2c1QW9qVnVKb1g1SjZqa2pBWlQycjlSSk9jN2lwYzBDYzRTOVpTb1dFMUN6VnNlSVhzOUJaSGcxZV8wZXBJQzBCTjhyTUY3WHhGeU9fT3hYU3VqZXFwaXdFVFBvMV9USkEzUVRycFF5MHF3Mmc3WEg2b3FxMmdtVHVEWUctUkZoZmhYS2p2WXlxaDhaSVNHQVlHc2tBTFVwSnNEejRxUWR3?oc=5",
+"title": "Vinculan a proceso a conductor de moto de inDrive por feminicidio de estudiante de Medicina en Jalisco",
+"desc": "",
+"src": "Proceso",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQSHpkTndKZkdwQTVjRS1iYUwtRXVVWHl0NHRRaFVwcDhDVmZzcGVvQWpHdnozYmxlX0pOYm9WYTdkNWs0Yl9kVzE5TlFXVFl5YjExUGwyeEtiNl9ZVVBnM25TaDUyR3plRkY4c0c4Z2VJTGJTQ0lMc1MtcDROaHM2VVBORkx4aTRlbHdzcV91TmRwOTY3VFc1eW1SWWI5T2VoYWVHZVpzd3g4ZUNlWTZuU2lTY1RER3prbnQ2c0xkc3FpS3FRVEZMXzdQZnVmQXdLRXpadnJBeV8xdVJsckhfOGhFT2ExVDVtS3dUb3NxMGdfbkQ5Vk4yMHRJWQ?oc=5",
 "title": "Cheltenham man, member of major drug trafficking organization that worked with a Mexican cartel, indicted for conspiracy to distribute cocaine",
 "desc": "",
@@ -7,6 +19,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR1NmUHJDcTROeTJFNlRKUXRxR0xEcHI1SkdYX1lrSTlOM3p2TEEzb29vQmx3bDFJMFFDU3RZTXBkLUItVHlsT3VPZW82emhSUk1qSDlaMVhNc0J6NEF2R24tM0VZNThYYU9XWk9sd1ZialZ5U0dwcEc5dHlVRWU3dm4zcG1KV2xwbzRtdUJuWXZ1SW52SDF0bExkTGNGNEtFUThUTjhtWnpWamx3djN0RzhLa3duc0RTM0dEXzFkaHZ5Qzh0aHlPMFBMaTFhZmhlQmc?oc=5",
+"title": "Feminicidio de Karla Margarita: Vinculan a proceso a Eduardo ‘N’, conductor de DiDi Moto",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2026-09-23T07:00:00+00:00",
 "day": "2026-09-22",
 "bf": 1
@@ -43,6 +67,18 @@
 "lane": "local",
 "st": "reported",
 "x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONEh5emNfQ1dSQ0d0ZGN2Uk9hbnY4VS1ad09Wamh5WnBCZlhteDdHX2d1czNfaVA5M1JXYlhJZTZSVXFLTzRDcFJhNWY2N0hxZ0hycFBvOTBLaE41bGstZVNUaFphWWgwTzR6eG5ZOVpHLUVXTV9PM3VMM1YwRmRIRHFWczlVUGp3NzdTTS1JVkVtSXFQeGI2cVVXVjR1OTlGaVMtR1ZmeHJ6VG51SGwzNkpBMUdJc2NNdlRyREZjQmNfdVBtMHhXeFRzMTRwS0d6VWdYSg?oc=5",
+"title": "En Oaxaca detienen al alcalde de Juchitán por extorsión agravada, narcotráfico y homicidio",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "charged",
+"x": "Other / unspecified cartel",
 "pub": "2026-09-23T07:00:00+00:00",
 "day": "2026-09-22",
 "bf": 1
@@ -192,6 +228,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdTZ5RC0yZ3otc0Nad2c0UzJZS3F5YXFYWGV1dEE5Y1B1TWR0R2Y3QlZEVl9pOFNWVVhvcjAzSkZXbGdsQURaaXRYNERuTDNQSjhwVDFrUTVrVmxhc2tmQUJWVUEwSmdCY1RwRlEwZ3B6UVNqUklCdHE0b3JRTG5PbmI1V2JUUGJjZ21ZbllkVElDVk4tbkp5VmlaOVQ0NjlIMDNRbzM5bjgtdkhYa2JtLVI4UEw4WWl5TklQbTdvV1lGVG1abUNmMkt1ajY1Y0FOMkZZU2FOaUNyTWQ4VDhBSG9B0gHnAUFVX3lxTE9Qb2cwdnV3elZ5ak8yWkw0aWVfUXVpTTVXc2ItOUJjMEpmZEd1SzFVYlFwNndhbTI1OERUNlItMzFRWFBNZW9HaVpNR3Y3RGNvWlgwM2JoaHpmYWFMbjBrMFcxcVBXVndiUUFpeW5SVThDX1VJbFhNel96MzFuX1BVSFhjWWtPVFNqbFRFb3htYVZBb20yMW9XLXRKcnNHYnZKXzRUOUNnZ3drM25OWElVOFZwdE55S2k2ZlBGRW8tMmxOYjJMM2VJUno4Q0N2a1hXR3BjOG9IWGtiZmw1MVQ0c285bHVHSQ?oc=5",
+"title": "Vinculan a proceso a presunto responsable del feminicidio de estudiante de medicina",
+"desc": "",
+"src": "El Informador",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ3AySzFPeVcwVjVpTWdwd05JZ21QTE1LQVNVczRKaFhKYzY0cFFLN2hFWndoRlBac2I2RzJTSllYZEtsdnhsNU0tc2RDZHR1N1QzVWFwMWNlUHNlLVRLX2k1bGwxR3FEWGdaM0lRcURNN3BCa2ZvNk5sbTRCVEJ4UFNQSDJDeHBWOHkwaE5rWDNrTnQ2SzJ2cDdpN0NaZ0dSanhmX0taTUZnQUhjd24wMEVRaklROVl1QVV1aHlhSkhTd0xrV25iVG9pUjhyVHdHN3VQTllmdWd6VUhCNW51ZWNha1M1MDDSAYICQVVfeXFMTnZGT2pxcWhLeDZ0OWNzNElnTFFGMDR4MjVJR2NkRURDMGR2OW5XZEwyTjJqMFNJOGhNTFgycmdBS19ISWZueTQ1c2R6ZnFOVnhiQnEtczl1VEpwVXFFVllDbWdKWlVTT2Q3TzZfdGF3VUNhbjYzaVkzR1RoN3R5bzYtZGpCUmpidW9qblRwYnY3MC1rbXRnZzZvY0oyNmgzbFhSVXVDX1dfU0xJaHZKS3E5RFlCN3U5OUJPSU11MU9mcWxONjgyd2N6blhjRjhqaHVPYWpxNUVhNVFKZTRNcnRmRXhrcnR1ang4ZTBUdC12SVlYMExIZUdWZV9JUXVFR2N3?oc=5",
 "title": "Detienen en Michoacán a \"El Kamoni\", presunto jefe regional ligado al Cártel de Tepalcatepec: es buscado por EEUU",
 "desc": "",
@@ -300,6 +348,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcnlNQ0d0SUpBaWdHVGJOX2FuWE5ZVDJPd2N2WHlEQWZSb0NjN2lURGZEQ0lEbmNzcDR2TGtEdmtHUHhUNTE1MnB1eGV6Uk9WeVlCUkF4QVhEZkRyVlF2ZFVJQmZEaUdjc1hnQnM2amh5TnJaektCbFhnWEsyTHJHaXpUUW05ZWluWmt1WnBYQndod3I5UEx6dVpBb1QtdGpsRzdDVU9GWXBCeHFtd21XSVBmSk9mRVJETl9HNUFkck5QV3pXOU5NeHlScm4zczE3eHN6bHJYZHR2Rkc4N0RjeG8xZ3lLcXAySnVyRTMtajk4dw?oc=5",
+"title": "México investiga el asesinato de Claudia Tacoronte mientras otras familias de víctimas siguen esperando respuestas",
+"desc": "",
+"src": "LatinAmerican Post",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaElVTUpZQkFiV2tZY0N5dWJjMC1RdWRSWS10cWJpVDFSemFtSHlNMU54ZGN6M0VWaU5lbmFkQy11bXJjQUNOclhzVmxTbmFaM3d6T1h5eFFuRHFGQUhDcjhiTnJkbmQ1NkVsRkYzdkVXRm1pSzRiellKZDdPVVZBY2pwWEY5cUg4T3AwSGUtaWtBcHp3VTNCcnM0N3ViY1dWNnBTVmNaMzA0QTIyUXozTFhPdUc3YXZjbTdUeE1yQ05DSjlXZ3RKbUNMbGV2U0I3ak1KQWZ1bzBCMTUzOHptMlB5V002UFpfa2lJVEJDVGhwUQ?oc=5",
 "title": "More than a dozen defendants sentenced for working for Mexican drug cartel in Kansas",
 "desc": "",
@@ -308,6 +368,18 @@
 "st": "convicted",
 "x": "Other / unspecified cartel",
 "pub": "2026-09-22T20:34:16+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQcktTa29rNGJGY0Z3dEdsWldybWItY2czMDdFYXBlblRBTjN3OHFwYmt6WWZ4YUpqN2YwaGVKTGlQaEpkeVVoRTZyVFNleTVxcmtFdC1QcWVGZjlUVGFhZ211ekEtRVp5UXZ2R0RoSFh2U0picWl1bnZmb3VFZkFTLU1xTVNDTzh6NW0zUG52VDlQQ0c0QnhBVk1SbG9BcjdtLUdUUlFJa29iTm92RU8zVFE0ZEtHRl9KRGFkMW85bVFtSWotcS1VaW54Y3lVUDZ6SlRBV2I5cWZTc1p6VzFDbHh1RDM5a2c5MmkzMDRQZWl4azAz0gH6AUFVX3lxTE1xMnR1RjhUMFExNmRvWDdhTjlJaGFKeW13cDl3OTdldlZpOExrVGxqbmcyZFBoNWhORWZoU2RSTEF0bUNaWF9RRWRnVDdFV3hJUW1SRDBjODF3OG01YS15dFBHZUVtQ2NlZHEtM0NYVU96eTBNdVdoel9mT2J6bzZOTUFOMGUtNDNXWVkydkI1amRHQTdmOVk5cUVTSzVUaWdJMHF6RlkyeWo0OXdRYmk1WEl5OEZHYVJBMmV4RlhFYzFra2hZRVdnUEhOUWMwb2FNeExPT05CWnFGd20xQ1VQd2JNUzJUOXFlS0FrSC13QjQxSUJKeFZpeGc?oc=5",
+"title": "Inédito | Hombre es sentenciado por feminicidio por la muerte violenta de dos mujeres trans en Nuevo León",
+"desc": "",
+"src": "Reporte Indigo",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
 "day": "2026-09-22",
 "bf": 1
 },
@@ -444,6 +516,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjJveTNrMHNNaTVTdnZaczlibDBFbE51VVhhLWsyOXo4dV9wRGE0bVUzejRLbkZUaVhEeVN0SHRoMUp5ejkyM0hWWnQyQzhjSC13R0wzTElEVFdWN2d3bHRUbGtRSkV5ZVE2cks0d3F2cU9yRzZzaGZNUkhQSmI4Mk1HWkx2dXg3dUHSAYoBQVVfeXFMTVlSdVczekhqN0lBMHdYMVVnSkRjRTl2OWtqejFtTUZoODJXYWtqLWxHNUg0ODJmemdwaUxjN0JIRm9PWFl6MFFkOHUzQk1oNFlDcV9jRzhCT05zOUZ5Skhxdll2YnYtc3VON3VpVzRqeVdlbXZmSjBZblJFVkFfUlc5Z05VNjFwbGNn?oc=5",
+"title": "Dictan 96 años de cárcel a hombre por el feminicidio de dos mujeres trans en NL; sentencia es histórica",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenlYTWZnNEU1UWQzVXJsaHFYamhJSDQ3QmhHTldvMFowdFo0X1lQUjJNZUhMaVRQVW9qSHR1YUx5c3B1cXlaOHF3SnlqOTNBWHdJZVpMSFo5VzhVdjRtYWV6TllQSDR3bktIN1cwWVl1a3RSV0NpSXc0S3Z3czhuQUN5OXExNVZzckNkRA?oc=5",
 "title": "Detienen a alcalde de Juchitán, Oaxaca; lo ligan a extorsiones y crimen organizado",
 "desc": "",
@@ -463,6 +547,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmpiLXhlY1NPN0lVTW9jc3JOa21KcTlxeU8wYVdJREFUek5melhyOTR4MUlLVDhMdHJhQkwwOE82eGJpZGs2N1hJM3FFQmxUY29iS1dJVWhHd1JPNXp6a2dPSy1aOEEzZG93MVFkM2pXNi02TER4YkNKYklMbGJkTHBDWlhvRm1Cd2ZYLUFB0gGOAUFVX3lxTE5Lc1F6ejJPbjVOM0FHYlhlSXJYQk1vYm1rTHoyc25CSlpIdTJNZ0RFN29wbzlnSWU1TVprd0NWODZwbWlPcEZ1ZDhpT1NjYmNyTlJLQVY1WjdEcVBQdFZkdFNDZFVYQjVMd2NMbnpScWNzSVJhdFVZVGpUUnpGZ1dDT1FrSmQ2QWJMcUhxTEE?oc=5",
+"title": "Vinculan a proceso por Eduardo Issac 'N' por el feminicidio de la estudiante Karla Margarita",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2026-09-23T07:00:00+00:00",
 "day": "2026-09-22",
 "bf": 1
@@ -624,6 +720,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbHlTZ2dOb2VOcjdSZDFXa1JHNjFCalFfYkxWV2U2cXNuMWdoWkNmM2QxSGsxRVV6azAtTDAycEhJdy1EQWgwVGR1TlpLekpuRlNEZ3R2UGo5Nm9PaVIteXlGbGxLZno0dFM0MElEdzM0djlQeV9SX2ZTcmJJSzl6c0JETnoyLUhrYzQ0b2k1OEVISVJBZmNGdjU3azliOXJjOGc?oc=5",
+"title": "Homicidio en Neza deja una mujer muerta; la policía no hizo nada",
+"desc": "",
+"src": "La Jornada Estado de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV204R0FLazI1bjNtYUlodDFHLXI1R1ZuNG9EU3RpSjJlc3dQSm1yWGRrcXhBUUR0aVhHVGNRZDJac0FEakxleG12RXZSbGpkQ3owcE5nNnVHaExBa1JTeTRrdEtxTHVoNkJ2RE5YWlJ6enU0X2I2T2pScFpQVVpfMjFjc1RFZzZrUWs1X1ZjR0JIRWg0N3lCRlg4WllkNEMyclF5WtIBpAFBVV95cUxNNFZwbjREUjJjTmR3RDk0X0J5Z0JIRmxzSzY0Mk11SGlxWWppNlhNOFYtbXZibGphd3JJSEY4U0JfWEJiUHVRTEwyTHZEMTFXT0FwQUtkd0NSSzVsblg3dXBNMElpVFI2VjctOXFka3p3cHg0d0NOSURKY3pwbjFtUHdoM0F5TldOMmpwMEp5cUMxOWJfU090WExrYWpjTmJEYTFyVQ?oc=5",
+"title": "Vinculan a tres personas por el intento de homicidio contra policía de investigación del Edomex",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQnZPcEpCS1pVQjNFd1NxR2lFSmpZX3V0TWg2TnU5NnRwbm5nbVBVN1ZaX3ZxNmFXS2Y3LUN3MVZkZWtRVlI4SXc4RVBHaFhYUEtwQjBTb0tfX3d6ZWd5N0VtMGhQV0FFRXJHX2RzYjFoWVBQSTBaZ0JjaWpiVnJpaWNTYWdvUkxFMURCc0xLUU5VSi0tazd2Z2lET1BiUnp4dGo4QQ?oc=5",
 "title": "‘Don Flaco,’ alleged trafficker for the Sinaloa Cartel, captured in Mexico City",
 "desc": "",
@@ -642,6 +762,18 @@
 "src": "MILENIO",
 "lane": "local",
 "st": "reported",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUzdZbGVhUFJER0NlYVhrcW4yMlJhMkp1ZG85ZHBEeTMxclNmcGFjMDY5LWdFbnoxeGV2ZFdxbnFDSlpNUmY0djZQQ05jOFRPa2V3RS12SzZ3ZTNvenM1dTdzdXpUSWktTkRUZXVIdFNjUVp6Tzg0RFBaY2ktbS1ReEZxZUkxLUNhZmFIMjBxZERWMzFqU3ROc1BWVXNVd24wQnVFa3Rn?oc=5",
+"title": "Sentencian a 41 años de prisión a feminicida que quemó a su víctima en Navidad",
+"desc": "",
+"src": "Norte de Ciudad Juárez",
+"lane": "local",
+"st": "convicted",
 "x": "",
 "pub": "2026-09-23T07:00:00+00:00",
 "day": "2026-09-22",
@@ -744,6 +876,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbndJVjRoOC0zNzZmTWlFQ3VPdVNNcXhDSEthcmR4OWVkaFk2cjJXbHZZRjZhZ0g2Sk9uSUV0ZWhJT0tzc2EyMGNiY1Q4NmswUW4xWVEwdGlVN0RzcDA5UUFiUlpaOGUxcGM4dk9nNlI5dTFBMzlWRENWSmZ3anlWc29ITlB0TDFSTG9nMmJEWDhNcFR5ZmlUOHpjMFhadkdnc3FubmNrWExsRzZuV0V5OVpTSTg?oc=5",
+"title": "Detienen a alcalde de Juchitán y a “La Parca” por extorsión y homicidio",
+"desc": "",
+"src": "DigitalMex Periodismo confiable",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ3VwWFhFVHVaTUlMcmlIal9SdF9ZWlNIS3BoeWJVelZGdlQ4dkRuaF8yeWtnRnRfVktNcXlVRHpfNW5xREdkLTFDOHNqa0N2NWU3VWZhbl9VdkYzZ0JqMGhRMEhvbDcxVWVkbUdmdHRFdS1GdWp4aEplTG1ZdDREdTRON0ItUnJOTUlvMEs3UUJ1cXo1Tk9hRUktdXRQRTV1OEFoWkxPeHF4ZHUtMFgzT0ZkYk1jZw?oc=5",
 "title": "Capturan al edil de Juchitán, Oaxaca; lo acusan de extorsión y vínculos con el narco",
 "desc": "",
@@ -761,6 +905,18 @@
 "desc": "",
 "src": "UnoTV",
 "lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMGowRWZMM0FSMXhfTGVUSGhfYmFwd0lybjMwaXFKbThNNTlkX2publpaRERQUUtjbkM2UC03aDNfMXJtcVhFYWNkYklSczFwNUFTV0ZYcC1xMjQySXk5RzNBWmMzbTF4eWIxZVpXbVQtak9ySnNTUGpHNVN3N3VLZnJtZGJmVGprNnpKWm5qNnVSTWZETy1oZXRSUnppVG9ybkJ4bVdmZVRlQ1JIdGE0ajd0SWQ2Zw?oc=5",
+"title": "Arrestan a novio de activista de Ensenada; Fiscalía investiga Feminicidio (video)",
+"desc": "",
+"src": "Lindero Norte",
+"lane": "local",
 "st": "charged",
 "x": "",
 "pub": "2026-09-23T07:00:00+00:00",
@@ -876,6 +1032,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzEtVzNIWC0zTzhYalFpR0dDX0hoMHdFcWx1Ri1QSHl6QkF5MW9TaUpXeVlFQjEyVnpjd0JlWnZ1MWNLRUtLemc4UnZKZDBlbEtJN05xczZJUWNJaW9yREpEeXB2X3NvWEJRUzJ5NVR6Wnl6UzdnNlUxTEgwcHVjcVNvajdhakJLMWVXRkQwQXBBeUw0VnNxc0dOYVhWTmozR18tZFVFZnpiQUw1RHlIdkdLVGlRU0t4V2lfSGZFN3I?oc=5",
+"title": "Vinculan a proceso a operador de DiDi Moto por feminicidio de Karla Margarita",
+"desc": "",
+"src": "Nación321",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaWxMbEd5YTJZNWIxNXU3Um5ISnZSM09sZElyQXNXLVdGenpyR3VpS2tLcGpYdlNYcUFGcFhOS3hzUXhKLTBRbmdQbHNYemJ4QllLRHB4U0FHekVKa1p1OUMyMnNkQlBWUU95UEdMV3hyeE9sMDdZLVpJUlNmX2x2LXZVdGlDMmJRcnV4Z1lNMEVYV0JJU0wyV0YzZkNrYS1iUGlaMHFZZkdNNXplSlVUWVlzdkpCXzJDSHZlc1ZxalR3WkE?oc=5",
 "title": "Gobierno federal reporta ahorro de 83.8 mil mdp por lucha contra corrupción",
 "desc": "",
@@ -943,6 +1111,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2026-09-23T07:00:00+00:00",
+"day": "2026-09-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZEtlY3MtdDM2ZG9XdHhaWkpPdG9JZHhfSFc1bVViRjFGd3FXSXo2TmlTSzNGcFA4V1A5MWlOYjhYejNtX1BIQ0hOaGVUUzgtRU51ZWQ4c0ZoUWVQZzB5T0xmNTVOMFhmRHU0X1E3ZmR2dkJ5Rzd6cTliSHNOZmtnelJDWnhkTndfUnRuSGdvdUZCOHlYb3FaZUtvZm1CaFVxX1hmQXJtbDFDd0tHaU5rdnIyUEFaNXg2ZXB4dWJ5a093dURTWVkwZ0JR?oc=5",
+"title": "Asesinan a balazos en su domicilio a subcomandante de la policía municipal de Mexicali",
+"desc": "",
+"src": "LatinUS",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2026-09-23T07:00:00+00:00",
 "day": "2026-09-22",
 "bf": 1

@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNG8zSElkUi1UYUU4OW1NbXNua2FzTUx1R1I4Y3ZvbnlsdkpWMFBxSkxFQUdkbDd6ZGdUVjN4bExBRFNVcGQ4MFR4bFY3bE1lOUVXck54OF94NXRlTExKdlFWckV1NHV4Mk5TR1NOZXVFWTBsMFBzVmxXMDBwdEMtVE9NcHIzWEFiLUsyc1piN0dnWHdVQzJxNlk1cjNkb1d6NDkwUk9Sakd2OVJFSHdEV2dsMUlmd3p5bE13U2pISkJqcldlS3RJcE04QnJzSWhkbHpTYzl30gHwAUFVX3lxTE9zM2Z5VEpQZzBwMTZ0NEE5dlZOeTBSUUk5emFLc1pHSUpTNkpuZTd2ckFaVlg2eVprOWYxdDNVR1NJeHIwdWNzTDhQR24zczd5NFlzWTRQVzJIVXFSU0NCS3I0Y3MxODVKVHYtTWhmMEJocXVaY3dJVkFWbk9JNTNmdE8yU3VhRVFibTZoOElFeWNua01kelhnQzZNVW02RUM3Rm5ndGlVeFQ0N2ZkYUROa0w1UjNRMklrZ3NOeFprWGg2NXFiVGJadWtJZ01QODRpVGt5Sk5jZDVUdGgxaE52eU1Salg3bHQ2SDdKSkJZMA?oc=5",
+"title": "El general que venció a el Chapo Guzmán en Guatemala y después fue acusado de corrupción",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2020-08-31T07:00:00+00:00",
+"day": "2020-08-30",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZTJPRGQxNkZoMEJiMWREekJPTmc1aS1LRXJ4MnpXb05PcXV4a3ZDLUNoQjMxT01SQUlBSVJXTDlMZzFORXNnTnd5cldOWHdVemhya2xNRmdqLXp3YlJiTjhqUnNxcFFMbEJtcnVyRTRWLTZCREY1eG9UeldJVTVlZHNubGZYeWNDYXl6ODRERmtaa0x3SjRJc0o4RDd3bjAyMXBnSEZOX1lkazBLQVp5SzVqX1ZINmNDQUtrMDh2ZTJmZ3BaVlVGYlQySFQyNUZIc1Y0aGFsMG1xOEF1MkE?oc=5",
 "title": "Ex pareja de Noroña lo denuncia por corrupción, lavado de dinero y delincuencia organizada",
 "desc": "",
@@ -7,6 +19,30 @@
 "lane": "fed",
 "st": "investigated",
 "x": "Other / unspecified cartel",
+"pub": "2020-08-31T07:00:00+00:00",
+"day": "2020-08-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPT2M1cE5nVHJNSkpDUmx5aEdGeUdWSjd2ejhEWnhfRE1VemVXRGU5aUJ3SnpEREU5UTl2QzFiMEdPSkl0MXc5cHhsNEtuTVdaWnVLWjJXZmJGa0hWeS1xdU9PVzNSUk5lOXhSWklKV2ZpekstS0JnaFVhUEl5RzA3V0JnOERoZ2dTdEoxYlJjOUlmaTlkRkpmNHY2LUFmTzFJTmRFMXJNY2cwN3c4Mkk2UEpHNXBtWkJVY2dQSWp3eGJVTDFONTBiZ0JOVFk4UmF2NFpwdVBqZEVka21kbDNv?oc=5",
+"title": "“Yo lo único que busco es justicia para mi hija”: mamá de Miriam, víctima de feminicidio",
+"desc": "",
+"src": "El Heraldo de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-08-31T07:00:00+00:00",
+"day": "2020-08-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUFRJNGNmbEkxRWFkeTE4VVgxbnRua3lxUDA1LVZIVzN2dnFCV0x0WFdOVTRIT1RMaUlfMldyYjA4SWhjTF9MczhhVHpUVDJUR2JFX1BiWm9HNkVuRk45REJPMVNxbF9jN3JqRW03S0lhWmxyVl9rbXlfOFVtbnJTNld4QmY1bWZZYlBEX1pXYlFtNUVJTmFDT2xWSWJiaHBDSkR5XzVpdXBGYmtQSDhSN2VWRERITlpoWGh4OVdTQ0hiUTI2aEE1bHc1MUtwWnhVWUw5SGJ4RXpkMmRCOXY4RVZn?oc=5",
+"title": "Ya son seis soldados muertos en Fort Hood, sin incluir el asesinato de Vanessa Guillén",
+"desc": "",
+"src": "Los Angeles Times",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2020-08-31T07:00:00+00:00",
 "day": "2020-08-30",
 "bf": 1
@@ -28,6 +64,30 @@
 "title": "Reprochan madres de desaparecidos inacción del gobierno",
 "desc": "",
 "src": "La Jornada",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-08-31T07:00:00+00:00",
+"day": "2020-08-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdU80QTk4M0ZaQnhodTBMaUNMN040ci03ZGhEYlNOb0Iwemh1VkhIdzhnQURiNUZ1Z2F1MGU2VFZCMU9qNXRVRFhYTlk2Y09ZXzNfMkhzVk9sWWppSmh3aWw1NnlNOXFGVldMcWNra3pKdkItTmt6UVlyc1dyRXlmS19JM1puZVlJQlE?oc=5",
+"title": "Danna, la mujer asesinada número 183 en BC en 2020",
+"desc": "",
+"src": "Semanario ZETA",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-08-31T07:00:00+00:00",
+"day": "2020-08-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOTkyRVpTZFB5Y0NneThJaHdDYXNpWVlqS25ZU012ZUdKMXdlS0E0RmxWNEYtQ2U3VzFJLWhhTml2UHl5TW5TLVVhUUh3X3NtOUhqOHdwV3Bmbks1LTZnRWdYNGNVc2dUMjN5aUE0QTFCbE1jdk8yVC1SbWpUS1J6ZWpEMVUzRC04ZE5lS0NaTEp3eng2SnFkM09hTkhNclhBV0tOVnJvVDFaN0dpR1RwWld6QUxULXh2ZWJENU44WjdpbFV5YnA2QkJ0SXhwQnZRdkd1dkFKQUJ3d0xyWkRnTFE2bENmS2ZOREFfVko3cDV2NXBKTi1XNk40ZC16cEtVWEgxaU9RUTg5cXc?oc=5",
+"title": "Después de 7 meses, encuentran los restos de la doctora María Angélica Landa García, desaparecida en Puebla",
+"desc": "",
+"src": "Periódico Central",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -64,6 +124,18 @@
 "title": "Un homenaje a los 80 trabajadores de la imagen desaparecidos",
 "desc": "",
 "src": "La Nación",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-08-31T07:00:00+00:00",
+"day": "2020-08-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamNrWWpHS3p1S09iWnVFcmtrUnlpVXhjYVlSZ19NMmVWRXZod1ZkWFF6UlBoREV4Rm9WS0JBSmdNdlZiaEg0d0NNbGNUbFB2TnBmZ1ZrRG9CaUctNGluN3JRTTJNRGhkQTA0aGdaR3JENWtvWld5YlBlMVVwcGRSdEFVWUJGUWhpX0pNcG5FYUtVRjZoUl9fX1JndE5BVkQ4UTVONExicWd6aWFBSkNfM1RUNDBzaWc?oc=5",
+"title": "Imputan a feminicida tras asesinato de su pareja en J. Augusto Saldívar",
+"desc": "",
+"src": "ABC Color",
 "lane": "local",
 "st": "reported",
 "x": "",

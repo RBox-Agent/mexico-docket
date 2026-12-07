@@ -84,6 +84,54 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOODloaG1mekRSdFk1RVM2WVBhNDVJMXZyNUtuTzhVTTA2aTZrOHdqTmNxWDF0Wk9wdzJzVUZDNE5ETTBxNEFmRXNfQ3pHZVc2ZGtBOHl0ckJ1aTEtLV9MZXhHdDRXSFdaMW0zaFNkNENGWUcxcHdKcUZkS3d0XzZydm1NMVR1eW0ydmkwa3hLaWhhd9IBkgFBVV95cUxOWGE3V2pIWXltb0hscFlPWjY4aGdXQnBQRnNhTVEyUGJrQTJzQlA0dUk2RHIwUlFQSFVOSElsQnFaWlc1WWtiemlJdEMwMEJKSHJnaWlySWJLTFRHc2dTbTRzdG1qNVFwaVEyUHdMSFFWZm54cWlkaEdrbkNQVkRrQmhNVWJpNW13emtaeWtHMU5Udw?oc=5",
+"title": "Sentencian a 50 años de prisión a hombre por feminicidio en Torreón",
+"desc": "",
+"src": "Telediario",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2023-03-15T07:00:00+00:00",
+"day": "2023-03-14",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQNW1vMDBqcUVhNnZ0aXhnNVQxOXFJRzByV2I4SWwyUURZVmN2clB3aG1JLXlRZzFOaEp0VmpqeWY3c2VIR1N0QVNNMzQxWXVBcGZtUVN5c09NWGFJZEFsZWFnYmx5TVI5UjM1Q1pDV2gwUWF5QWRkb2N0eFlwY0lJblpwVXZsQUF4R1FEV0RGTS1tYkU?oc=5",
+"title": "Matan en Cancún a 2 agentes ministeriales y a su hijo",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-03-15T07:00:00+00:00",
+"day": "2023-03-14",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUGxZdU0xNEItTld3UXk4S0RmXzBFZ2xEZFVaNlpWcldDUzVaSVlUVXZFY1BfN0cxSDRtTVBtQjUyYTNLU1I2U0h2bnE0dlVBQjVhTUdGNmI5d0tOX2hlc3d0QlNkQlVyTmZVUWszRUpOc1Z4aFRyeFB1S25HWHdEVjZrZ1lqQ2htdk42bDdtNkRRZVAyS2RvaGFjQQ?oc=5",
+"title": "CNTE Oaxaca exige justicia por feminicidio de profesora",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-03-15T07:00:00+00:00",
+"day": "2023-03-14",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZENaN0JIdVJDbVpVU3RDSDF1SGFBc2dKTDNsRFNpMjdUamlSenpfOHR4VjBMSy1wcHlLUzFlOXhDYkZWemhHb1hxenBfQnprbm1XcDY5eF9QLWpLa2J0eThjeUZpem9MNDZwaVhkaUNMNm5ycHBZM183YnpXUFZ1RTZRaVBwTVM5dWtXY0dSTFdmb0tmdS1haUxhR2gwTE0?oc=5",
+"title": "Tejiendo historias: las mujeres que bordaron feminicidios",
+"desc": "",
+"src": "La Cadera de Eva",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-03-15T07:00:00+00:00",
+"day": "2023-03-14",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT2tMUEZoanJDN25SYU5zU1B0ZGNzMHkwemZNTWJkUWllS2hmQ0RTQmkxb3NNdHJBa2x1SFBHY2NyR2NmYUw2OU9Jakw2QWp3MUJINS0tN2hwMGxHREptTl9VSzJtckl4S3Q3QW1ZeWhNcUQ1TzFQb0sxelI2U0dFekxwTW9yLUprSEdDdVdmX0d6ODFtMzh1MmhhT3RabUJjeFZsN3VJXzVYVVp0R083QzBR?oc=5",
 "title": "Una empresa del caso Negreira, investigada por un desvío de 22 millones de la RFEF",
 "desc": "",
@@ -137,6 +185,18 @@
 "desc": "",
 "src": "VOX España",
 "lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2023-03-15T07:00:00+00:00",
+"day": "2023-03-14",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTGFmWURqSUNQTUR3cUxQNlZPSXAwTHV2MVlZZzBwa0FLQjNvS0pGM052OXdCSHdkaWYtYUlUZGVoS3lHU0xVLTNDNUFqbEs5NVExcXEzRmJNRXp4dEZ3eW1IZzYxOUxvMzBMTFlHdGhNWnJJVXRnWGRjdWt0QzJQY0lRM0xKMGs2YVZPNWxPZ2NVMlNDYVo4dHZSVzNqZDQybEFhaWlnVkl2dDFkbzkybFlYWUZud0k5dzdtWXp1RU12UQ?oc=5",
+"title": "Aumentan sentencia para asesino del director de la policía de Isidro Fabela",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
 "st": "convicted",
 "x": "",
 "pub": "2023-03-15T07:00:00+00:00",

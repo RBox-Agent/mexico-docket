@@ -24,12 +24,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQYlVnalVFbFRxQlhxTFFzejU2RDU3dXBMQVk4NG5hcG8xd3VhUFV0d1FrRHFPNEhIZkF1Z1Jmby1wZ2lwY0hkVEdjOFFOeUtzcnRKRzhldWlkVllmeUVwNy1BWkcxaDJfYTk3cVJ5cGN1QWNGanBmM3pIRWo0X0VWNkZUemJDMmVnUVQtaXRoY2tjaEJSMWdLQ1duMmY4RWFMeGRGTFhOdkRkbVNzb01FcHg4QkYtYkJHbFIzTFY4RlA2MFUxTTl5bTB2X2NMSEV2MWMzWi1n?oc=5",
+"title": "Alianza de Medios Mx se suma a la indignación por el asesinato de Lourdes Maldonado",
+"desc": "",
+"src": "Proceso",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZnZvWUlLZk9yYVZIRFNzMHBYVkUzRGx0T1Q4MWZxY1NhalFFYkwwOElKdTdwSFRpUUw2enNFSElTdlQyb25RQ1hHbDhyRVRGSTJvVFVsM1pyMkZHLS1tbF9QakNJTmlDS2tlZ1dPZG4wTFFwQzViSE1oamFjWVJIZzdCNzJLU3FQYTlkd295eTh5RGdGNlN3NHJMWDdWcGpnUm1Ic1UwM1dHQTlBLXpPdWNweVdQRVB5ZnJITTM5R3Y4dWFvNFlCSEVzMnBScE1ESEtQMDRUbXpHUQ?oc=5",
 "title": "Matan a periodista mexicana en Tijuana: es la segunda asesinada en una semana y la tercera en 2022",
 "desc": "",
 "src": "Telemundo",
 "lane": "local",
 "st": "reported",
+"x": "",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa3NFNWpDbzJrOEtvSU1VMXg3UWpQcDlUajMyRmlWeEIyLWdpbmtQVUFsV1VfYUVpS096WVBXRXVXeFM0bkk5aWxaV3RkOEptano4NmRPNnlVVHZIeTFuQTRfRE1pcGd2c21MYllnMF9IUjVFOUpvblI3OVdzcVBYZHlvRUV0WVlpd1gwVFN2RW1rbEljVnU1S0M5M0xDU0I4dkVYRnlQRVZyLXRTU2JOX3BVVkdUbWlxWG43VnlpUUZfWEl2bkZicXdBelVMd2tBOTJhZTA5Y0V6SVE?oc=5",
+"title": "ARTICLE 19 condena el asesinato de la periodista María de Lourdes Maldonado López y se une a las exigencias de justicia",
+"desc": "",
+"src": "article 19 mx-ca",
+"lane": "local",
+"st": "convicted",
 "x": "",
 "pub": "2022-01-25T08:00:00+00:00",
 "day": "2022-01-25",
@@ -43,6 +67,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa3RvVHUwWUZuaTRxMUNNT2dBVnViNURVQ3RwV0doSWwtV0UzeUphUVdQNkphUWtVS2toVGVTaXM0VGFuaEljQWo1cEZIQXNRWHk2dnRJdEtqUzNIeU1LcTJGLXdWZFd3dDU3MmlsRUQ5UkdCREZDT2NzbDZERy1hNjk0Sm9YZFk0UFhmQUlMa0pQbmJWdlJvdzZzU3h1a254R0w0ZHFUd0REcUhZVUNKZVhKanZrUlNaWDd0S2RwWVN5aHk5dURxRUhIQllsakpheWk4d1NNRUpjQ2Z6eVVNY0J3?oc=5",
+"title": "Balacera en Hotel Xcaret: Detienen a 2 involucrados en homicidio de turistas canadienses",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2022-01-25T08:00:00+00:00",
 "day": "2022-01-25",
 "bf": 1
@@ -96,6 +132,42 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaEY2V3NNZHloT2duX1NEUTljaTBJQ3M0cklieW5sR3BIRzB2QWZzN2lQWmtBUVhyWG5sZEh5NmI1MHZLeGRnLXozWmFVRTE0TEc4R2pxOHVQWWJDRV8yck5xRjJHTE0xVzZlcHFxcGpvbjExenRVa05vZFMtMkFwNGpmZGJabWIxRGpTSDFuLV9fTE9zdXpoTllfbUhwV3VsRlHSAaIBQVVfeXFMTm13aldKaFRUaklnMkVsQmlKSWxYdjNfTnd6X3hVNkxDOExhdFptRVFBZFZHaURudVhlV053YldoX1ZDU2M1aGN3Q3Ewd3hURlpROXRCTVFiaWxzRjc2Qk8zWEZwSmZhWEQ4SkFxcThmR3ZWdkZZdkw5dnM2eENsbXpVaG56UXNoeG9mNldmQXpKU3c3cElkTXhYWTRDdUJDVEFB?oc=5",
+"title": "\"Periodismo en riesgo\": Protestan en México por asesinatos de comunicadores",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaWUtd1pSQTBDbWItbWN5S1ZjZzJmR3F4a0pPTnZfS0VFdGVOdzJNTlNjamVxSm5leUxndFR2cVNGTDFLcWtBeXNHX2lOV0ZNM2dFTmtTazd4b3VpelQzOC10RDNMYjdBNmgwVWV5Z2lBWlptV3U1YjhwWDhzelRoSkJWSFlxTmxWS3pLc1l2NVdUUFNWMGwxelZ3eTBUVDZ4dm040gGoAUFVX3lxTE9ReVpPbkZTcmctWlA0Y0FZQ3ktTWpOSDRPMi11UFl2UTBUa2lFU0pIZ1JjN1NVVEwtRm56Q3NHVUI3b254eUxZMWpTeFFuNkVWVFNJVVU3N2wwSjBVMFJDRWZIR3BmVDZyeW80SWNjb29ESlZmQnVFLTVSQXZuYlFkZ2ZSSS1uZWVLM0U1UTJReHozWkl3TU5Bb1VUY0FMcTN4TUdxXzNsVw?oc=5",
+"title": "Matan a disparos al fotoperiodista mexicano Margarito Martínez en Tijuana",
+"desc": "",
+"src": "Committee to Protect Journalists",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZUtjck9NZzgybnNpWWMyUUVzdGJSVTg4Y1M3Z1VRODlsTXNwbWxnS0FTUFVQYnhnR3Z3U0Q3RFpPcXdpYjVkT1NYWXJfS2pmeEpUZ2xxY3ZPcDVfTndBUjZuUVo3VzFTdUJDS1VfbW83dE5Way1mQm41T2NQZWVhOWdBZmtnVDRoM2JnQXIySy1VdnlQanJ1N0RDMTBqU3BjNE9yc3FFd2V6Y0Q2MXdOWkJfSGNSQ0xC?oc=5",
+"title": "La representación de la Unión Europea en México condenó asesinato de Lourdes Maldonado",
+"desc": "",
+"src": "laoctava.com",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcnhULVJUcWttMXFHVENlLXV2R195c2VtNVpyWDFKMEE0UTBZdUE1QWo0YjB2LVl5MExhekxURHpkOWtfX0RiTVM4SWZnVHhpTkxUUTVoT3UyZ2F2Q0lNQ2o1ZktBc1BhbFBKSmM0aGhWYkRRUGJaYkR0aFUwZjdZT3JuQ2JnazAwTjQ3a0NMODZZX1pJZ1l1QnZzOG8tY1N6WTctQXlpQ3FVaVhoVUtZMDlMNE1reWRN0gG-AUFVX3lxTE16aXNOOEJ1MjhFQ050R0lrQ1lSbEVVV2ZTUlBHNmlUNFlZX2dfeEowWHJ2YkNZR0U1aklxZUlUSE9TeHF1LUlXYnNsUUIwbzJlSld3c1kzTGNYU1pCcFNtWXU0d2g5bzlxZnFSRTdiY0JwSkxIUGsyWW4ydGw4MXhpWXJ1cUJzRWdIV1luNjFfUjV5b1hqU3VsLVJodkFiOTBHN1k2anptaDZSZWY3MmxQWDc4b0V3UmdiTl9QblE?oc=5",
 "title": "Six men charged in plot to smuggle weapons, ammunition to Mexican drug cartel",
 "desc": "",
@@ -115,6 +187,30 @@
 "lane": "org",
 "st": "convicted",
 "x": "Other / unspecified cartel",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMXNEZXRxUU9BZHU3WWotcDhlZl9YZnV6dEJvalU2dU5hZzRyRm1UOXFQWGotNzctQWN4LVBmdVRYeEo4bmZ0ZDZ6djNrdjRiUjRrSmZiZmZkQ2RIOG5BNDdtckptODVRZ1hIY1dJV2hQYWFrQXl5dmc1dWNZRWNkNnBuNy1Bd0JDX1NnVjZOeS1ZWUVpRXZUMmkxcjFpOHdmOUNCNUY1Sl9uOGlEeWlJSzdaVzR5OFExS1ZMZmI4a2JNcXVWUUFyeU1QOELSAeABQVVfeXFMT2dLOXNzRHlHNE9rZDRURmY0Uk4wa3N5dHNOMjhxRUlmTW9MRWNhZ3FxQnVtRndyWXRLX05FZ0VWMUwwME1MMXItVk5EMGNNVEVpOHVjRXp5d003QmlMb2hYZUdNWkVlREFFSHdkVnVZcnVnUkVLVDJkSlgtTlk0VHdxRGg1NDNueUZmTkZaUTdDelM5cENuZ1J1M2xwU2dyMVlReTVReTVvSy1lVUVwdElPVnlnVmlQQjJaY3NrRXdlak83bFA0d2l4UzlVenlfTllIejh1Z0NCVHlxN09qRFI?oc=5",
+"title": "Detenidos dos presuntos culpables del doble feminicidio de Nohemí y Tania en Ciudad Juárez",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2022-01-25T08:00:00+00:00",
+"day": "2022-01-25",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa05ZZUFSZDg1OU5iQWZMVjI4TU9URW9aczRqNUZ6bHFpSXFYM3ZfODRjODM1WWhRQXM3T1V0QTNJTXdmZHJjWUtMM2tJSTd1b2ZieHFNY2lldEFSMHNtOUhSLWJyTnBRbzdlRFl1U1UzWnVvMFhGZHZvWkVrMm9KMHZDOHZoOXhybm52WEplRERLNWc3YndPVDBwRWNESW9GSWp1WGtZNDRHZ3ZoQUJwM3BCdzhzaGxsWjdKdFhrTUlVYVRCcWs3ckpWUUrSAecBQVVfeXFMTzR2VjBjZlRrUjBSY25DQ2xvd3dFNU5ULVN2TEJsOWN6bVFVam5ELTNiQ1FPOVZQcVRtZFllSVk3VlZYYjRZOVFpazZPTGJNaFRycWZ4dGVVdHNmSnc4ZmlmTUE3TVNIMzluSHRtcWtSYWNubWRQQWlxZVhRYk16bklUQXFhNFBEWkZFcElad2txYWRMcktYRUpCN0NYR3I5bU83dXduV0RrbS1Vek9oWUlhMVprS2NRVWtEclpqbUE2bXNjYzhzeFRmX0FZcjhIWFdrNk16V095QS1wUW9uX3RMaENfUDhv?oc=5",
+"title": "IPN ofreció disculpa pública por el feminicidio de María de Jesús “Marichuy” Jaimes",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2022-01-25T08:00:00+00:00",
 "day": "2022-01-25",
 "bf": 1

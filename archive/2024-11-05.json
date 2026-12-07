@@ -1,10 +1,34 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNYUNhSGtTMkstYWNaWjhEQkF3bEVnRGFlbUVXdF80ZVBCczAxVXhRcDl5WHRqRENxbnUybi1hV18wMWd3TVQtTm5tLUxId0RpTmRKbnd1UnBsYmZSODQ0TjczMnlkZVZfLUItSHFqLVpueGVKQ0FuajNDRkktdEdDNk1jVGJoNHNqbF8tQWVtTEpFYkVvNHdKN3JsMW9CNXB3QkxiUUlkOF9TY0ZaeXVTLVpSMnRXOUg3Y2Y1d0ZfRl9WYXgzUUN0eVQtRFNSZ3FTTURwdVBPZW1TZw?oc=5",
+"title": "A cinco años de la masacre LeBarón, Galeana es uno de los municipios más seguros: Alcalde",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2024-11-05T08:00:00+00:00",
+"day": "2024-11-05",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSmp5MTQxUWd2dUoxOHd4ZHJMc1liMWY1dUdUY0dPQnJRV0Riamk0ZVMwMHB5eUtyLVQ2Z3VzQnFhaGY2YmJnUnRPOGJ3T3RfTUhjY0xfTk5INjRoUGZxZEhuVzFQamFjYXI3RF9ZbkJraFIwSHNGbGF1WE9mM1RGUTYyQUpkaHAyTTdSOTVCZENHR0JMRHFubU95UzUwcTY0NWw4X1ZWbnBrRFI1RmZsaENBZzM5eF9HOXFlc2hEZHBRV3NqUVBTU25DSGVzNFFpbnlyMnNLTmRCdlHSAeABQVVfeXFMUDJwY1M0R1dpTDh2SGltbWpmVllKTFZ4ZTdfTmpwZ2p1d0J5TUFPTk9GR1lFejJaanlEODVSbFFMX0VpM1Zvb1loaXRJbVpCckdvVnBQc0RsWjRMLVIxWFlnQzZocFF6ckF6ZTNiSVN6eVhFaVZxdm5GeDM0NjBicGlYNWxBa2dWY3pSbG5WbU1zWTBLTm1Qc3VqelktMHFaMzZLVnd0c3J6TTJ0cjVkVjh1QmM3ZldwNDU0X3YxNWN4ckVNLUJma0JwMkV5ZmdyWUEtV3ZBSVRlNUlISnM3Rzg?oc=5",
 "title": "Video de policías del Grupo Terna acusados de extorsión no es actual",
 "desc": "",
 "src": "La República",
 "lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2024-11-05T08:00:00+00:00",
+"day": "2024-11-05",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOWdJMTNVQXptZmc4MGZTdzhVYURaR0xiQmxGaTI3cVhSeXJHdVZBekJKb2xPWWxfM09Xa3p1T2FtZnlKN09wdS1YdFA0UjJxby1kRGlmZnFfUTQ3bnRScE4xR3VfMklidE1XdDVHamswOXVEb3VTTkVfYV9jdXAxZTlFWV8yWG9jWG95clV5RmZNWTliR2wzcFFRSENGTzNMeDI3Uk5TR3NxaW4ya2VudTEtT3VEUnJOQm0tMkp1MDBkRTFVZXZWeWZhLUFKNzlBXzlUU085WTczbjFfemVscUxn0gH8AUFVX3lxTE5yUjd5dTJzUHpyc2JwOHBaSzZmM2ZyMWxDMy13SzlpSE9XSjNjbXU3cW1lMGJuTjZwbWY5NV80eG1VODRWeV9VYnZjd1VYbGFjNWNBOFM4dHhzeGNpalRkNmk4MFV3TTQxMzkxYlh3WWRDNmRWM1NEVWg0eWRaazkzbkIxOXRXekhxWkkybVBVMHRrbHV3QmE0RG1nMGhIVUJXSGF5UkY3dVp6RUhpUmZuSGZObUdJZk5CSkpEQldjZC1nSWxldS1RRG9mbVhlcXJ1TE9kbFRXWVdJS0ZiTHhRSEpWdkVpcVJBekFMdjlvX2lWRUNJOFdGTTVKLQ?oc=5",
+"title": "Capturan a ‘Mafer’, líder del Sindicato de Taxistas de Cancún; lo buscaban por el asesinato de un colaborador",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
 "st": "charged",
 "x": "",
 "pub": "2024-11-05T08:00:00+00:00",
@@ -96,6 +120,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS0NCTjFSNVVjdHpvdXlfd0h6VTduZVdidEZnTDdtUXdlakZtUWRKU0VKVnBjcGhDNVdiZk9hbl9GSHpkOUpmakNKMmJYX21BNDJIckgyMTRlYkR0RUx5OF9kNDBmVGdsZXpOQVNlcGxYemlqSmVGUlFNSHIxc1JEaVBGZWdZRGhJamFubnBYLWhjbENUaGtORnJfMGtIcGxRNGtvTWlVWkJXUQ?oc=5",
+"title": "Detenido en EE.UU. el acusado por el feminicidio de Fernanda Nájera",
+"desc": "",
+"src": "Diario1",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2024-11-05T08:00:00+00:00",
+"day": "2024-11-05",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQ0ViZlR0bjVqMmMzT2Q4Zm1mNmt1NVktbEhnTTdjWkpYTTFFMHBPMG1tQ21yd2dtZDZFRWw2SnJGekNRRVZfdlMzTlJScXhDLURCMkxERFltdHVTQmtqUDE2UFpmSUI2MnRhRTdKTkZPNWx0QU9uREdETEE1ZHMxV1dPRmdWMHU4aFQ1aVFPOVQ3NnBSanhTMnZIT1JDOTV1NGcwdjNqUEl5cE0?oc=5",
 "title": "Capturan a \"El Fantasma\" en Sinaloa; exjefe de seguridad de \"El Chapo\" Guzmán",
 "desc": "",
@@ -151,6 +187,30 @@
 "lane": "org",
 "st": "alleged",
 "x": "Other / unspecified cartel",
+"pub": "2024-11-05T08:00:00+00:00",
+"day": "2024-11-05",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZzVpZUkzcEpRQlI4ZzJHQzNRTW45VEhQY0E1OTYzNDNjZTBMcDNac2p0QjJwd0ZXclFIN3hKVThuZ05Qd0wzNGFCNzZXRUlHdUpvOW82NG9VZzdWOThDeXJvdk04OGRoYVdfdW1MclQtX3dhRy1PMnQ1LUdrOUJIaHhoSWFCS2VzOUt5dzdsYTZGMTNSOHhucmxaeVFLMTBGS1RmdHJzaUowMnNRZlloZlRINXFrVG83N0dtOUxR0gHDAUFVX3lxTE5WMS1OZVhocUFUZnVtdFF4OEhNT1h2NjZYekdfTVFWTmhLVm1GNEpFdUt2ZUtkQmRhWlVJaHdkZkZPVmVvdkpwRXBnNE9HOU1WY3hGSHhfbmlDVEJKN1FGWjBGUEdaN2Y5aElJczBvdHpRbnZRZVY1YnI2a3BKRnlkYTZWcERVNGpxd2NyQUw5dElMUWZKQ2pKeUxDLUtKMFp3VWRybXJ1SjVGZDNhc2Q0MVB1ZzF1dk1wZlNOdzVrSnJyTQ?oc=5",
+"title": "Capturan en EUA a salvadoreño acusado del feminicidio de Fernanda Nájera - La Prensa Gráfica",
+"desc": "",
+"src": "La Prensa Gráfica",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2024-11-05T08:00:00+00:00",
+"day": "2024-11-05",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3BrVl9Rb05leVBLVE9Sc2d1Y1JFYm9weC1OTjhkdkhWMFR5b1ZZRlUzcTZZaVRtdHJraE5kNURhZDU1ai1DTlV3UVlhV0ZVWml2Q2ZXbkI3QUhDaTVIcWFVQW9PajRmQkwwdkktUGh1UHVRdEc0QTNxYVdYaklzbzY0SlNidnh6UTRaV1djNHhxLWd3MzhIM2pPMDBIZ3dVS0Z6MXJfWjItQ0thcXNEbXV0NHJ2ZDZESnF3a0pDUQ?oc=5",
+"title": "Capturan en EE.UU. a Michael Murga, acusado del feminicidio de Fernanda Nájera",
+"desc": "",
+"src": "elsalvador.com",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2024-11-05T08:00:00+00:00",
 "day": "2024-11-05",
 "bf": 1

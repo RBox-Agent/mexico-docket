@@ -24,6 +24,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GRmozU1FKcG5RcTJQSlB5VVRPNkxpN3JYTExHTTNoWFNhZlhCcWVaMENiVXhUNnR6aGlzMld6X0tJaTV6X3VjVU4yeGNRQlU3ai1pNl85OEZKa3RTbnVvdkRsT013cG9aNDQwTnF5MkdDcHdYcXZHNkRqRdIBe0FVX3lxTFB4ZUtQWDlEcVlMWjFBWFZ4el81bVVmdFRSbTc0aUJtNzMyaUEyZXdCS3RGUG5yQmdDbEYxSW9vXzZOQVhpV1NfM3VYWVctSERjbEYwR1J3VWRZZmJwaUROc2gxZ2o3V2NCcmluVUduUDJiV2EyVmhTUXljaw?oc=5",
+"title": "Antes de los 43 se acusó a Felipe Flores de plagio y asesinato",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2016-10-24T07:00:00+00:00",
+"day": "2016-10-23",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT0kwb0s4OEhCRWZPaF81Q3QtNXFMWlNiUDQ4RGZHQ0VKLXI4UG53eVhYWV81VmFObzRibmwxM2syUUxuVUdCekhfNDVnOWsyT0NSVzZiN3hDdk5VTzdLVXczaENXemp3cEhpeE5VTklqUUlCYUxqODdDTDhpZkljY1FmNNIBlwFBVV95cUxPTXdPUEtBWEowMWNWMElPMlQweERjNTdvNFZSd3o3Ynhva2pRd2JoNExvck9Zc1RPbWNXdEZ4VlV6S00zbDkxckF1WV9NRjlOb0JmSTR0d3lHZ3JXY0FWR1dYWUJjZXRyMVFKcTdJdE83YjZzMDF3RlZ4X29uNV9FRi1BaTVIQkN4SlpHZDI4VEQ0a2RVVE9n?oc=5",
 "title": "How Mexico’s Zetas drug cartel uses Spain to ship cocaine into Europe",
 "desc": "",
@@ -60,6 +72,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcURvYkE5ajBJakpLRDExVmtrbGxuTGF1V1VJVGtvZ1NCZmZhLXJMeFhsdEVfWXcxRm1LMFExUWhmekx0RDhkSzFJemkxUFVORVhIalB0NENHRWt5dkEtbUZWUEJ2eUVVNXR5b0FXQW9BRFlrTkxzdV9EcTVhSUNYQ2FwcnR5ZG1CMjFTc0Jad1gxVEJZcmUwTjJNXzFIYkJFVVRFRUI1LXRDaVJDZDVj0gG0AUFVX3lxTFBqUWFYRkt6Y2V1aUFFMWlYSnlsa29jWTVsWEtZTzZOZGJOdWsybmZpSHVNM0oya3ItQmZkRU9lX2M5ZEFuTGdWWlRNTHNTMEgwQU9DS1NOcmduOGJqTG1XOU01bTZVX09IZTJqNVlNclpwaWhPejJTR0I5dWQzSWVVbDZjRE9kV1JUeVhfbmtHYUpGUGktek11NFU2azFGQVFkNUN2ZkxKNElLNW53S01SbTlJTA?oc=5",
+"title": "Tentativa de feminicidio: acuchilla conviviente frente a sus hijos",
+"desc": "",
+"src": "El Popular",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2016-10-24T07:00:00+00:00",
+"day": "2016-10-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUjhTODNEOW91MXBnN0NDd0c5VTRxLUJ0ZUFuTzMzcG12aXFmT3c1aWlBS0V1cmRELXMzTHU1M0ZmSk1nZjJTY1BJQmduWVNNN0I5Wi1YeG04QUVOWWNab0pQNXVSZnhsck5ZSlBtWVhnZHZEcjdvN2Q4T1RyODlGYWt6TDJ0eldwRk9yX24xWWg1VzJTa0RhYV9VZXJnbTFLNHdlQlkyMzdRbl9ldkhv?oc=5",
+"title": "Doble asesinato en Santa Cruz: ¿Fue crimen pasional o ajuste de cuentas del narco?",
+"desc": "",
+"src": "Urgentebo",
+"lane": "local",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2016-10-24T07:00:00+00:00",
+"day": "2016-10-23",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa0xDbHhxS3JBY1JURTcwcEwydTlKZG9QRXJfSllJdjdkZ2ZtLVVqYmxQdGQyRmtGVlpRUVVHeXpTVWhpZDBHcFlqSU13UjZVdHRJd3ZJSlpyellhYjF5Y3d3alNuWHpIbEtWWWNySWFEMXREb2gxWFJ6WUV3RXgyVmdHUWhZdWh2U2VqOVE5b1VuZF90TW9WMDlQcnJyMEtkY1RkYzE5eDdBSHFZeXJCVTVZZU83WjZxalBn?oc=5",
 "title": "Viceministro Gonzales: \"Yo no estoy involucrado en temas de corrupción\"",
 "desc": "",
@@ -79,6 +115,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Sinaloa Cartel",
+"pub": "2016-10-24T07:00:00+00:00",
+"day": "2016-10-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUXMzejNRVlZBZDNIX1JQMFVQOHpCcEhHQzI1WDZINHE4WDdkZlc4Qm1LcDZpN041OE5EbGhfUWl0MDExMzVUUktoTnNrNUxGaGk4NnlxdWF1LUEta1ZzSnh3NHd4ak9MZmxtQ1BzUzBCSmpreUpjSTRJMFdLTTFacVc1VDBaQ0ZBeVM1UVBNWHkwcS1aaHBHaXRCY2NiTVhfVm0teGhTY0VpX2E4NjZ3a0oxUkRGVVpOSlkyZlUyTDRyVlRXV3JWNQ?oc=5",
+"title": "Hornos de exterminio, tortura, ropa militar falsa: las prisiones de Coahuila huelen a podrido",
+"desc": "",
+"src": "Sin Embargo",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2016-10-24T07:00:00+00:00",
 "day": "2016-10-23",
 "bf": 1

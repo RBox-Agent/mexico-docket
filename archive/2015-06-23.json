@@ -36,12 +36,48 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yd1c5WVBzR3EySUU3T0t3b0wxT1dYUXlYODdjUWRSN3BjZXhzTUptRWJHZzNUYk1BUVZ2UzJxWmJ5dHZzTjNKanpqOWRnVElvU1NqOEJsZHF5UHJqaUFuSG1KZTU3TDdVdlAzYUQ2TXViUjg2OVd4dGZrOGNJd9IBfkFVX3lxTFBwcEhHamotNG1uZzdtc2lxMzBXSklvNHVGM2I1M0t0eFJpSU5CLWNZVVB6T0E4N1JDX1gtY3I1dVRvbllGQlVFWWZ4Q0FUSU52Ny1CNTdnZDl4NHNlX3pqSkJWdmptUEc0T25HMVVLSDV5NzNUenZINHpEdEJQUQ?oc=5",
+"title": "Asesinan a alcalde electo en México",
+"desc": "",
+"src": "DW.com",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2015-06-24T07:00:00+00:00",
+"day": "2015-06-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2J0TFY1TERLY3pYMjlCVGZlWGZXQlZyWFR1dk54TEhPeWtVMmQ3NEY3X0ppTElIYVdCM3R3QTduTktSRFZoNjRGQW5TdlJjM3plRkQwZ2lhOHJTZE5icGNwQTVfR1BjdGcxUGt6VmNFcW5RZEhzRklBYXN5bERMSU55QkJQNDdI0gGIAUFVX3lxTFBsR0NJU2NyWmliV19VNXBJNGRMWGNrSzYwc1NzMDNsREJnU1ZCc0ZUU0Y1Y19Rc3NGbzVoN0pyR1o4S2Y4V3JJR1AyR09BeUc0M0dETmdYMDEtZjFaREFrMGFobVIyUkxTMlZOVUp1cm5HZXhyUHdtaDdZcTdXNjJHNkpzUk5PRlA?oc=5",
+"title": "Asesinan a alcalde electo de Jerécuaro, Guanajuato",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2015-06-24T07:00:00+00:00",
+"day": "2015-06-23",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbjVtSnVFS2JPdEtpRVJadkQ4Q2lOX2tVREtVbzB2X1ZTZUxZN09vdzlvNzFMUlVIV05YOWRicUNkbVRWX3dNZGk4RnJnTml3SkpVSzg0cTV0YUdNY29WZ1ZlRVIxT1J5WHZ0a3NMY2hxSmlzZEl5bjhUUmdGdEgwbkJ4RVlQdW96RnEtT290TTV5eWV3MGk4enh6eW5RN1E10gGmAUFVX3lxTE5PT2p6U2hQY3lBY2treWx1UkVwdUlma21PeFhvZDB0SFItNjBYOVp0QnFVVVJlQUtkNTBjaHFOeFllWHI3OEQxSlQya3dQX1VZRktGSTZOMXFRM0tOU3JuQ2k2MUVMTXE4OGxiQUJHYmpkMjJHTzBxel9yb1A1dU1OUjRvZUlmaU9RcldXTnhZcWFFc1hDZWhjczhubU5EV2hUVWF2Nnc?oc=5",
 "title": "Cabecillas de secuestro de Milvana se acusan entre sí y jueza realiza careo",
 "desc": "",
 "src": "subrayado.com.uy",
 "lane": "org",
 "st": "charged",
+"x": "",
+"pub": "2015-06-24T07:00:00+00:00",
+"day": "2015-06-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGZnTF9Ob0E1dFRtdmVieUdhVWlNWHV6ZnFORHh1M2hsUWpwZjdfeUtuWUloaG42OEx1REtrb2l5UDJLcjV4bmR5SGFXb3FDak9EYnVIejU0a3M3R19PNnJZTnpCeGZDbTU3d0NpWUdsSEc5elhmOGZVcXhVa0Z5MzNvUzUxdkJUTW1QbkZFdkc2VzNla0xjdlFGNHlXaUJBTDd6aXFwOA?oc=5",
+"title": "La llamada previa a la masacre del 30 de junio",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2015-06-24T07:00:00+00:00",
 "day": "2015-06-23",
@@ -55,6 +91,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2015-06-24T07:00:00+00:00",
+"day": "2015-06-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSkZoV3M5MWQ1emtoSmFLeFYxV1FzQ1RIRUxxMzZtZGZHMGFrNy0tSGpMZ0tvS1hGeXZfS0NSSnhKS1JTMm5oNHUwY3E4cl9MbUlwMGxjUVpzUUZSa19TNnJ4MG1Cam9lMHp0RjRTenpWbGtxWXJyaGNlV1VWTUN0M21HU3ZGRkRGUnVmVjZES3J6SXl6YkJqVTNHMms3X0p3N3VPQlZ1NF9SRU5xcnk2bkJxZkxQaDJZ?oc=5",
+"title": "Asesinaron junto a sus dos asistentes a alcalde recién electo en México",
+"desc": "",
+"src": "PanAm Post",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2015-06-24T07:00:00+00:00",
 "day": "2015-06-23",
 "bf": 1

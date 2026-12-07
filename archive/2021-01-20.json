@@ -12,6 +12,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNGoxZGp3V1hxaFpCaXc3R3NJRmU4R29WbzBqdXdQbUtQTzF4QUk1NjJFMHc5SDNPQ3hZM01hODh1R2FsNjJkRTM1bGhPak9SX0dfYS1fbWtfSTVsMm5hNlB3SG16ZlQxT1luUUlOcTlCRE1ZWC0xYkRCck1hWUo0RmRTMWotbXc?oc=5",
+"title": "Ejecutan a dos policías en León, Guanajuato",
+"desc": "",
+"src": "elporvenir.mx",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2021-01-20T08:00:00+00:00",
+"day": "2021-01-20",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYnZabl9XOVBCQkR6ODVySUxycUtOMnBsUEVCLWc1djdvMll2TVRsZHB0T1FpMUpISHZlLTRmZnhNa3hHMjhqbWJmYmZVZHM1b1Q5c2xLbVRyRnZUUjZhSnBBNWo4ZUxUUHJNMy1IOUtLRl9UY0lRVXJMNmwyVjZBZzJHM09sZHdhdkE?oc=5",
 "title": "Rochester Police Report ‘Significant’ Drug Bust; Three Arrested",
 "desc": "",
@@ -31,6 +43,30 @@
 "lane": "org",
 "st": "investigated",
 "x": "Other / unspecified cartel",
+"pub": "2021-01-20T08:00:00+00:00",
+"day": "2021-01-20",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNV1RQTTAxYVFkMzI1eHNwd2RsaV9iS0J0dURmb29JRGIxVFEyYTV0ZTJZcFBxNFNxX2VOQk9YS2RqdnZvSS13RkdzNDM3U1BzcHVxLVp2YkhKYlZYd3lKa1laMmIxeE9uaTdrUW5oVGcwR3FHbjJ5RS1kY01SQ1MtdWJGQVk2d1pOSFZ5bktvYTI?oc=5",
+"title": "Asesinan en Coacalco a un abogado",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2021-01-20T08:00:00+00:00",
+"day": "2021-01-20",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPLXVTSXljUXRWZWY0WVc4SlphVmlVRDBzNlA4MjJkYWZfdlBrOXM0dW5Dand3ZG1xbHZPOGR4UUxRbjVkQzFMM2NueE9sRHY0Y3hyeTktQm9xX1hCM05CSTdnZU1SMUhHS1AyMGJwa21Ua1oxWDcteEdUZndGYkhYM25nVVpwZHhNZk1BM3ZPaDFfbXfSAZMBQVVfeXFMTmFRRlZtZlRWR3RINnh2QU9zNDloMXlidkN6ZlBVd1ZzUnBBaGFLV01MeFpzUloybFROQTF4OUs5NEVCRGV6V3lsQXRySmYzZ2poM2pucXZUdTVWcGE3TFNZUlMyUXJmZ1lCd0J2YU1hMEJES3RPZldfTS11dG5HSm53cnUyZkN5NTdaeC1OWVJyaFlF?oc=5",
+"title": "Otra triste historia de la DEA",
+"desc": "",
+"src": "MILENIO",
+"lane": "fed",
+"st": "reported",
+"x": "",
 "pub": "2021-01-20T08:00:00+00:00",
 "day": "2021-01-20",
 "bf": 1
@@ -72,6 +108,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMHZ4R1dyM2dQeTZWVUFOdVB6VFo1VXVhMnk3OHI1RWJIMjQxMllESWR5ZTg0X01tZklZMGpUSjBLTEZ0OEJlSXd4UWZUUExFdHBSSFZ5ZzlaOGhCMzgyTUhpSjk1Z09yNWxpQldORkJVT21xamdXMGwzVkdvQnFRd0ROVzJwTTFkbVZiTHBNNnBYYWM3QnhTeEdDTjVEb3FiMUdOYXN6c0tqSG5Zel8yd25lekNvcU80aUZ3eDFlZEhXMkcxODdGM193?oc=5",
+"title": "Por venganza lo asesinan al interior de un estacionamiento en Villa Nicolás Romero",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2021-01-20T08:00:00+00:00",
+"day": "2021-01-20",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYzA4NGpyLXhTUzVlYk5YZE43TVJqeWRzZ0FkWHJkYXpwUk93SDJENXRSRXNGYnlaODd0Z0Ezak1QY0VsYmFlcDhVREJHOVBBdWhpUzd4TzdjWUo2enBoTEJtN2gwM0lQdjhleWR5QjEwcWloYlBjdkJMNVZrOEh0dnJyM2VpTjBPOVJKaGh3eEVpQUtzeUJNX1VyRk1BM3ZBYzU3dENkV2pqdzFMRHAzV1hjdklQVFhQME1VTjFEMnU2TVNpMkwzV0dB0gHPAUFVX3lxTFBGTUFINDFXUjMxX3VMVlFyQ3RHSUlDMmJiS2FGSmxmcHVGWFhKMDRPNEdjVDVSV1dqMDBzRFQ4T2ZWTXEySThieWNOMmZXV2owZ0pkaF9jbTZ0Wkg1Vm9JRTJGZVVuYmt5ZkNmS29ILTRPd0s3QnBVR1VQeDdzdEZEZmd1eUZJOHV2N1dzcGhzYmNSN28yZF9ma0F0LV9EbG9ibWZUUDg2RGRIUUlXR3I0VXJEQjhrMW41NVlJOXJhQ1NLNmUtTmtJX0NBeUFONA?oc=5",
 "title": "Prisión preventiva para un empresario vinculado a lavado de dinero por extorsión y espionaje",
 "desc": "",
@@ -79,6 +127,18 @@
 "lane": "org",
 "st": "alleged",
 "x": "Other / unspecified cartel",
+"pub": "2021-01-20T08:00:00+00:00",
+"day": "2021-01-20",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeWQ5cDdGZE1xd0xzY2pIcF9yel9aV1RxM3dxMHB1ckxzSXFEbEEzaXBjVWdVQzEwTWFWWW9KVmtUeEhZaVMybDRlTzhPSEJYMjIzNEZNUEdXUkVaUFFYXzhtbEZvUzVFY0FtUlVIT0Q5RVU4RWZxcDJ6ZzhBejlZS0RfNmlVOGZiOVFMYmlzU0tXS3lqLVozODNzV2hlZ2VyRms0Z1VlWUlhYWhSQkZPal83UzdaaTgwTUFLdkJDaURnMnVDSEF2UG83d9IB5gFBVV95cUxORDFPRFJ3NmlLaHlLelRJNVk0ei1lYzBQVWZtZ1AzRW1NcEgxbkwyOEFLUkRCMVdfTjZxd0NkdHRXOVRNdFIxQXNLRl8yZGgzTUtseWVSVnVqeDhRdnNjSFhxWEJ2OEYxZGhvLUJCN1NtbnBmNmxjRWN2TENzZHR5ZzJZUmx4Nl9qNndvaWF5amh4SWxqX21FaDRzdkY1ZXdTNEtpbE1lOXZReDU5dlg3Vm1WSXd6UFdtTXh3LWRtZTNSekRhQ3hobk9va283OS1UQ09mUFNNcURSMGJEZUIybWtEczVrUQ?oc=5",
+"title": "Así se dio el crimen de María Ángel, la niña de cuatro años asesinada en Caldas",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2021-01-20T08:00:00+00:00",
 "day": "2021-01-20",
 "bf": 1

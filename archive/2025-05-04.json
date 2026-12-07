@@ -1,5 +1,41 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPR3BBWUNkMnJmb2pxMlBxRDBMdnBOa2VhaC1MaXhmQkRwZ0wtZGgtckdwdllOLW9tdlNPN3BUSUdseW5DNjZHa1FSdkNScDB1cWc2MlZkSGs4RExXRFRfUFhfTGxyaUUySDFHaGJvNlVUMEk0MGxjLWVabFE4NnJoNmo4dlVmN2g2dk4yZE9YQTNlSDI1MVVhZ3BUQmIwQ09HZUs5V2xlZVZ2alQyWVBvOVdLSW53SXd0ZUFheEh6VGRZSmNDYzNBNXlHRkZWemNE?oc=5",
+"title": "Héroe de la Policía Federal y su esposa asesinados en Morelos a 10 años de ataque del CJNG",
+"desc": "",
+"src": "Dallas News",
+"lane": "fed",
+"st": "reported",
+"x": "CJNG",
+"pub": "2025-05-05T07:00:00+00:00",
+"day": "2025-05-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQVA2YkJLbVExNkUxVmZKcXpIWXdWbFJRR1RSdEVQV1RqNnk1aDdxeXZIb0o2NzZXQUtESXl5RXZYa0llUnVBNXJDS0xGT25QeHY0VnA2cWZkTWtkQjEyX2lEOXFVUkFuT004bVRqbEw2ZzJHVVJzX1Brd0tZSjF4SUczUG1BYVRndDRMSmhXRkxNalU5RTJqWUNVQnFWd3pycG8wSE5Db3BsR0FPeG9EN2Fmc191SWY1aGxyOVduc0pPcUpuSzNhLWpxWHRrS0dsOF84?oc=5",
+"title": "Claudia Sheinbaum promete reabrir caso del asesinato de periodista Regina Martínez Pérez - Diario de Xalapa",
+"desc": "",
+"src": "El Sol de México",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2025-05-05T07:00:00+00:00",
+"day": "2025-05-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeDZZUUJSRkFPaTh0amhJMWoxWC1XNHZEbWZHZUR2V2xDTGNSWU8xQk9kb0JiV2VjM25UUjFlTWVQeWdMc0dBYy1aMmJnZVFHVk9OSkdna2NfaDNOMEpub1ZKb0NuQnVReDJKS1RmZFdQeDhGVWJ5eHcxOWoyNmxCTmVoS0s2Z0xfd2ZHcS1wcnJNcmdybnZaTUxwZEU5akJFM0pyeHpITWlsUHg1QjhfVWFMeGpiaV9pdzNLSnN0ZWE0ZFJ4M1ozU2Y0LW5fbzZpU0Q0ZGkwYVlxMmQ0NFZwYW1nanZWVzFJTWNNenFheWNKOXdk?oc=5",
+"title": "El Químico de Iztacalco: Entrega de restos de víctimas del presunto feminicida iniciará el 29 de mayo",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2025-05-05T07:00:00+00:00",
+"day": "2025-05-04",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01THlWUUl0QUl3SmJENHJFTTJraW5LN2pNNHNPNTNTYlNsQlZQUm1nalBfY1dmbkJ1Sk85TklIbmpObjFIVzNqQmFaenJueHc?oc=5",
 "title": "Investigan a 8 empresas por fraude en importaciones textiles; FGR y SE congelan cuentas",
 "desc": "",
@@ -115,6 +151,30 @@
 "lane": "fed",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2025-05-05T07:00:00+00:00",
+"day": "2025-05-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdjdfcWU0MUtlSW5VSHN5REV4dFR6YnBzYUJwQ3RnWE9SMFVVZmloc1EwZHhhSDFMTV9nZklrR2pXVjZnVDl4TXJ4OXNSYWFvMnVHM3hDakU1NXlqLTM4UFBqZkpQRW1CY1I3MUZDTFBiS3ExSnJhUjFxUjc0SEtVSXhlVXhNWGs0WjVmWkNXQV9YOTZvMEx2UjhBY1hVanByR1FfR1BlZXJDZjJwVDlnZnNzaw?oc=5",
+"title": "\"Fue muy amada\": Vivian Karely Aispuro, víctima de feminicidio en Culiacán",
+"desc": "",
+"src": "Quinto Poder",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2025-05-05T07:00:00+00:00",
+"day": "2025-05-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPU3J0MDdwX0dUMGU0b29wckEwYWNGMkpzMHlYQmxxQjlVNHV5SXg5X2ZKbVM3RHN2NnVLTkR5Q1ZMOTRENGR4blhWMlZDeHc0NUtiQkVRcUYzZURlUW1FY05jNzNpVk1wR0ZpWmZSckdaOVZJX1ZDZHRKTWZINlVva19xYmg3alplU2x3Q3ZJaEFGWDZ0bE5TSlBtbG1JOTN2NDNpMjhMNWIybGVFTEVlanZ4a1Z0Z1MtZ1Vhdk9ZSjdEdw?oc=5",
+"title": "Velan a víctima de feminicidio por parte de un policía de Chimalhuacán",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2025-05-05T07:00:00+00:00",
 "day": "2025-05-04",
 "bf": 1

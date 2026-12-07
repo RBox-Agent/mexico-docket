@@ -1,5 +1,41 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa0JjNWotSElvTlhqR04xZXpNUml2UUJZVWVBaEtLc05YLWpDcnBzdVhhdFJWY05qZm0zdDl0LUlsV1MzTkVLejBsYjlia1I0elU3QVdzaTdEeDV6UVZrZURsaVYxcm1hTWVVazA1VGN0UEF6TUduVFVPNDBQRW53eVM0Z2FPanY3ZTBfQURqb05TdEpyMHNpZEdWdzJGclM4TjRBUlN3bkFqNDhaWVQtZzFGMW1wSnNGeUVzLTl2eS04SGc0VFdqRXpVREJfME9yeHc?oc=5",
+"title": "Sicarios de la derecha asesinan a dos hombres y queman a uno en entrada a Colonia 9 de Junio",
+"desc": "",
+"src": "La Nueva Radio YA",
+"lane": "local",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2018-06-16T07:00:00+00:00",
+"day": "2018-06-15",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRWxRT0d1VkdyM1RaczMxaWh4T0RsblZkSVhSWjRteUxYaUdrRUxZazg0ODJIU3h4dW9HRHpQZkZVVVMydXRXU0QtRnBFT0c0UkdpblpfWFV4a3Z1OW91Ml9JQm5QdE5rYlB4LTY1SHNoekdTREx3RXdiTFkzcHpULVpDRVpvRmlTOHpLNmROS3lEVDNTQVpWOE1YdnNESV9BMC11OExseDRBYnhQRExmS0FDV0dsOEdzYVhBREdhRXJkUE42enZYU3phSG1LSU1JVm96T1BCS05hUQ?oc=5",
+"title": "Aseguran a dos civiles y dos mandos policíacos por el asesinato de seis policías en Amozoc",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-06-16T07:00:00+00:00",
+"day": "2018-06-15",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5uc29Vb1JudFY1SWxycWliQTdYV2ZqaWJHejdqVjBXN0NfZl9leFNSMGRfTFppVEVnb3VMU1hJejV6ZkFjZzNQR29RVllfYXNNSGt4LWk1QnBTT0tNQnZyUFg1U09ZSjV6WXdSdkJGbE0waEMtcTZ4RA?oc=5",
+"title": "Asegura Coahuila que crimen asesinó a Purón",
+"desc": "",
+"src": "El Norte",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-06-16T07:00:00+00:00",
+"day": "2018-06-15",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSVRqUVd6RGtjbHprSEtwQzhUYmNhaVdkT0F4bktBbDh5NGx0VDZQWXhHejFBM0NEU1lnWlVkWWpib05xR1FPb0dJUXBqeEc0VnVybFhnZmUxZFB6NmlpeE5HLTE5b2otWE1qUmpLMDg4WkdLOVdGb2VCYlREZDJlbm1QYXdXdjQtVnBiV0IzUEZuSG8?oc=5",
 "title": "Peligrosa banda de secuestradores quería colarse en la JEP",
 "desc": "",
@@ -7,6 +43,18 @@
 "lane": "org",
 "st": "reported",
 "x": "",
+"pub": "2018-06-16T07:00:00+00:00",
+"day": "2018-06-15",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbk5xUVBGR0lXaFAtZnR0Ty1OM3E5c2IxUmZjdzlEeHVEQ21wanhLNHFHWUJ6RVZIblFZeXFtQjRtaGFiNXliSGptdXdpeUVzNzZoOHd3VURPUURMYzVGUU5JSzRMVkU5TFI2ZkF3ZVlmR2JucGpmd0ZDenc1dGZ5U3l6TkRWVVk3aEZGZzhWS05OeFRT0gGUAUFVX3lxTFBXWVFTOUt0dUJZTk5CYVUtYV8zNk5WZlVQckZhMnpRbHdwbkZHOTlNRnl2MUxURUcteU40bzduTlptUzN3TEhxMzNWVGIwSWk1ZGNicldVbWZrSWJXdUdoZkYyU3dFMlVrbGxRMWtrd2hiQm1qbkpBVUFNaGFqY2ZudWcwZmhEdmZ3LXU0bXJ2dExKSXU?oc=5",
+"title": "‘Huachicoleros’ emboscan y matan a 6 policías municipales en Puebla",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "reported",
+"x": "Other / unspecified cartel",
 "pub": "2018-06-16T07:00:00+00:00",
 "day": "2018-06-15",
 "bf": 1
@@ -24,10 +72,34 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPam9OSmlERUJZcmVmbmxfUXNhUE1fZk8zVGpIR25aYTNTeWhpTTl2aF9tNjM4ZHZMbG5ha0VqcTJ4Q0s2bi0zbFY3NFdkM3d3YkpCUGFIMXBUd2FHWV83Snc2cmxDRzd6RW5DWWVrMUZXNTh6TnROMmZEQ1VtRUQ4bFZSaVpqTmdwRlZNaE0zeGx6VDRlbEMxUlFFbnZoRzQ?oc=5",
+"title": "Matan al comisario priista de La Sabana y a cuatro más en distintos hechos",
+"desc": "",
+"src": "El Sur Acapulco suracapulco I Noticias Acapulco Guerrero",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-06-16T07:00:00+00:00",
+"day": "2018-06-15",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUZCaE9OLW8taUc4Q1lrZzVpX2hndEhLWXVnMFU3dnVrMURlX2pzSzBuZ3YzbmJpOUZWelBQTm9JOXRnS01EcDhKWkM2bldIN3BybTI1MWxYYno1OW1vWXZqYU9Gb3pJMURZeUM0ZG82eDk1S3hBSzdKMGFZam9RVjRTOHRMT0JsNXFNaC1MQ2gySDFRbklVb29RMl85OUdWbnJsUWFvTHlHa2PSAb8BQVVfeXFMUFY5ZVpWdHVoTmI5T3dHZ0E1R3FoLVlPcE1ESlFHa1RvVjN5MmZ3YVVaRmg5Ri1CUUxFVmpUUzVrVVdRbllFYTc4SUE0ei1pcW9vdHpVcEM3bXBHLWJQRUZsM0ZESWIwenZGeVVYNF8ySUhjSzdOOFpNUmEyVk9uX05KTlRNa1R2cWFDbHl3bFNZX01fMGltYWNQaUFGajJKcVF5WVMyQXJiUG1pR1FBQXBHSVB3anRBbUJzMThrVlk?oc=5",
 "title": "Recuento. Matan a activista político en Ciudad Valles",
 "desc": "",
 "src": "El Universal San Luis Potosí",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-06-16T07:00:00+00:00",
+"day": "2018-06-15",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORk9SaUFNd1ViZ3JTUHBpdzF0OTI4Yk56SnRYNzdqeEItSk1GRjF5SWJrLXYzU2puSzRaQTY0VlNmNTN4bjU3ZHRZUlRYWG9FWFp6RGtFRTZmclg0OXZla21aSDVLWGRTQjdIRFFZYU1iZWZzVy1uc05UZFRBbC16d3d6YTZKZlBja2tJYmIwX1RXLTBHUkpYUkJtRmJBWDRXeVZCMERoWlJDTFpqMGtKdWllZjJlYkFNUXVhZNIBwgFBVV95cUxOSmtMa2hGWEpXWmdGRkdET01ISVpfeHdnWFpyTHZ1TUFkYVVXazRYaHlsdDRBc21oX0JkbXlyVWJIcUNqT29UNVZqUmprdlpoeTFEVlpZbUhRLVpib1BNelp1cEJTY2tOOVhSR3pyR0Rna1k4MTZYdFVDM0Nra213SVlYSXhxcXBsWDlneXRZX0xITTdxeW5CNkdfc2JfMU9Ea3E2Q3pOdy1YVXR3YzZRMlJ2T25aaUVZai1HNkZ1RmlnUQ?oc=5",
+"title": "Designan a hermano de candidato asesinado para contender por Taretan",
+"desc": "",
+"src": "El Informador",
 "lane": "local",
 "st": "reported",
 "x": "",

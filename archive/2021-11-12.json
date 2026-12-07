@@ -84,10 +84,46 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNRk1QRkR5dWc3YVdBYVFJd0oyVkVpMWNxREFQUFBXYTJDWElqR2Eza3FrQzgydXNuMEVXRVJEMlZqbmhENG5HaEIteVA5ZUEyWGozNnJDaWtDQ0FDcjlzNF9Rd2tOcDhRc1dVR3ZiVWRSejZobUZDWmFWbm10NHVWNk1EeUY5dFnSAYwBQVVfeXFMTVZjNmV6cVJMaTNWeUNFWDM1UjZpMXF4V05DdTg3SnNEZ1dONFJRZGRwczZGUXc1NDJjMnVsb2FwR2p1NHh6Z3N3UTI4cENNdFNHamRlUWk5cTdEeEg4b29EdFJxOFVTc0FNNU5IcmdYX3U5OUZMdVRTQmZ5bW00Y3U4QzlCSGQ1Wlp0UjQ?oc=5",
+"title": "Feminicidio, el crimen que une tres historias",
+"desc": "",
+"src": "Pulso Diario San Luis",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2021-11-12T08:00:00+00:00",
+"day": "2021-11-12",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObmlVQmpraF85NktHRVNHaGhHVTBkZkxSN2tRaVhIRW1aa0d2QlM3QUlvVEN0cy1XN3ZGcDJEZ0JtRlltdkFmUUhfLWw4dERDWEluc1lOREs3dmZtWmJYc3p3WW92bVlMT2E0V0s2M0QxeklIUmRPeXIzZEtBQ2Z0RDl4bWM4bzNPdWEwMm1MNVJDWkZKQmxSdkFwOWRSNEhyakUxNjZ2WGtRektZYXd1RkJtQ1dRR3lWMEFPN2NaSVBHMUppS290TDlwcEE0MU5tWkRHUHJZMnZHMG1LX3NtUUlmeEhObHBGVmZvV2hCN0RsWFdJTFhrTVdHNjNCZF9yWDFBSkZJYmRlUWtsSnJfZ9IBqwJBVV95cUxNZ3R0M0NKaDdLdDFpZ0dTRTRnMGpCQXg2d0owY2JNLUVHMTJMY3RJRDByVWppUUdtRndfZVI1UnpRUXlJNnNoaktlY2psclJnZkFLWmJvSmZHeGZzeUozU0V0ZUNieDBzakgxQU1nZU5Dd1U0SlZ4QUUwanIyd0RjWEJ4NmVuWkR6X1hhMk1McVhYOW10a2dJUFFVaGg0cV8yMHR1TFFuUFZTbjFFY054OTVpNWxPTHdWcUFlY1Buczdwdzlibm5sOC11WEh4cl8xT3lGT0dSOFF5X1ZFNXFYLTM5LUF2VmZscDZSQ3k0MUU1cWZXS0lFSFlnOXJYZzVKbTVaUzNKRGNXdGZOTHZ5UkQ5TjEzTG9CSW1DU2loQzk5SzFKNnoxa002WQ?oc=5",
+"title": "Actual comandante de la Policía de Bogotá fue mencionado en la investigación sobre el homicidio del grafitero Diego Felipe Becerra",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2021-11-12T08:00:00+00:00",
+"day": "2021-11-12",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMGtHVVI0QlRZNWxmbEpBY05MaTltSzM5OHR2RzhoWUlBZXN4aFFkUUVLS2dwV3VUS2ZERVNhSnR2bFlnTmxTREY2MTZfRUZQRXlKZloyQlpsdVE5UGdzTWJFTFFadVdJaWgyNVAyeW1RNk1UUGNEZjVuMkV4R2VjRklyekxRSlFIZXRUZ3hIamR0aDN6dzBaaEtaZ29iUnM?oc=5",
 "title": "En Santa Isabel fueron encontrados dos menores desaparecidos de Ibagué",
 "desc": "",
 "src": "El Olfato",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2021-11-12T08:00:00+00:00",
+"day": "2021-11-12",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdXNaWkN0OXh4RlQ1dW5uemhXQmJYckc3dXZHbjJCQkNEOFJNZ0daVVZvcjNKX2pyU2ZVVDVab2hWdG5IM3I4OEJ0MzNzamJ1U00tek9DcXBwZjRMRzRPUGh1cXJaRHp4OFNkSk0zUEsya2hFaGRVZzRnMFgzMTI0VFNwOU1rOEZyOWRFU3ZzRFdWaUVoSzE2UFlNbTB6d2d3STBpeA?oc=5",
+"title": "Fernanda fue asesinada por excompañeros; ofrecen recompensa por feminicida",
+"desc": "",
+"src": "La Crónica de Hoy",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -127,6 +163,18 @@
 "lane": "org",
 "st": "charged",
 "x": "CJNG",
+"pub": "2021-11-12T08:00:00+00:00",
+"day": "2021-11-12",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMXhnWm94RkIzOGJDWS1rWjhldzE4WklBWExGdU5WYkk5VVVvTWVIT3VNeGxRWGZPaTZjSGFfQ2h6cllmak1fbi04VWw0b0RDWUw4b01JZW5XakJETTVFN1VtZTAtc0ZzNkFHZlc1ckRtQWY1ekY4UDJvd0lBNm1FWG9fOVZTLXJvQ0p0cUxtX2lBZUJ0czFMd0RkR2wzVFRDdWNmN0oza053UUlfb0Vn?oc=5",
+"title": "Detienen a implicado en feminicidio de rectora de Xalapa",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2021-11-12T08:00:00+00:00",
 "day": "2021-11-12",
 "bf": 1

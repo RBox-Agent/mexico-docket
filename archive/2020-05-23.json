@@ -24,10 +24,34 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaWdWd0QtRGUzc3doSXRRSnlSX0c0RjVRM3BqdW5lQm5xdVBiLV9qTEZVNldjYVJCaVdmYkppbkxiaXF4dUdubXlwWVZ2Y3hEbjlIa3JfaldRc0s0ajBQUnRQTlhsTmgzVTJlc1VGNXJ3bC1Xc1NkLVY1dFlHRXF0NUxtWWpsZGFhT091dWsxODFzR2VwQW5WYnVodFdLbGQ0UjgtOQ?oc=5",
+"title": "Recibimos Necro Móvil para fortalecer la investigación de casos de homicidio",
+"desc": "",
+"src": "Policía Nacional de Colombia",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2020-05-24T07:00:00+00:00",
+"day": "2020-05-23",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNalJvTHl6akRldFdCQkZ6LXJlcWJac1BGbWwyc1FzeVYxMUdPNmFYRU1pNUhOYzAxR2YyN1FmZlRRazRDQU9Ed3hleU1kYTdiRzBacjVvYUZLY2s0c1VGSGpTVlg5UkxrVzZEVWtCYV9TUENOZ29EQnBDUWJXRTRFMW1EaEZyRVY2RGcyc280SUdMczg1UTBaaEllT3RSRFYwclRueTVrWU9uUQ?oc=5",
 "title": "Atentan contra hija de María Elena Ferral, periodista asesinada en Veracruz",
 "desc": "",
 "src": "Grupo Animal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-05-24T07:00:00+00:00",
+"day": "2020-05-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOMEh1aUZvUUJpZkp0UjIxTHBUUkxNSGtmSDU3MXQxa0pEYVJac1VnUU1iRENWWDZaT1hHeHRmQ2tMWmg5SXdPZnBlRVRwYXdlSDdpWDVMSDhvVmg2SEY4UU1jMkZqYlZBNUdBbFFJWkx0VzNCUVdKQzR2X2VDeTZjN2pwVXNSSzM1Qk1QbjQ4dW5NSGhFcUlXcTY0dHNoTW1PZGZjdUVLMS1iaVBsZTAzMFBNQUtWbzgyYy01TEJOaE5UTHllakE?oc=5",
+"title": "Localizan sin vida a joven desaparecida en Córdoba, ya son 2 feminicidios en 48 horas",
+"desc": "",
+"src": "Formato Siete",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -43,6 +67,18 @@
 "lane": "fed",
 "st": "alleged",
 "x": "Other / unspecified cartel",
+"pub": "2020-05-24T07:00:00+00:00",
+"day": "2020-05-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbGhMcHFlQk5Sdm16b00tS05NVDJaOEZhVHU3a0hjU2dkdC1LcFVJQXJ0MHc3SEZHTHVfN29YNGtudGQ2X05DalZTQnY3N2hJb0pSZWVvZ202aFNMS0gyZWxldTlocFFBWlVtU0hxcHVYLXJ3b3NwelhBVjlJa0otVWlhNFlfSk5JejlqS1U1WDRIcmdtdzJyZzJvdDNQRzB5M1B6QTNCQnUxekQ0cjlFRk5kQm93ejBINzh5b0VsU2VXVVNaMDZVbdIB4wFBVV95cUxObFBRZkVtOVZsRmFmU2RHQ0Z4NkE4OHlXQXNURFBUOExSbVc1NXZWLU0tTWZfWHpQZDZYYldFOHR2VjdwdkxsbjJXbHJXQndGZU9nSjdoRHVuMmNJZEJFWjhRQ3F3STQwRzRPdk9Gb2dQTHlpeGpOUGN1SlhkT3VBaGRNWTJYbE9EWUVkTGFtU1o1T1o5dFdjTTBzOGZYLVJKSlZicFhZUkg0aFY3Y3dLLWQ3aWFqMy1kU1JvMWRaa3dPRGF5Q2I1aDdQZFhSWVVON1d6V0lsZzJpVFAxQ29kU2RIYw?oc=5",
+"title": "A 27 años del asesinato del cardenal que puso al “Chapo” en el ojo internacional",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2020-05-24T07:00:00+00:00",
 "day": "2020-05-23",
 "bf": 1

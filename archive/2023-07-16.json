@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMEJkb3Y5d25yaUZwNXJiWm5GcjN3SldLZFBMWUEzU202VWxZdG1ZMEZDOFR3ZVRPQUJhQW5sXzEyMm1kbU1IT3JncGZ3WkpzWEhncUx3YUtGTllYVTJGT2s5am5hcEtTb2JSYy03WVpfSDl4azMtdFlwNzRBZXBnbGg2Z2dVTm13aUo5T281WjdHUE5IVDJIQkl1RTZjd3IzallRSjJuU2JHaHY3TWtkVng3OVRIdkx2ZUFGQ3ljS05Vcnh5VktST3ZSU2ZBdng2WHVNWUY2bW80ZzFKRlhDLQ?oc=5",
+"title": "México: asesinato de un periodista desata protesta contra la violencia hacia la prensa",
+"desc": "",
+"src": "France 24",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-07-17T07:00:00+00:00",
+"day": "2023-07-16",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSFNxWnc0YUlkdlExSDVPYTgwRzRlV0NTaGY5TXQ3TnpLVW1TTndybnE0a0dlTDdURkRJcDlhVEtPR3JIdlA1ZWJmOEpoelJrZUNEaUVoZDUxeTNZZVBHaV9RbHExLTBrRHpMNDBaSHN5R0xXdVlLS1NEdFYyOXotQk1IYVR6dUNLOEo4T09pdTZoN1k1ME9pYndWVVNYWHlkZmZPRTY1TGk4c041bDY2OVhLaWpWaWlHZlFZTWV0OG1aSHRHZDd6b0dBLUN6Z3ZGTE5yX2wyQlNnZlhFRTZvNDdnZjBhMkRZ?oc=5",
 "title": "‘Cartel Wife’ married to Chicago twin who helped nab ‘El Chapo’ gets 3 1/2 years in prison for hiding drug proceeds",
 "desc": "",
@@ -31,6 +43,30 @@
 "lane": "org",
 "st": "convicted",
 "x": "Sinaloa Cartel",
+"pub": "2023-07-17T07:00:00+00:00",
+"day": "2023-07-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTG85TkdKa0RkOUxaVjVrNUt2N0dtY2U1Nno0ZzUzaUhQSUY5WUx1UllDaXZuT2R2dTFGclhfVGZiN3JNTklmQkJMUXNlMUppV0RnNkI2U2IzaXdKNDRFVDFSeHJQQmxPbTBtTzctY1VLeUNZYUtfcHk3c2hNaUZzaTlIOENETVNyYWc1RWdxXzctSTgtRUJNZENaRnUxbzQ?oc=5",
+"title": "Liga testigo con asesinato de funcionario al \"Chapo\" Guzmán y \"El Güero\" Palma",
+"desc": "",
+"src": "El Sur Acapulco suracapulco I Noticias Acapulco Guerrero",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-07-17T07:00:00+00:00",
+"day": "2023-07-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeFNUUThYeHVDMktuVGgwMDg5eGd3UHE1Yy0tRGhpUWE1REZ1RG9HeVkzeGR5MHUtemsxUl8zUnVPVk5haEt6ZGgtSkRQZzhGZzBqY2ZDRGJieVRhZk93dFlrdDh6Zzl4ZDE2NWR0SlpJNWZIellaN1hJVDVBSnZ5TXVNZlllWk85ZDktZS1vUS1yVjVhSjVNWVlZZWc3MkZSdWfSAaQBQVVfeXFMUHQtazIza0JVU0xOZnZVSVVWeU9XN21heGR6Z0NCaERhcFo1VE5ZNFNVQkdVVjhXcFloUXRMMEJIc05qaGs1VlFrUlVxQ3hSRmRHRnhZYmlrd2haMmhTSW1hMWR3cGhzTzhBVUZvZm9lZlRORjZSeXF4eE01MDVZOUhxbXdKRkVmb3p3WjdkSHdFX25PaG55OU9TMjZOTDlZcVdtajg?oc=5",
+"title": "México: Protestan en Guerrero por asesinato de periodista",
+"desc": "",
+"src": "Voz de América",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2023-07-17T07:00:00+00:00",
 "day": "2023-07-16",
 "bf": 1
@@ -89,6 +125,18 @@
 "desc": "",
 "src": "Portafolio.co",
 "lane": "fed",
+"st": "convicted",
+"x": "",
+"pub": "2023-07-17T07:00:00+00:00",
+"day": "2023-07-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaGtmdFVwZnEtYmZFWDBBeUhlMVUyalJWX1V3YTliSUlwS2U3c0JLYVcyX0VPaFMyOW9uZ0duVThyQUo1S3Q5LXptSHRUS1NBUzNrN3plRUlfeWlxYkI3X3A5aFFydVFtZDlZZy1maW9QeGN3R3F2ZDNtSnB3ZWl6TGVRdkpNUnM2b056elROeDk4UkxyTDlxOExJcE9VZldrUjFlNTY4TUpNTUZfaDhtZVZmOFh1Q2p4MjZsYS1IR3dDcHBiNDlFM9IBzgFBVV95cUxONENaNW9kTFFTZDhHd1JWWE1yMDZvSmRoM1RsamFLajFSMGM2SWJwWFBweVdwUEszdXJYMmlJUDlWR0NQMnRuVV85alpGcEtWaktDc2xRejFNZHNGbTY2QXh3c05NNno1ajZHR2d5bi1qQV8zc2xhSkRyQ1daMXNncElaZDhmTlRHRk90QzdYN3JDc2lRRUJJWldzNVZwaktLNGFxMW9CSmp5SXgtOE9PU1RPS2oxSmRFbWQtbDF6dW1OTjVYUjIzZXlxU1llZw?oc=5",
+"title": "Feminicida de mujer embarazada recibe 48 años de prisión en Nuevo León",
+"desc": "",
+"src": "Reporte Indigo",
+"lane": "local",
 "st": "convicted",
 "x": "",
 "pub": "2023-07-17T07:00:00+00:00",

@@ -36,12 +36,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNWG1iSkpaQkg3T0tvN2lBcl9mZ2NvQXl2QkVJeVBXTHJuRExoeFc5QVF0OXFhdl82THNnaWdoaGlxd3BhN1ZkVllXWUJpVlV4bmxqd3QtOE9xbnNaTVMtaEY2SnBJVW9QOWQ4QXZEZldLbGc1QmhXUlBkVnpFT0U5ekhNVDNUUThxbzR3NC1mMTRXOWhKbFpiNUV2d2pYRk9HamU2YkNGVlFjdmxFUWNhWDZCR28wQmxoa3pxVVVlTXh1c2xnazloZW8ydzVWckpEV0lCcdIB3AFBVV95cUxOVlVwRU9UclgyUmJhc08tNDM5VVdUanVnNVJ1UEc4bEg0WHVfRkg0SUM1eDVncTZJZlZzcWNKUUJsbG9MTkZjSXB0VW9CODNJaGpwc1hqY3J3RGhqQmlLbE9aRU9ZWmhMTWlHd0kteElqdVBJTmpFc2dyN2VUUlJ6b3dPWlY3b2VvNXFUUXYwYlJpRmU0NV9nQWxkck1ub3BBLWRTbVdmWkpobmh4cmdDX3dTYXZ1WmR3YWVrb2g3RjZWcFNTbHA2ekl1czRiSVp1NVJJbDdoZldPd09D?oc=5",
+"title": "Hombre señalado de asesinar a una mujer tras asfixiarla con un cable en Zacatecoluca seguirá detenido",
+"desc": "",
+"src": "Diario El Mundo",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-06-03T07:00:00+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMFd1dUZyc2xNSE4zb1l2NlVtSmI0aUNmTncwX25yVm51eF9adXJyWGRQRWRxTUhYUm5zV2tqODlUN0xIS3NFeTFwUmRyOGl0SDVoWGVxLVNFUERRSHJZUFptbHY0eTF1V05JNzBJbF9aSWhjbjVKQktkNmEwSzRpN0R4MmNTWVZoRWlwVmJuQVoyLUVKY3paUDNSSEVQS0NkLXAydjFQMnA1ME5vdXhfYURqb1ZWZUdKLS1wZ0ZMNUx2RmxCOU9VTThfM3RWQXphZW9WZmJHMFo?oc=5",
 "title": "Fiscalía abre carpetas de investigación por disturbios en Conalep Huixquilucan; descartan estudiantes desaparecidos",
 "desc": "",
 "src": "Plana Mayor",
 "lane": "local",
 "st": "investigated",
+"x": "",
+"pub": "2026-06-03T07:00:00+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb1UxOVFacWNpNkg1REhaR3BhWEItaGdMTjBxTG1EcWlPeTNQaHN4V0hHS0VIYzlES3BUZzFfN0EyUkM4Uk9hMXhuS2VJMEx6UDZKUlhDTW9BV0pWZDNYM3dYbXNiZHd5RXl5MFNmdy1nT2NXdE9ZbFBEWm5SNTJXbTBlcFlVd3lROHp1dlg1Q05sM0hoTW9UdVpzRGZEOW5paEYtRVR3RGdjaGFoY1RiT2tTX3U4azVpVHk3WkpyVUZPdlAzNy1sdXFkU0tGeXF6RHFWWXdNZznSAewBQVVfeXFMTkMyRmkwNWVaU1JOWDlHUDg3cU9lWmhWdUIyMnh4bjExR2wxaUJ5T1ZtNXBsX3lQczZreE9VX05aRHJDbnRZeTlKNGtzZlJDYUZiMVhGZWZCNXVEU0o0eWhjZFA1a2VNejdmdTVha0VQQXhBVmx1d1RLN2MzME9ldlV3Z1NXQ0RXRGJINjU3YzJfLXA4aEpyUjB5NFFHNE9CWXlLSVBXX19RckFqa1Jld3Z3RWRoTVFCb2RibHRHT3VtUVBKTWI5cW5ZdFR6bklDUlduTjVuRURxc3lXRDZhN05jWXFybktZcEI2TzY?oc=5",
+"title": "El luto vuelve a Morelos con la muerte de una estudiante de Yautepec desaparecida a finales de mayo",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2026-06-03T07:00:00+00:00",
 "day": "2026-06-02",
@@ -108,6 +132,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOd09jTERXa3o5Zm1Za19uN3c1aGhrRnBkLXdiNjYxSy05YXpzZk9uVHYzVnVMeDQ0NVJTVWt2VjdycHpaRDhvZWNtQTNLYzlRSVFwODl2cFdaX3hzSlVtUmkxY25ObEFraS1CZVhSN0g5YllYd0dfMEthdEJUYTNqNXd0YUk3V2NHTVNPbWpaRFhIczZ0eHFPMVNlNFdDRjBxNW9RdnlCNzgyRWdoQzBpYXVCNm05XzJxUnVQZGtPZHRwSExRQ1RtQm52eDF2aEFNQkhrdUtLOG9JWFYtdG83Mw?oc=5",
+"title": "Feminicidio de Michelle Itzayana: qué sabemos de la joven que desapareció tras ir por una cartulina",
+"desc": "",
+"src": "Nación321",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-06-03T07:00:00+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOeUdFM2NQd29PbUJWT2dZblYwU1Bic29Gek90cnA0blNDWTA3VXFMc3c3YU5PSzRtTkRpYXJLXzBJcHZya3UzRFpjZ0FGbC1oUzJaVjZXMXRES2RZem8yemJyYWUxWWNzWFFwQ2w5aXVVN3F5SWgzb3ppQVZlT3NWcjZlTmdTLVpCV0oyc25RekFXWVoyaXVPb3lraDRmRXhNRGhxZFdKWWJud05BaFY1YUxPcFhxMGEwV282cFppSHJQZjVWdWlER2xwa0twSFNXTzhSV1BGdXlGdS04alVPN193?oc=5",
 "title": "Sigue embestida de Morena en Nuevo León, ahora denuncian a alcalde de Monterrey por corrupción",
 "desc": "",
@@ -151,6 +187,18 @@
 "lane": "fed",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2026-06-03T07:00:00+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNUmpjb0o5Q1M3cjA1QXBhdmRJYzRTbnFIMkJqTFdYWEVNZWZucjFYTmhTWU5tcXpiQzN6U0R2aW9qc09tOHNzc0pQV0dFZTlZemk2WXBXcDR5RmU3SElzU3RrOWNDNU10Unpwc1EzZE40MWZsQXktQUhGNjUzMk04QldSakluUU1SZmRMQXBSbVN4ZXR4SlBhbUF4cnczS1l1MUVnVElCZi1vYVNsb2JUdVdLanVQdW4tWFdYMEJ2b3FONHlOZmxubHZTUlVLRXZIeXFMZDZCTk9YNzNLOUh3WlAzUlBmNXBF?oc=5",
+"title": "Morelos: fiscalía confirma que cuerpo hallado en Tepoztlán es de alumna de UAEM desaparecida en mayo",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2026-06-03T07:00:00+00:00",
 "day": "2026-06-02",
 "bf": 1
@@ -216,6 +264,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQaXhXZDFPR2dWamFrdmh6NUl2cGRIYmo1RmhDemN0Z2dmaXViWHBQdlhXeXY0bG5maGNkZzhYTkRWYWJnMnRtaUpKN0lPQzhaUWc2bjRLQURJTXNudGZValNVQjJlbEZteUhsVmZvbG90LTUyZ1ZhWjJvaDJVcVo4elRWU3F2ZzFiSUZDOGxmcHl3ZkJNUmotTFpWbWFFOENmSEQxU3RHQkp3Q0JOd1JUS290RklSSVk0Ym1VamlUNmUzZHJ4SGNNbS12QWsyd2xSNjVyMGswMnVUb3FlRC0takRZY3hTSk55VDVvRGlJX21qZ9IBjAJBVV95cUxNVHhkRHFrSTZsbmxXSE5ic0Zra1VKRnJCU0hTWkNsRl9MeHEycjByU2xidHFuY1Jwc3cwNl9FYVl5dHNOLTIzM25rT21rVDltd09wbGtnNEpna3B2X2F4ZW9Rc2NUT1JnNlZLTnN5MHVUa1QwZnlGNHo1VXZMQ21fc2JpMy1KV09WYXIxZVVlZ0RFd0dtenFPOG1jbFAtNkpjdW95US1PN2NhS2NKWE43RjVScExld3NSQTFHeWxhdkRmNjI5aWtWakpyRThVQ1Myc3IyZDE3OFk5NGU1U1hFQjVCR2xjNjBrVDh2WU5TRUtXd05ZeTRzcTNVdjc3OUFzczlTUXVyWVhrd0tW?oc=5",
+"title": "Nueve meses de prisión preventiva para sujeto que confesó asesinar a su expareja y a su hijo de seis años en San Martín",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-06-03T07:00:00+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNOEpHWVBZYld6UXY1RHVGQzJuMFVSMFJJWE80TDNQOTdsUXMydFRGUDhKQUdWcFV3UnhxZUJ5OHB3S2hYMWd5SnRGNkx0a2Z4WUJVUnYtY3h1cXNUclZvc0loc3VBc0RHOUZIaWlCYWpuQjhTbVpWcWE5UUg0MzBvTnhRU1l2dVRJOUtoZmdPbHp5dTFoVERxcy04OTF6bzBZaHNlYlQ0cUtsS1BBZW1FWWpBV3M5SnlDZE1EY0VqWm1BXy10TlUtZTg4d0ZuZFlLYzNNODZrbFdfYzMwM2FzcUtQQWo3ZXExT1dhZ3VLQllIS2Vy?oc=5",
 "title": "¿Quién es el empresario que asesoró al gobierno de Corral y ahora es buscado por presunto desvío de 98.6 mdp?",
 "desc": "",
@@ -248,6 +308,18 @@
 "st": "reported",
 "x": "",
 "pub": "2026-06-03T07:00:00+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU2xzTS16ZkFQU3ZzRFNYN0g3dGhGYXdYVWk2YTZ1ZlQ5UlhNNERITzRFVEVmVDY4TGVaRXZnN3l1YmVIcjdadGhWclRiZjktaUc2TzNvbGsyOS1yRU00WTVZeU0tek5wOExJc2NvUS1oX0FkM2lGOXBHWUJxZFFZZ3M5MmdaMDBzSEN1TVZhOXhMaVdiVXd0WlJNckgzYWRPVzBiUzdTRDlRS01KdDUtakIzTVhPNXk2VnJWWER0WVJDMG9lOVlmMFdhX3RCSTl1WTAzb1RMU0oyWEFLMGVFTDM4MEZ5YUR3cGJvWnVyTkNFbmNqSkFWUTlYNGNJdw?oc=5",
+"title": "BOLETÍN 2,505.- Fiscalía de Oaxaca detiene a una persona por feminicidio cometido en San Felipe de Agua en la capital",
+"desc": "",
+"src": "Fiscalía General del Estado de Oaxaca",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-06-02T14:00:33+00:00",
 "day": "2026-06-02",
 "bf": 1
 },
@@ -415,6 +487,18 @@
 "lane": "org",
 "st": "investigated",
 "x": "Other / unspecified cartel",
+"pub": "2026-06-03T07:00:00+00:00",
+"day": "2026-06-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR1RDS2ROaHQ5R2FXamJEUW1id3ZWZklBNkRpMjZkdW5mMzJ2dzNEcXQwclR5dEFfdG9jVHI1cmtTb1dGUTFKdC1FMmpLNmR0d0lrNmQxV0JzVWdFbWNWZ3NxaE5PQWRPQUxzVkhZa29vR0xnX09CWkdKd2dMbkJ0Yk5nTUNsQkg2WjhxaVAyX2NUSUExNTFDUXdlSTllRWhqS2JmbDFGQmZPNjdraVRLZElkZEx0RmJKczBFb3BiSHNjMHp0bGxFaw?oc=5",
+"title": "En Tihuatlán, sentencian con 40 años de prisión a Raúl Enrique, culpable de feminicidio",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "convicted",
+"x": "",
 "pub": "2026-06-03T07:00:00+00:00",
 "day": "2026-06-02",
 "bf": 1

@@ -1,11 +1,35 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNa2VuWEYza2lYUUUtaF94WmNYbWgzOEZpUU9MV0tZMzF1cjNtdndqSTZYNXhaaVMxNG01UUsxU19EZVRjcDVCdTU4aXBqcVJudDlkVy1MNlAyLTR3bHNWbjhtTzNpR0FRYTlDVmlhNThqNDRkT1JGR2Q4YkZ5Vk9icFBES3gxWEZFamxOaFFzOGZaczBjdHdwYkYxZjVyMFI1dEU2eGRmckVmU0s0WE5GdXhTZlNoUllOTlZHdTU3V3J3MW5QY3EyU0FrU3JvT0V1UEpEMWNEZy03ZXhCakx2TFlZQ1Fyejd4R3dqd3NWa1pHdEUyU00xWg?oc=5",
+"title": "Arrestan a ex secretario de Seguridad de México por recibir sobornos de \"El Chapo\"",
+"desc": "",
+"src": "Los Angeles Times",
+"lane": "local",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2019-12-10T08:00:00+00:00",
+"day": "2019-12-10",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdGlKNWJzOUdiM29BeUtFaDZpVXJGTzlha0RvZXdpWjFnbjZkV2EwUE1jR3dPOWdJRW9aaDNDWDRWTEx5NFZhbWRHc1FMWHBCd1ZnOGJTTzlEWWpuNGFZMGNpRkRDdWtYdUpkbG1SNnRDRFZMR2prYlp5ZUxqNUk3Mnk2QzY1TTdYblFGeWN3bVZhTWNTc2JfNFQyaGdfQlp0U1RRQlRGOEFrQ09YSXRsMWNfWDRUZExOaXNZSUIxTUR6eTNvcnBrRWEwV3ZXbE0t?oc=5",
 "title": "La Fiscalía de la República no tiene investigaciones abiertas contra 'El Marro'",
 "desc": "",
 "src": "La Silla Rota",
 "lane": "fed",
 "st": "investigated",
+"x": "",
+"pub": "2019-12-10T08:00:00+00:00",
+"day": "2019-12-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUW5JTzQzVzkzMGhTZG9SSWcyWmtpcjBwT2c3dndMSXVnNElrZVB1VUZQM0JBbGF0QjI2RVpnRDh0QWhLOEFaU3pkRFdpaUFObGRmSWUzRkI0RjN6ZTN6UHo0cEV0MEh4dC1HV2F4UWdGeTB4aWhQeWl5dVprYUpEb0wxdFZXbVo5M05xTm53N3V5WmtYeGVFLVlWQWFzdVZZZ0c2cGxOelk4ZWZzTUpBSjFZd1pHeFFhVjVGNmcwaDlxaEZOSkJiX3lLS0JtYzJhcjdv0gHuAUFVX3lxTE1semVwVG1uR3dHMnRrdEhXVGhQcm96RklIUzBubWczcmxPX1Y0djk3T3BsN0tCenBnUDJWQWhpVzMzWno1R1FIZ3h5TmtlbXlrSV9GUEVZaXZzRVVLeFZHRW1sSEVhVThjVFl6eEhSbHpGOHhJVjdYaUptcDVlYUw4S1FkUTNKaHVsSDVQdl9xLTN2S014a2hhdDdweFloZEh3M2c5cnVETWVrbDhKd2NQX2QzTmc2eVJwc1d5MXFfQk9oeHN0S19wZFdtQ2F1YUlVcFYzMjNMRFRHdUxLdVFFelZSMnV5XzdkdFFmNGc?oc=5",
+"title": "Un día después de su compromiso, murió estrangulada: otro terrible feminicidio en México",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2019-12-10T08:00:00+00:00",
 "day": "2019-12-10",
@@ -187,6 +211,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2019-12-10T08:00:00+00:00",
+"day": "2019-12-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOa0RpSW43c3A2c1JZQk10ckxzY09zVGJjMF9Udk1RSVFaZkdSTUhTQXcySndGTlVGUTg2NDBiYm9Qc2FZSjh3cl9TamJ2TkthTTNkYjNRcWhXamdFNXE3Ymd0YjhNLVR2NGQ3V3czc05ZRVNIREtTRE56dUpZUVQ1bUFIb3VpZDE3cHBtdG9yTlpiMEluVjd5Y0hlUl9XWG02QVhIUkpFRGPSAbABQVVfeXFMUGY3aktoX1VsSUhxNTZqX0ljVzhxMXM5TVNKdXNiNFNFS3Z0OHNULXpKcVVsc2J4bnBsaTZGaTU4WGVGMXFFOGR3WC1UZThnMENzYTRfRm5XdnlXaVhoR2dfeWswYVo3V1NkdGNacVlFUFdkcDR4bDA2RFRWMkQxUDZMakI3OEhlOHhGYnAzLWh0ZVhpNFBVaHlnZ014VU9tX0xLWDhfMzgzbEhrRjZ5ZVE?oc=5",
+"title": "Arrestan en México a sospechoso de asesinato en Tracy",
+"desc": "",
+"src": "Telemundo Sacramento",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2019-12-10T08:00:00+00:00",
 "day": "2019-12-10",
 "bf": 1

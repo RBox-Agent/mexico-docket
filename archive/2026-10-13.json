@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVnpQSFJqRjZJdmZURWxYakpxR19wWHl0ZDBreVotQ2hZbG85REJTb1k1WVVieE13b3BucnFKR2JReUh6alVjQWRIN3BSZnNOQ3JWZzExX1hPQWpMejVMaTdsSl8xdm9qZTdXbnNsUU5lTkhkZUdobGJvcDhKWnBRcVpMWHhhYUxfZjQxUHUwOG5EdWlVN0FUZEdXNGhQNHFwcTJRVS1pYlFNVTNZSHVNamhoYUNJUXp0eUtwX01xLUdLejlGUFA1cndudF9MRDhm0gHrAUFVX3lxTE0zLXZ1Wm5jU29UR3JPMllBeFRQYndHaFd0ZzMtTjNEM0xRak9QMFg1Uy1RMzk3cUEydG5EWEtBNUxLVU94NW9DYzdwQXNGc0cySldoTjlrUFliRTNmTXV1QUM4eUdHeVg5U1NxQXNabGZid2l1QWZRWkRiUW9WUnd4a2FMZEY2SnRzVHJyTjhEbDNPenh5emRVVjMxVGhkQ1Z5M1FBcmpVTWprdVRjUldlRWp2QlRQZ0VhSDVvakhfMFJhQU1vYnkwd1VDWEJjXzU2YzFONDA2SGlpSWNkWHZlSGhoYXlEalFKc1E?oc=5",
+"title": "Quién es Iván Sánchez Santiago, el “Cromo” señalado en el caso de la niña asesinada en Juchitán",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSG1BYS1VZElCa09ERTBpTXdYTS14OXVIY0tZa1pZcXdmWVMtNnI0dlYwaXJwZml5OWpzUzdaVWl5U3h6RXJ6c1k2SmozLXNtdzVnTXJaRjVEUjVFbXRXUVE5eFI5dnhlSGtvUWZmWE5SeHdBNTl6c29QNTg5azNWdTVkSlNzVTZUSVRmWnlZcWNGM3I2SjBVMUlSR21aODU4cXNMdDI4SEJmeGhnVGNGeTJaZW1Wb25ZTl9Gc3I0b3lHRnphbXFDNzExVUFiUmVI?oc=5",
 "title": "Cae \"El Cromo\" en Guadalajara: lo investigan por homicidios y extorsión en Oaxaca",
 "desc": "",
@@ -43,6 +55,18 @@
 "lane": "fed",
 "st": "alleged",
 "x": "Other / unspecified cartel",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbUpYVlBSMUFvcUlIZTJzTDNsRE9ra2NXblhmeFBEX1FDTVh4VElrZFFlaDhfX0FUeE8yRlFCQnA5ZGR3M1I2ZnlaNUpwZXM1emI5S1ZoTEpFZk9QbUVVWnRqeEFuNHFlek9qVGcyRkZsWWdYQkVCV09KOV9wdW41dVZ0UzVHRzhTS3g4MkJiUS1FXzJIczJUaDhYTjFDa1o1UUZzU2F6XzZHN09UbWxjWS1lUzktS1ExWGVGWURQcnBDNHFQTTlVZEVxSmdpdWhvNGfSAewBQVVfeXFMTjVxMEZrVUhRaFRpMzhWWUsxbTlVN1hRcER5Y0tISmhHS1BUT1JySkE2ajVxR0oxNnZMUVVhRG1sakdkdlJZQU81RUw1WkMzUlllbHZlb2diMXROX3E2UTJmV09ldFlGbENvWmQ5QmZ3NHUxby1VdzRNTkpaWHF4WUVjMWRsam92X2hyRXFqQmZDeFNlQ1ZDQjctd19xY2pBQkI2MmVzdEgxcXh2VWxZeDY5QXF3M1BXdHh1eWN4QkNFRVdCQlJPbGlkQWswTm5IWEV3U2dHWmhQT0FJLVBURzd6Qzh3a2ltd1VZdUw?oc=5",
+"title": "Vinculan a proceso a hombre acusado de feminicidio de Yanet en San Luis Río Colorado",
+"desc": "",
+"src": "El Imparcial",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2026-10-14T07:00:00+00:00",
 "day": "2026-10-13",
 "bf": 1
@@ -108,6 +132,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXpsSW1hd3pVNU1jRVBNN2J2bjdVTkRUTjVQYmRPQlE0YlBrTnI0ZjZNcnBsdE1LbS0yeE5WaHJHUk1GZW53X2ZsVHlOLTN5MDJ5TWlnMHpYUF9TRWdkMnVsMzYxYm9UdnFJNU5EZGZIRVF3MnBwMmowZndtNVhrRlI2R2VGQ3k5TlVFTjdiR3RucEZrMVR6UGRDTHltU1JCSnRYYWlhRUpRSmswcG9ab3FMWjIzT0NkanpaQlAzbVdyWkt5eVpMMVUzUTdPNWx3R3hNeGVR?oc=5",
+"title": "Va a proceso un menor de edad por el feminicidio en Puebla de Dariana, adolescente de 15 años",
+"desc": "",
+"src": "LatinUS",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOUF2OVFROWN2WE9DekFjWlRfeEFsTE1aNC1qeTZvbktka2hKTG5yMktNMmM2N0VSMEUzd2NOa2VUSE0xOXRfeVhGYlo5UGU3Qll1RVNhTmFoRjNNUmQwWVA0bXVDMzg5VE9OTnIwSWo4cFROcjBOdWRvREdSWDZCQ0JZYzZva3lxUUVwcVFBN2Z2MFo3NmViOTF0VVRBeGtjTzFrN284UnUxbEt3LVJrYkxGLUFRdW5pRFVKRG9Gbml1REg2NTh1SHhSaGVlNDg2SlZOZFlJNNIB3AFBVV95cUxPTmZ5MHN0Ri1RZ3dRd2d0RlBPZUpNQ2VDakNIUXVjV1hDcUxQTHpneklqbzU0TVI0NDNNWWFVRWdHNjQ2NTJrbnpxczBQZk5manliVVVCSm9wTTkybjhkYk1OZUJCZ1ZnTEhNR2k4c3VhUzhYVzRMUkJ1YTV6RjU0bXVyYV9EQi1MTGRXTVhMVnJMUS1zci15VEx0TC1ib1UtWHdReHZaVEFObW1fVThJQkM3Z1UyYVhyN0VfbVFiZUpuOFV1N29GcHU4Yl9EalJUTkU1VnpMZ1h0QWNC?oc=5",
 "title": "Son más de 400 cuerpos sin identificar en el Semefo zona centro de Sinaloa: madres buscadoras",
 "desc": "",
@@ -150,6 +186,18 @@
 "src": "Línea Directa Portal",
 "lane": "local",
 "st": "investigated",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOcXFwU1hfS0dfSm1nSzhVUURCcnpwbUV2dU5mbFp1RnZYYjI5eEd1dklabDhpNTNOTWNsY3pfRHJOX1FGSTAtRk1NQW1BLTZEdERGemxYeE9Qc01sYi15bDh5OWhCZ29seE5GdU1JSFRmbUREdGprdkhaN0p2Mk5NXzJ4Qmswd2hoUVFDQ3RaRGVMTmh5Zmd6UXJsZ0dmNUN6c28yYkYyNHlndDduWjg5VU0yUGp6Mmg0cEQ4UzJaY0xhV2d5WTJiclJSVUtQZWtBOWZMckhmT1pPcjBjMmfSAfgBQVVfeXFMTXJTTGNIVW9xMWhpRWFiZXVLbDkzRjdCQWNOQmRIdWtPcC15RG51ZkpRaVdoR2VnR1JTR1ZQRm5mNmFFbjF2WEhySWs2V2VfelpkSkJSVmprZThtTUtzSVhEQkFRV2dJYTZhUU94UldLdjBDMnhRVDRiY3NuYmFaY3VQWVN3QUhFWnNZUmVRczJQQWZZZ29RNlJkbzNDRmJtMVhPaFFLWUJNMDdxbjYzWGl1dnliMGRVdTdpMEs2UUlpRnhQdHdyZFlEcmtablFHV0FUaEVVTlBNR0tlcXpibjVTWFNJMjE5WDE4Z1p2OTJxbzh4ODhJc3Q?oc=5",
+"title": "Faltaban cuatro días para su asesinato: la confesión de un padre que cambió la vida de Anabel Hernández",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2026-10-14T07:00:00+00:00",
 "day": "2026-10-13",
@@ -336,6 +384,42 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNQTB4THVzVmFiN1dJNjVrS1VPS3hWWUVjckxyWF9rbW9ENFJHXzRxUkRpMXFZTndhbjgtUnZSTERmTFVHeUZPdl9MZERjN0wydkdlNnRVd2lCR3dHZ3RSWUJGd01oNkV0QjBfcUhEakVPdlBMNlhmaXlrOE1FTjdZeE9pQUUtR0lBZTdNZ2RTMktuWnZWTXFvWGRMV2dQWEQ0NnB0RVdJYUR1eE9kU1NoTVFJdGJVbVNuMU1jWU90LTRaRGhDQ3FQb2dVSXAzYXhKR0NsNWpUSnkyNnFWUXZ2UkJURVJGbTdHRzV2aTNZNnYxaVU?oc=5",
+"title": "Detienen a implicado en intento de feminicidio contra Lourdes Fernanda en Cuernavaca",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU0R0YmNzc2o0QW1uZDMxbnNIUzVnY0x0eTN2QWhKT2w0SjNCbTZqN01xVDhzdFcwcTBzdDRKRzdxSTZWMmRkTWhYd1JMakNMSkhzM0doajRGWmRNR0xFOGFCYnNoLUpFQWQxTmxIZHZOSUoxR192WU1aZnRUOWdJSmZvTWFwTlR4RlB3d2VSb3FmMVVWazNWQ1B2X2Jubmt6eGpPSUhSWHZBWlc2ZVJHVDd0RW1haHdGUVlRcXJnSHVsRU83b3dGM1JYT1ctOEdfV18xamVJWThWTHFhUzVnSmIwQ01iWDgzYzlzZ3ZzcHlQdUtr0gGIAkFVX3lxTE9Zd1diUlRpTnhjZl9Uem9hVXZHN2Q5RXhKd1hnU0x0b0Z4ZjMxMC12YjlGdDNlOUdHNVdteGZNaXNFanRfUlYzRUJYRmlrdmpvZHNiMzEwWVhubXJ3aXZFSWpkd0xreXBid0stZGhpbHk2UFk3ekw5MEdLeFUyLUhTQVZGRDVmVmZfQ0YzQWEtdmJmUktsMkJRSVo4VFNXLWZQQUlHb29ORVdLd244Y05FaWVKZ2VjV2FhSkx4N3N2M2M0NFlIa25JcjVFOGQ1bC03cVRBWkFvN2o5RlhReGVOblA1YVdGTFlSaFA0dGNjZjBGQnJ6YVhvU2c1OThGdGxhbjRZalJVRA?oc=5",
+"title": "Detienen a joven por feminicidio y tentativa de homicidio en Caborca, Sonora",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQTHFpZUswa2Y3WHlNYm9oNms5WUlIR3o0Sm54ZGhnSGZQU0dnN0lWR1pnVk8xblhaTXVkSG90MjdxbVhwaHRsX01kYWZUSmRvV0lPR2ZjS2dLSFJzUzdqM1pNVDhSNE84UjNwd2FWMDM0NDBEcTJRYzVwdkdYaTM4dHc1SmlGZzFxUUlGQVBJaklPZzNnWlprZEFpUTBSTE5fdGFsVXBGX2psaTdOMWlvbkxHcUJaaG05bG1zS2ZXUmdkcmdSb3BHR2s3MTVRV056Y1Q5NkZoN09uTkRwRHRqYVJKbEV6RF9qRGtEV3Z4REJjd0dSNFE?oc=5",
+"title": "Vinculan a proceso a “El Zancudo”, presunto feminicida de Dariana Valencia en Teziutlán; seguirá en internamiento preventivo",
+"desc": "",
+"src": "Reto Diario",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPcGR6OWJmNFhkNGNMc2w0VmMwM3RfSElOLUd5UERHVmZBU1Z6V0NMOWluZmVuOGN0MlJjNnBleTdWNXEzUDhfTV9leHdybmJQSTZVaHhWU1NJQjNVRXprNkFnc0c0S1dGeE9UZG9xQ2FyTGNlMjhTWGFUTjhzTV9SMTZBeU4tTHRfVkFxdk9iZ3JoemZVdkpERUpEdnMwelNaSzJyRHJFZXR0Qk1WdEFZVnRyZ0RUZGtWTHQ1U3FsWU9CeEFrM0c3czl4QVI5Mmsxckl4cDdSanlXQkhTSXQtZDZCWVQ2cENZQnRfN3RRWnN3SnEtOE45RDdzQncxMm_SAZoCQVVfeXFMTy11UGxmRERfc2FlWnN3UTFjU0Y2UXNxV3hVU1MyNUNwa21BZ3FCUFZCLWduekg1TXI3QmkxaHc4MWtCNWNIU2NCSmZiOThFMi1iMm02ZDdINnNaU2hnSVJxS3hjWHpIYmNPak5kSHNPaEJNc2RDZ1AxTHdrTE9rVTNMc3czcHEzLXBYeUxBZ0lIZm4wY1I5WFJULTlFa1JQWnJ6eXBzMEpILS1SNkhVWGRhSjZPQ0RCb2dqYVM5NTliM1pMLUk0RlltNGFoOW1FRHJvYmtiMG9qWS0tcWdzSk85alpVWFE1SVZnMUFvTGhha0o2TW1fQUdwU3BodWlqRUlDbjF6YlF4S2VweG5GdElwMEtwb3Q2UGdR?oc=5",
 "title": "Caso Lydia Cacho: excomandante de la Policía Judicial de Puebla sale libre tras cumplir condena por tortura contra la periodista",
 "desc": "",
@@ -420,6 +504,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOdGVnRklnYWRfbWQ4cElWaV9oc1M1ZnowVlVzYVFkSXJsSzZHOXY2Y0pNVWtSNnd2ZjBSZThIUEdOQkQtTWR1UTU1N0VrUGNhOXBlOUs1ZElvN01ERkxuLVdHRnBZRDBreFdwcHgyQ1ZuV3VUVHg2N1JqN1FkdWdwYWM4Z0RtRkV6NEl0STVPZWRpWU9QYXFQSUc2emVLOE9EX1FlU1FDVEt4aVFZcEVLeWpjZnlZeU00LTVtek9CME1yMVBqbGxzQmFZVEc0d1AyN0J4aTdOTnluVkk5NUZ2OUZsT1NPSDdxeUhIQ250RGJaODBoLWVTQ2JfdERtVG12NmVIdkZTNWF6ajhJ0gGnAkFVX3lxTE5vcTZiNkR4TDFCMUFHd3NaeUNwRlRkNnNfZlpfSGNDb0tWMUVvOHhNT3lGMzFSeVUweGg2YmV2T0ViWVdaU1VLM0NPRXlHcTMzYnN2RDhjelFaWTJsZHhZdERDTnRQTlZMbkpuYmk0a2RuallXMG96T0NvV3N5ak1sNXVPNW1DY0RCU3ZFMHMwUXhwaWdzSkdQTTMtRHB4MGlsTnR2WXQ3ZmtCRlVhU29rWkl2YzRyS0hmWUNIMWY0Y196S2tvMlc5VVBoOVJ6aTY2cVRLM1Y3am8tMm1iN05tZHo2eW5XYkNmYVBsSHF4MWI0MkhtS2pSVXlfZ3dvS29WOU15bk1aMlMwUENMdUhsQ3hEc29jd2ZhMWZmT05WX3dhXzczTGs?oc=5",
+"title": "Atropella y mata a una joven tras riña en Caborca; imputan feminicidio a mujer de 19 años",
+"desc": "",
+"src": "El Imparcial",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPbVBlZE0zUWRBZDBpcmw1TDZkNWNqOGFwaG82NzlWQktGQjIwWFh4ODVWbWZ6RzVmZVhOam56Q1BzdGQtYk8wUlByWW8wa0hzN1R3S3lSbWszbEtSZkpPcWdhR1Y4SlZvMmd3dHVqQzNIUmZNLTFaTm9DMnN0ajROV0xSNHNsMlFmeHZ4ZUJoTHRiSS1QYjB4bW9wU0J3TWNVbVdkSktFTnN3UF9qTWw1RWMzeGFqSmZESzdmcXdLRENLV2U1V0Y0ZkZpNmZmeEdVS2Uxa3MxUkJzSEctb1VXNUgxTW44UEVHQld1NlZrMGpvdkgzSkJ1dEFWa3BxX1BRUFRrWUpQaER2WDgt0gGnAkFVX3lxTE9LejcyYkRtTGlzUC1QU2lrT1VVSzh4bDRiZ1FiR2lrcy1BWGYyV2ZSWDdxZFlGc1F2NzVFSFRraEZQX1oyVFNZMGtRb05GTWhiWWdHY2dhY0Qya3BFRVBidU1xOHZTdGptVDlTcmFkWU5DREl2Y2NNSEh1N0VwMVpMcWwwWWg0eE1Udk11RjBNOUZ2Z21JYnRocWpKQVV6QmR0Tlg4OWVJUVlJZ015REdWRkl6ZHFOaUVkMXl1M0FXeXNVQnJnY0IzU0VPdlZHb3NPMHd3X21OQThjRzZzR05rMmhzbnRReWJNQVVqbnZLVEdsQkxsZXFENXpBVlF4Z2VNVTJFUXlibDhUdWt3T2dQMkZJN05yTnRrTVkxQVBDRGZhMUdEQXc?oc=5",
 "title": "Periodista indígena de Guerrero es amenazado por segunda vez tras denunciar conflicto por tierras, exigen fortalecer medidas de protección",
 "desc": "",
@@ -462,6 +558,30 @@
 "src": "Quinta Fuerza",
 "lane": "fed",
 "st": "charged",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOOUZTWnpXaGVqWG12Q2t2dGhiZkp2SklRX0t6eWJzWWhPUTlWVmZCNTZEaENHc2l3akhPZ1JFZkhKYVBhQWg4VTl3azV3VlRUaHJwc1NDakJSSG03YjNkbnVxdUdiQUdPeEJOSFUxQXFUaXh5bkRiVnM4LVVrZ3lqVjFlTFg0MG5KeVlEQ0VvSGEyX0w3RUxB0gGXAUFVX3lxTE0xWFVBRVZocWZfeExvcGM1bDdjQkQ3WjlFN0gyZnJkTElMblZOdl9GWTZkck1zNTNEVDFmNDBzeVotY0E5cmpPYkZETGpDbFdSNnNkM2syc1VXdjc4c1U1a2lhZ2ZsaG43NmNBTXJ4bW82djY3UUI3U3daaVdhbF9xUEkwT0djS3ltZzRhSlphT1J0bTBQZHc?oc=5",
+"title": "Caso Stephany Carmona: a un año de su feminicidio, familia exige justicia; audiencia se aplaza hasta noviembre",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQkdackVXYmlGY0NpRzRyaVh5UzM3b2VlMDB6TmVTWVVmV01WZXBjWG1QZmlwbHJDRWdrZm5DQm5BYkVrN2FxLXJBVjFENmJlMlp1MkpYOXVVWGt6UGcxdzRrR09JbmtwYVR5S0VJdmxDQjhsWnpJUlRHSjdEQ2dlNGRXSFI3MFR3Nm1qUDUySnJFN1hpRWVZ0gGkAUFVX3lxTE5yelNQa0VCTW1CVFl0WnRRZ1NtNWMyWHNlWFAwbkYwUjRGYVF0VUZweERnV1Mwam1fcms3SWFUdkFDaUMxTng1c0haOU9iN3E1SUpoOWliT0hKb1hUX242OWVXNXlyMDVEWThlQjFQU1A0VjFBUFUxQnFtUHlscG02NXRlMlczcGFuUVpfX0JYZ3hJMVlFNVlEUmtVX0xBMFdtXzhs?oc=5",
+"title": "Feminicidios: 16 de las 21 víctimas fueron asesinadas en sus casas",
+"desc": "",
+"src": "Última Hora",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2026-10-14T07:00:00+00:00",
 "day": "2026-10-13",
@@ -534,6 +654,42 @@
 "src": "MILENIO",
 "lane": "local",
 "st": "reported",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWhENjVqM2RuaklOMmh5RHRaNmtqaG55Y1U4ellhcEIwSVowYThPa3VJaW9mcmh0ZlVBa0VQMXVFWDY4OGhYWHdDbFZtdkpTUkxGWFJjVmEzY2VILVZzY0NqQURhUjVBcFlveHFLaFRoWlkyRk9TR1F3NWJfVXB6NG44bHZHNWRST1k5R016Z3dCNjBkR21IdXJFM2I3TzhU?oc=5",
+"title": "Recuerdan a Karla, víctima de feminicidio en Piedras Negras",
+"desc": "",
+"src": "INFO7",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGVId0JPT1dQV3d5MzBPMDVwMUw0bGo2MFczNEdjNnRsM2xvTFpmTF9oNEdnN0JNSTM2VFFwMkZHWFpNcUFUYWlsVm83ODl1aXE5YjBReE1MR3V0c1kySENESEhhd1JONkpOOXNWSUdCU1VHeDhoNXV6T2hwS0V2MTJFX3dmSTU3amFNTTRlNHg0ellYQl8xNUMxQnVrTjc3aFHSAa8BQVVfeXFMT0xJWUExekNtRDJRczFLdWtjM3Y3T0N6cm9jOTI1WmItYy1yR2l0V1RtUzQ1M1d2SXdCVWRRZEtzdVEwbk8zWkE4dzBadzFyekdxUGI1NC1EUGRkeDR1UDE1SkRDWkxRWkZheXRMOXkwZGFpZm9wOHpqQ0JTNkViY3lnS3VGNDZ4SjE3eGRFUjNIVGV4dmZNanU2bHhwSE9YT3ltZ2JOWExQY0xTdnJ0OA?oc=5",
+"title": "Mujer es hallada muerta en Villarrica y apuntan a un presunto feminicidio",
+"desc": "",
+"src": "Última Hora",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdjU3dGFoVWxQWHVMN2k5VTBmM1JON3pCcGc4bFJONENrNkpnQWphT09ET0loQ2htSWtHOEdtdm5HZWJKSHNRbFo2ZlBzcVUyYUI3anEyTUJtanRYLW9yUEVpZTctRW9jeHlWVXBUVFN5UXM5QWVDc0QzRUM5cklqdTRlTnRpVXFqclYxXzV1emZhRmlIS3AtRFJ5X3dMYmdvS3I4aw?oc=5",
+"title": "Feminicidio de Dariana: vinculan a proceso al presunto responsable",
+"desc": "",
+"src": "e-consulta.com",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2026-10-14T07:00:00+00:00",
 "day": "2026-10-13",
@@ -628,6 +784,18 @@
 "title": "Arremete madre buscadora contra diputada por negar crisis humanitaria",
 "desc": "",
 "src": "Quadratín Michoacán",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOUVacGFiQkk4M0tETnU0aWVCUzVKWXpSSk9fRGFTd3NLR3dTM2dqYTlrOFZLUWlBUklsZ0pZMmRlYm1qOFhRYjJpalAxMDNQMlNmUnVoWmZ1U2x1bFdic2tVb0xmcDEtSFoyeXdVLWdaNzg0cV9TMzJZelc2WEVaYkpCTU9YNTRRajNIOEFwMHVyVXdXaC1la1plVURhQndqR2EzNWJidUlab2JGZEE?oc=5",
+"title": "Procesan a joven de 17 años por el feminicidio de Dariana en Teziutlán",
+"desc": "",
+"src": "Grupo Marmor",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -732,6 +900,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSGF0Z1o2LU9fTlBfN3hiLVB3Xy1RSmRwNDhQNFBJVUlUa2todTg3dUIyal82ODI4TGNodi01U09ybU8zT0ZSLXVkMHBrZTExZm43d0NNZ0l3UW4wRVRxYlY0dzlSakRHY0hxZF9zcnRrTzZadDJCOEFXbmZyd1F5R3NBenNHS1BoTEcwSGZxc1o3YnJmYnJ1Vi0tcHZsRV9jNm5vU3RhR0dBMlFsWVR1c2FfdDBEU1E?oc=5",
+"title": "¡80 años de cárcel! Condenan a feminicida por crimen cometido en Oaxaca",
+"desc": "",
+"src": "NVI Noticias",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQazFtZE9paHd2bUNlWjM2akhYcndVOUFiVVpwbDk5N0tkdS1oMnhHSnI0TUVLWHZvdHV1Vi1QLXN3Ulk2Zm9TdUx2dzJ1TUwwR2xid1p3OHJ6cF9fVlNuQXo0TXlsdGxXTnViMnpFYkdWakpOSlFZQUxNc2tPZG1vS3M4MEsxOV9SUDZ3cEVtalNzVzBiYWxsTXRpZUpLR19BLTdtZy1taUtKb1cwbkQ0Wi1hTEFRLXc?oc=5",
 "title": "Segob reporta 16 mil localizaciones ante 133 mil desaparecidos",
 "desc": "",
@@ -768,11 +948,35 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR2dCWmV2T3pHTmVFOFd4THgzbXVfNXZybERmaEJPMlJ1VGZNM3lUUDAxVjBLV0UtV0g3Q25YUmZ1ajRzR2QxUGM1VzBEaFlITG9PQjhrWjhZOFhBMHR1Sm5vZmNFelI1dWdmdkt5d2VQMExBZkpXRHBNcVJqRzdoemVvNnROclVtaXk0bHR0a1p6MUo1Q1dlQW9nM19yMkpIOWF5ZXY5b25WR0x1QWM4SFB5YzBydkVlbFE?oc=5",
+"title": "Investigan feminicidio en Piedras Negras tras llamada del presunto responsable a la Policía",
+"desc": "",
+"src": "El Coahuilense",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVFhTc1pQaElJblJJcVptR29tRlRQc25mSzU2dkNsVEJMajkxcjVFX3BoVktTVUpOUl9PcGY4SzRYenZiVE5GWjBYMFI5OTR4VmxMOHN6cGNvSWdQUUhkNlNoX3oyMDh5dnV0N2VLdmRZaGRQTTR6WGhMY0l0OVJfWXAxeGwtaG5mNmdyR2dJRmUwWVAyeV9CUjFoWVlEU3dYZUI1M2FLTTh1NjZ3UlBGcGU5dWlPbnBtemlv?oc=5",
 "title": "Eva Ferrer no acudió a tercera citación de la Fiscalía por \"posibles hechos de corrupción\" en el Gobierno Petro",
 "desc": "",
 "src": "Zona Cero",
 "lane": "fed",
+"st": "alleged",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSkJKYjd1SkJSQVBsSUFNUWVlU2VuOFRac2g2aVpNblpNUGJzNnpxVVRwODJEeUZ0MUg1VjNrcnZ2cU9iLUhMeGtqSThZRFFOaU9JSjNmZk1UaFVraWtaUUstakc3NE02dlhyNEJRS1JQeVZKTkF0alFNU3BxemZFc1Zzb1pONUVYOGNWRkNvT21IX1FOLXA3OHdkV2hQWEZTR0xEZFExV19IeVFPeGh2SkpTTjNEY2ZiRnppZw?oc=5",
+"title": "Presunto intento de feminicidio se registró anoche en Loreto",
+"desc": "",
+"src": "https://www.latribuna.com.py/",
+"lane": "local",
 "st": "alleged",
 "x": "",
 "pub": "2026-10-14T07:00:00+00:00",
@@ -811,6 +1015,18 @@
 "lane": "fed",
 "st": "charged",
 "x": "CJNG",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX0hHeURxM3EzeTZybWtfd3k5cFNtcUFoRkJIY2JWLUJ2TzY0Z0dZNFMzbXQwTHdaWWFoSG5QOHVVTEdfUGdjZENTbC1YdV9ObVRiOWxWWGVfaGtjRmNZc2dKdmdSUXZwNV8wSGhVa2xaZmhfVWFaR0tsbUVMQW1naWxSRkx2SXQtUm9iaDdtbTVUbnZnbnFILXN4eUdIQndwSFhKX2lYWjQwMm8yZUpGSWljNXJTb0dHcWJhZENmaVU?oc=5",
+"title": "Continúan Investigaciones por Feminicidio de Karla Hernández en Piedras Negras, Coahuila",
+"desc": "",
+"src": "N+",
+"lane": "local",
+"st": "investigated",
+"x": "",
 "pub": "2026-10-14T07:00:00+00:00",
 "day": "2026-10-13",
 "bf": 1
@@ -936,6 +1152,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQOU5oTFRHV0tVX2JnZVd2NjRqRk1JZXp2bVJNa3VOb21UanNERl9RVlY5QnNkckRkUTZpRWpMTVYwZnRBYUk3ZmVsbllSRXo1ZnVoYmdYaFp1bVduSUEwMjRQUjQ2dXhfODR0bXdWbGE3RWFmNW5pcWgyWlVUeEtuR0pVZDZFeFlsZVZhblpmYU1VY2c2RHc1a2tsMEh2dWp1RnpyT2o0c2xhNmhCRWg4WEl4cXpKZGxYWERGb082dXhxTGNoNnBr?oc=5",
+"title": "Caso Dariana: vinculan a proceso al “Zancudo” presunto feminicida de la adolescente en Puebla",
+"desc": "",
+"src": "UnoTV",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTkwxT1ZleTlUdzJ2czdjUFB6VGc5TFNiWTFOOU1fVzFobmpCTlRLQU0wZXhGOFFlQWpKckZJX2ZaVlBZX0wzaE9mUUxIQWpuRndhOWh4Y1J2S2hsb3ROT1owNFZSTzE4c25tNFVMMGtEWlpvQVN0eUlIbUdNckI0SFdYMzRRX05pQU5XbWJZQTRISHVnQ194S1VFQVRJdUpfWFh3OEVJTC1xdS1ONFh6TEJmWWtqQk1GLTRmQjdBUGN2UGlWX2NyLQ?oc=5",
 "title": "¿Quién es \"El Dámaso\"?; el presunto líder del cártel de Tláhuac fue detenido por la FGJ CDMX",
 "desc": "",
@@ -943,6 +1171,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOU3JWU0lOM0VzTVByaXlIaVhqTEEyaVFuWk5HRHF0Q1BUQjdDUVRaZ3hvVjBqNkx1dDJsS0h4UlFtVTVOSnNOQ1VZOS03VHVHZlV0ejJabWF0Y2hzbGp5eHFYalQwbE1JYXJhbGIzdC1RM3RxazhvN3ZPdV9JeGFnLTZWYmhrdkU3TUxCZHZTTlJMbjRsNkpPQVNEcUlOVkRPSzViQVJCY2o0TUdZajJoVTRROUpIemgzckg0RXBXWHFoN0RHVmxWZg?oc=5",
+"title": "Familias de víctimas de feminicidio colapsan Periférico Norte; exigen atención de la Fiscalía",
+"desc": "",
+"src": "La Jornada Estado de México",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2026-10-14T07:00:00+00:00",
 "day": "2026-10-13",
 "bf": 1
@@ -967,6 +1207,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Zetas / Noreste",
+"pub": "2026-10-14T07:00:00+00:00",
+"day": "2026-10-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZm9TVktJT1NOUnZ6THZ2Wk1iR0xtSV9tTll1S2RBZEdlUVJoUzRCTjBrRmI3emI2RkM4aHRGWG83QmlxTXltMVNOelhuS2tfbGxzSzlxeTdhWHNsTTRJUzVJV3NNMnRvUVZiSEhRekgtZkRjNkVyM0NERV9mX2ItYnpXMmJlbjJJbVVVelRVcFNWa1A1NVVOODF2VDdBYW1ydzdNMVVUbUt4akxpclVDUUZJelBQa1pNYmJ1QmZONTdSWU1fM0prcWN4Mkk1Z0E?oc=5",
+"title": "Sección 22 de la CNTE marcha para exigir justicia por asesinato de profesor en Oaxaca",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2026-10-14T07:00:00+00:00",
 "day": "2026-10-13",
 "bf": 1

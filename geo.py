@@ -97,9 +97,13 @@ TOPICS = [
  ('Military & police abuse', r'(?:ej[eé]rcito|militar|sedena|marina|semar|guardia nacional|polic[ií]a).{0,80}(?:abus|tortur|ejecuci[oó]n extrajudicial|desaparici[oó]n forzada|violaci[oó]n a los derechos|derechos humanos|masacre|uso excesivo)|tortura|ejecuci[oó]n extrajudicial|desaparici[oó]n forzada'),
  ('US cases: indictments, sanctions, extraditions', r'\bofac\b|treasury|extradit|\bdea\b|departamento de justicia|justice department|departamento del tesoro|(?:estados unidos|eu\b|eeuu).{0,50}(?:acusa|sanci|extradit|inculp)|indict|unsealed'),
  ('Official-cartel collusion', r'(?:alcald|polic[ií]a|funcionari|gobernador|militar|diputad|regidor|ex?alcalde|jefe de polic).{0,70}(?:c[aá]rtel|narco|crimen organizado|delincuencia organizada|cjng|chapitos|vinculad[oa]s? (?:al|con) (?:c[aá]rtel|crimen))|(?:c[aá]rtel|narco|crimen organizado|delincuencia organizada).{0,60}(?:alcald|polic[ií]a municipal|funcionari|gobernador|diputad|regidor)|narcopol[ií]tic|narcoalcald|narcogobernador'),
+ ('Homicide', r'homicid|asesin|\bmatan\b|mataron|masacre|ejecutad[oa]s?\b|ejecutan|ejecutaron|balacera|killed|murder|massacre|shot dead|hallan muert|privad[oa] de la vida'),
  ('Fosas & remains found', r'fosa clandestina|fosas clandestinas|crematorio|restos (?:humanos|[oó]seos)|osamenta|cuerpos (?:enterrados|hallados|localizados)|hallan (?:cuerpos|restos)|pozo con restos'),
 ]
 TOP_RX = [(n, re.compile(p, re.I)) for n, p in TOPICS]
 def topics(t):
     d = t
     return [n for n, rx in TOP_RX if rx.search(d)]
+def admit_topics(t):
+    # Homicide is a tag only: it does not by itself admit a headline into the archive
+    return [n for n in topics(t) if n != 'Homicide']

@@ -12,10 +12,34 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPam1jSDg4T0xPeXZMQ2FKM29yWHA5d2Y4NHMyYzNjREFPLTBhajJjRWwtVnpIODFuSWV0bnZGTm93MXJyejA5VTJITXBoZE5tTW1YdUc0ZEtZY3dud0RLdTYxODlLOUFLcnQxemNMcU9fa2ctczd3ZDNkalBtazVsbjJtNGVqREdpYzRyT1pnaGFXUdIBlwFBVV95cUxNVTc4aDdNajg5NnFmODN5aUdMbzlMb1o4Wnh1Y3BObUp2Tm5aNDc0VHFkZFlXaG5QRENxN0ZvSU85dm1JQ3lHRWdaa2cxRHp4X1lsc3E5Rm5ocTBhNXVGcXhDQzhIVkVaR2pRVHY4MENjUTdmaXk0Q2NHQzVSaVlQNVRsTUpYT3dOdXQ2S0FEUkhvUS1SMC0w?oc=5",
+"title": "Condenados a 50 años por matar a policía y pareja",
+"desc": "",
+"src": "CRÍTICA",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2023-06-24T07:00:00+00:00",
+"day": "2023-06-23",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNmNoamV0a3cxMDNuTVhwR24xX3MzWE9oV2dXN2p2YVdRS1dFX1Buc05XUGM2VjJrQlA1bkVsNVJITTFjOUZnZk5FcjF2MlM5aVlnNWtnRGFmNVNDTUNCSzBqSV9fUkFWRkMzZ1pZR1F4c1BVN2tMenFQTVNsZ2I3SGRHaV9VWVFoeXE2UFRoYTJTY2Z3b0FTSnVaSzM1N25aLUNYSGlRZXTSAa4BQVVfeXFMUDZsR2JKNXNBVzk3Qi11eEVuTjhLd1lKQlpHdThNY1hXRkp3RjRJQmp6UlcwVnMwQ3ZaVWhfVHdWaXJMN1ZpelFVOGg2b253Rmc1LVQ4bDFDSThpYVZFcVU4dXpFdmFlUmpkelRUT0ZOUy1KQnp1MUpHN2NFMHc5d1NNV0V3VndNTUNPT0dMX0QwSndJSWxFM05mclNlWi1ndk1KOEpMQV9lX1RDWDVn?oc=5",
 "title": "Jake Adelstein, el periodista 'gaijin' amenazado por la yakuza",
 "desc": "",
 "src": "ABC",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-06-24T07:00:00+00:00",
+"day": "2023-06-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeThIOWNycmNwdkl5WUxBNk5JOTVIcXpsTkR1dzNFQ2ZBeFJ0NXBtakhVaDBCVkdKaVJhMTJGN0hPVVE0c29VcGwyT0ZocGhQT0djYldQM1RoYTNOMEI1bEt4OTdUQWpleFA1MnhiaFI1dDJtM2Z4R29UR2pyVGszbmVITk1VUVJjWkRpSWtmMURvaGJuZHJKOFN6ZjQxd09oaFJkLU5RYkxZUQ?oc=5",
+"title": "Recomiendan a prensa usar lenguaje incluyente para no revictimizar feminicidios",
+"desc": "",
+"src": "Revista Zócalo",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -31,6 +55,30 @@
 "lane": "fed",
 "st": "investigated",
 "x": "",
+"pub": "2023-06-24T07:00:00+00:00",
+"day": "2023-06-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQek8yeHFaeHJGUHo0dXhFb2V2VTRtay1zWHJMMUZWMlpMdFhYR1NENG4tU2dpVjV1dXY2QlM5QkVqZVkxeUJlSlk5M3hSdk9MX0ZndmhVNnlKVjBKQUN6dm82MzczRDBSbl9uaE9QR09IYzBoMTRmQUM0dUlJMjhfTUNMeDZiNmlCdDBFQjBNQ1NzcEJ4V1ZtLTlFQVZRMF9tX21WekE4Ml9zRF8td2ZaOHctT2FnVXJOblE?oc=5",
+"title": "Detienen a tres sujetos señalados de doble homicidio, en Nezahualcóyotl",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-06-24T07:00:00+00:00",
+"day": "2023-06-23",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnFYNldOQWJzV3NuNUVsRmZGRjctenZVVGVaclp1M01CLXZ5ekxLT1dsbFRzclplTUc1ZUlad2VBb1NpZVRCc2Z2YkxMV2c0RTZqQ09ubkZMb0dmMkQ5Q3hxUDc1Yy16RzJiTHp6c0xOS1JXM1lnRmRQR1RpcTBPckU4c1EyUklhUFlHUG1RYzRhLWNTTnhSMFVZaU5mMHpPM3hfbVdmNTRSSmtEVVJmLUNlZldUajdwOXNVTWZ4Qk95VW_SAd4BQVVfeXFMTW5pOHcySWxNMks4NGtUWWlSRzEyZTJBSnR6Q3ExWXVZWWVhTDFZM215bFZ3bEdBOGhuQ20wQ0NVQjRBT2V1YVVrdHV5LTA5NGFzV21tbDh5czVSVFVBanBlMXBad2ZJYUl3RHBjbWJpLWtabk8yYlYyMG9wNDh0SGV5UjZmTVJka0ZUWnNHZEpnTmg3SXktbjNOcjh2VnppazRXQWE2RXlSR0dOdTh5RUdIanpDRWdBOWR0ZVJ4TGl0LTVheHhzTUlNbDQ5SVBSR3RmRlVfMEdiYXhSd3dR?oc=5",
+"title": "Cártel del Golfo interrogó a sicarios de los Zetas que revelaron quién es su líder",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "Gulf Cartel",
 "pub": "2023-06-24T07:00:00+00:00",
 "day": "2023-06-23",
 "bf": 1

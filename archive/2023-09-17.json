@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd3JwNHFhQnVCc2pXZlYxa1c0R3JZYmh4dTc1RUxvVHdidUcyVGJ1a2xQTkJpWGFqSHZaS1VsWExYV0U1bXIzOUEwQ3J4TERabVZoTnpCd3hBTlZFZnB6U1VJMmFuTTFDX0JSUXdfaHh0Zy15ZlNxZnhRdV94R0tXMkI5Yi1lWE9YZDNPT3p4SEc5d3NIcUFFSWpMOWNNNVp1U0tPNHp2aFdreWhIWWtDbFhDNFZzZ1dGdnA2MGFqTzZrZDZ1X0FYaTFjZHR6WGZzTGfSAeYBQVVfeXFMTkc3YS1iNDdFdW5zZWNVaElPQV9kdU0zQlFoYkt2YktabDBHdU5Cd2N4X1hWUVdTOG9UbmRsbk9XeVhWRmY3OGN3WmNkSW1Cb19keXRMNjcyVWJGVWoxeGNyc2o2OUJZakxIb01nM21MdWdGN09SbVBWT2FmSkh3N2dYRF9LS1pROWFYZWRtTTJCZHVRNGJjRFlJb01faGZ0WkZyZ3ZnU0JhQWp1NURTbXRWLUktWmtTZFNjbXpJaWlGV0g0NUo1RWlvZ1RaY29GQmluZE95dUZ2bkdpSXZlR2VOenNsLVE?oc=5",
+"title": "Caso Ana María: La joven víctima de feminicidio a la que le arrebataron su sueño de ser cardióloga",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQckN2N1hFeXRiWXZoWXU4Z1hhUngwRkt5bnpVU3JveEZKdXJFT1RPTk1xRVZGRVpwSXYzOXQ5OU53Tk1EMElxRDByRGNqR0lLSFMzb25Ed2lVVVpYUDhsdkkwNXRoNDZveEpsUVNxSmlBellLZTFTUUhrRkdLaDVHM3ozdGNucVBDVG1HaXRzVmNHS1dPRlBESWNqUVlqbU9kRl9KaU1DQWZ4QUhMb3NUbks3dFVhdmhvVzljbHFlY2pzVnVQWTk1MkZNanNncWgwMl80?oc=5",
 "title": "Hijo de \"El Chapo\" se declara inocente en EEUU tras ser extraditado desde México",
 "desc": "",
@@ -7,6 +19,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Sinaloa Cartel",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQN3VmUGhKWF9ObzVQTHdqRVNyaVlGajJXamxES19IcnZKWGt1SV9icjBUNUF1NVRuWTlubUI0SG9sUFN4LTcyMUtUemtXTDNPTFZPNm9SLTZna0RXcDc4UU13LXphWV9NbER5TEYwQXFLaGJVejVuU1VYeVBoXzFiZkhYd0cyWlU0bGdWVTB0MXhWX3Z5LW5wUkpmM3BxQnFSaDg1TDViaXVjcUdGbXhlRnBrRG1DZGtTTEw4Z0dGOFJ0UzBUa3RaMS1uWGdDWnhWQ1pRedIB6AFBVV95cUxNc2ttZlM3QnVjWnhuOWJYcnNwdmdYdEcwRTJMQzUtOGVGQW5VZkRzbDlveXg4Q1kyamdlSjVhc3ZxN25JNjY4QVNGUHg2WlBkekMzZGtZQXdsMTI0T21FRzJsZDlUOVFoRW9oUHp5ZlJ6NlVLU29xaUQ1LUZmbUNpMUlwdHBYWEJ1NUVDQTlqd0xYQ0diQW9ST0ZHS18wNThIUzBhTnY1TnI0S1dCSlU0UGZvY3FTbjhJR29hYWR0Y21UYms0ZTI2dlBOX3dhU0dRS2w3MjFMXzBLNXpjRW5xdTZrb05JZEtG?oc=5",
+"title": "Caso Ana María: los puntos clave que llevaron a la detención de Allan, por el feminicidio de la joven",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2023-09-18T07:00:00+00:00",
 "day": "2023-09-17",
 "bf": 1
@@ -24,6 +48,54 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb1F2X0tudC1fOHVEaE85ZkpSNUJNaGpPRDk5Y0FwcjZDWkxVS1lxUlRBSm8xVzUwSGl1aVVJNkMxTjI2aVVpVV9zMmV3UHp3eHFLdTYyM0lBNVZiR1FfS2I1MktpMVlfdDl2OHk1UTlmNkFkZGwxanJnYUd5OWhrRFYtRGJMcmtINTBqMWdlTXF6WlFJNURpenI3d0ZOTnhKejBKd2drdGJkdkhoOWhjMHM5Z3plaHVCZWl6T3lyb3dGd2hFTDBqMTYwOTZacFlTUEVzQ1pUM3piQdIB3wFBVV95cUxOaEd4MVFfQVJfSVNlU05rRWNrWWMteHZQTlBFRW13NGhmM190RlJMM3p5R1ZTRW9oOE9XUGlkTjlNSTZSYTJqd2xpLV9iREd4WnJfM256QXpjOEJqOXdEWnRDLXIySVlib2dlc2YzTk9PakJHbThJZHNjNTU5c2dvSlFWenZVZGhxS0VSUmpSeTVkd3lnX3lqMy15QTBBWFRJZFRRZU4wTG5ycTBkWlRwSFpnVFpYUGg1QWpnMW1IV2Zuajc4UDlaaDBsWktCeVBBN2o0Sm5ZdVpVUnVkbHJn?oc=5",
+"title": "Las claves que llevaron a la detención de Allan \"N\", presunto feminicida de Ana María Serrano",
+"desc": "",
+"src": "El Informador",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUER6TkhSYzNGRlpHdGlWOGE5NTA1aHA2RnVJc0pfTnkyWHlrM2x0bHF2NmdtTEhmVkJQNnBybWtIaUpUc3Z5cWJSYnB4WF95Qk1oV1F0VUhScmhIb0dDalBYVDFoZk8wOVJrc0tTYThfRVpPTVhIaElUS1hjWm5oREJXejdTM1NZcFhabGhSdUhFUl9IdTRBTHI3YkJxVTAyVjN0UUd5WklzQTNwVG5SOHJzVzQyZ3BKbHdwWncwVGdiaFRNZS1td1JTeDJEYTFDWkZMRjlobE5VQdIB9AFBVV95cUxPTHcwVllaYXJXMVlhZS1XWXZKTWhzUndFbzhQc1poY0dPVnlZV1gxTlJZdVBtUWx0dnNManRWV095aVVTM1VNODJzNjYycS0ySVZTRTM2dXl3bzdoOUZIU3JfSlFUZE9CckVBdHZ0ekd6SU5TeGlSZWJwa0RzZ0w2aVRtR0RxeHA2V3dMTXRybzdiQ0JfcGNmT1E5TktSOEhCTlFUdnN1MGtIeUNwTjJRNFprLTBRSldNRm5UTlQzelBKWHJvbmVJblV3MkRrdGxSUXM4QjdaLWxGekt6U1F6dHJlTDNPMHVMeVZjRmotS09lMlk4?oc=5",
+"title": "Mamá de Ana María Serrano habló del presunto asesino de su hija: “Era un caballero, uno de esos niños que tú dices ‘lo quiero como yerno’”",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY25xdXhBVmlQdkdyX2xGUGlnSTVUNzBza25wY2ZaXzQwOUNvQmlINDUwek9adVNtamhRa1B6Znc2cFZWSXhTMDdlWndQb3lpMVZCbEFBbHRzajhINGZpSnhNaXI2ZzQ3dUZXTkZUY0lGSl84YmxEUFFuSGRkXzJ2TnNSRXB5Tmx4Qnk3MGEwc1FjeEJPdEtOWGo5OWZoV1hhTkpzMnh5ZS1UVG1SdG5lM19qUWx2S3NQSnYxX3M1V1ZJNzl6ekxlZDh4MmhjTGZRYmQ5UGx0N1RzUzVDdXc?oc=5",
+"title": "Ex novio de Ana María Serrano comenzó a amenazarla tras negarse a volver con él; fue asesinada en su propia casa",
+"desc": "",
+"src": "sdpnoticias",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPc1o5cUE4MDFYR3drVTlGQk9SQjBVSU14ZVFKcEVaY0hWVzJqZFR1empJUDJPRWhpZUZsX2thSGlqc19wRTBkTGFKbkVnd1dGTXNrQWFoeUluWFRURkQ0dkliS2VzVTFZRGtISldwTTRSM3pmR2ZTWWtiYTdKVFM4RmFOT19tSlZhYTlkcHBrcjNVLVFTUWpReXEyTkJFaWVkZ2lYSklqSWFzTF9uem5nYldaMzVqZG5QcUJyWWMtTUlXcHdxWjc0aG1EQnNuN3FhZXJQQU9OWjN0ZXB3c2dKZA?oc=5",
+"title": "Se conocen las primeras palabras de Allan Gil, presunto feminicida de Ana María Serrano: “Era su pareja”",
+"desc": "",
+"src": "Revista Semana",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdEtrX0ZWcTNERmV2b3ZoR0FzWnczbzhJOWI4ZDFNM2pZNm5BbWFTQUZXZmpGdWpTQl9qdmZpRk9LN1RaN2tiS2pPUUhrVlMxZ0xhVF9jb1VUZkhXa0ZDak5lSmh5dGFBSnNPekdWT3pGdk9MVWtsc1FPZkR4YVhfOV81OWhzMHJiTlEwN2tuUkhBbTdIMVBZUzE3c25mT2F6czh1dDZQdXBMSm9KcWZjci01RElUdnd6RFAzcHVaeS1mcTNjMHdXUHpDQVBxQzktQTcxWXVIRTZtWURsRjUxTA?oc=5",
 "title": "No cooperará con el Gobierno contra sus hermanos: Ovidio Guzmán, hijo de ‘El Chapo’, se declara no culpable de narcotráfico tras ser extraditado a EE.UU.",
 "desc": "",
@@ -31,6 +103,42 @@
 "lane": "org",
 "st": "convicted",
 "x": "Sinaloa Cartel",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWjFTSHYxUWdGbXV0VURYOW1EZzBBUk5UWFZqNzVuMVR6ZC1YVTI3OWsyTHQ5YklrR3JnaWdYMzRHZVl1MHdYOV9lWmx0Y3NHbTdud2NRWkl1dlNSd1VmWHRlYURVb1U5Z05DTmNnUHk0dXh3cjN1WEZodEVaNVZqdlR6WUlPdGFYYVc3dmh3MzNBdV9xblJMVFZmTFNuNk9UYWRKWlZtQnc1aC1yZzZvRDZxMGxmX2dTVmh0RnBEelp2bEN5TFBZVTdTaXZsN25pa2hseDZkWVFKTmpoWXZ2WGNn?oc=5",
+"title": "Feminicidio de Ana María: Así se dieron los hechos y esto sucederá con Allan ‘N’, su agresor",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNbkNGakVES1F0a2tWQXMxd0xKS2Z6MWhCaWtaTHE1VlQwRlpDelotQ1QwekFobHlBOEt6cXUyQmZJb1RsbHRGbmRuSnJaNkUxTS1jbTROTlllZ3dKdnF1eGhDQ25RbEJGaXl4QVpTdlJNdFZUbDdremUyUVpJWW9TRzN0bEozMm1tdHJMRlAwb3NoTUY5Sk9mVFJWSElRencyT1hRUlRuM21rS1VQUEQ5QmM2a2dGTG0tY1FpMTRXb3FBU3NsTUFKMmV4OF9Xc0U3TkFMLVdoS3BYTk51QXpEQXBPMTfSAfgBQVVfeXFMUERSNXJwenJzaHpfNlZDaEU0T1A4T2dWV0pWT3I4VUUzeTFSV1NLbGVKQWNoa2VZNEdkcGlrVmNDUTI0VFVFQXZZMmhVY1hvRDQ5VU9sM3dSazUxaTQ2ZzRaa0k3dG8wWWR1TjlFR3lIM2tfWDZiT3E2aG1PVkVsNG1SNXMzUjRsUDhjdDRyLU5LYm0tTWJjUktpek1nemFQdW5PenBmdkxpYzRCMm0yWmJqbDNuWXFFdVpxX0dmUFJuN1FCamhrOXI3amFWeXRwTGRUaTRuTXhPWWszN3dsRzFNYkJ2ZEd1WEdEeXdfUzMxeHVIaHhzZE0?oc=5",
+"title": "El feminicidio de Ana María Serrano: “Él la presionaba mucho, mandaba regalos cada semana, rogaba que regresaran”",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQanFCTkcxU2hya2tzVWdLa01LMjhYaHhXWjNYYm1vRFp6aGFEb1k0SEJEVVNNUGRZZm9tdU5UTXZ4cTVvZDFGRThDaVBmbkdUS1lGUjlEWElCb3o3TnduYUJTTHZBbHRnQmNQOElYajBDbFROT0g4SzBFbGR6QmhLakJnQThfU3lQZDREX1BZWm1rME9faWlfbEl0V1NISGs1M1dVcTVyVzNBdXNEY2JEUDNOWUppMG1OYWxBcTZkUGNUUTl1Z3BvdE9zV0ozdkJ2RDRpdi0xMjlFZzIzelpyMDJxZ1FOSjhMRTFReQ?oc=5",
+"title": "Exministro colombiano pide justicia tras el asesinato de su sobrina en México",
+"desc": "",
+"src": "Univision",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2023-09-18T07:00:00+00:00",
 "day": "2023-09-17",
 "bf": 1
@@ -60,6 +168,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSnZ0VXNMQUJ1UWR5Wk1QZFRIck1CemNEb0o5TGh4cVA0QktiUkRRdm1NQUdkenhSb2RYWmgzQW1kYURTamdjTHJQQ0lzUGZSQ0xFWVFoSlktbHZTVGlNU1VvZ0pTekhOSjhUOGN4SXA5Z2VXSk02ckxibHZETUs4Y1Z3WTFYOS1kTEdITms4dw?oc=5",
+"title": "'Nos quitó a mi niña': indigna feminicidio de Ana María",
+"desc": "",
+"src": "Reforma",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeGl1RzE0UERuOFhGYmprbWR4V0pTN09uT3Jib0dxMlhqN0ZuRGlsa2dibGMzMjZRWWhmZWpxZGxMNGZQeV9nVG9uNlRtQ3JfeHlTX2ZLcUxjblhPQmxPaEZEaGg1akt4cWNxYTU1VU1jSC0yTllMRkliS3NrT2F6S0dUQ0Vib00zLWdVa1dQMlJQSHd0?oc=5",
 "title": "Mexican drug cartels pay Americans to smuggle weapons across the border, intelligence documents show",
 "desc": "",
@@ -72,6 +192,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSXdnaHR4dFk1am5UYldSQ3VPVEx5a1pob2owX1RXdDZBZ0xqSFRZS2ZfbGcwNUw3azdfdFo0V1JzVHBDUUdoMlFpbzc2dmNaMFU5QTg3ZkU5SDV1VnNSRFhienB6SC0wT2duT2VxdFctd3RIUmRTY2Z5T2tQdWl5eVA4SS1lZEx6NHJOeG1FNUlqQTRGUFZz0gGXAUFVX3lxTFBJMnRJaXU3b3RaRnNiR2lJQnZGQjNMSHE5Q3g2bm1xN3lhdGhnU3E3ek9XQWhRZ3pJV1M1dGlrNklLWUV6amkzR1Z2QV9hUFJ6WlNiREo4dmFRZ2ozWGZjbExBaEt2NVVpX1A1aXEtMEw5c2VTMWx0U0FXMTlDRDlURDFlak85MlJtZS1UTGxYQVdrLVdkdnc?oc=5",
+"title": "Universidad Panamericana dedica mensaje a Ana María Serrano; joven víctima de feminicidio en Edomex",
+"desc": "",
+"src": "MILENIO",
+"lane": "board",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNR0hfNGdDbjFJOUtsT1hTSG5teElJV3ZQb2xyejZVeXh2aDJrbC1hUkVjS1ZUcFBpSmlqVHhzVTg1STFaX0w2MXFndURMVF9BNkFwR3QwMDRGYVA0WjhGX0FXeGtFYThncDdSbFZ5c0dTV3BHcVp5eFRYY0ZPSXZ1LTl2ODNNbHA3NWtLZ1JXLVQ3dFJlYnRhejFn?oc=5",
 "title": "An Extradition (and a Fentanyl Prohibition) as Mexico Tries a Counterdrug Reset",
 "desc": "",
@@ -79,6 +211,30 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWtqS0RSZmxwQ3gxZU9oR195VllvWEhDbXExb0J3dTZHckx1UGFMLTBmSXBNVlZnWGFRcGx5U1Jya3oyNEpXTks0UGY0SDljS1lueU1tZU0tc1U5OUlOX2xoT2tUZlVLdTktbVo1U1M2MjVvWG5Wa1BPUmZ2S2hmMTNpSmdjVDJLNzRWenBoNkhHUTBjNHBRXzdENFdRaW_SAbMBQVVfeXFMTjduQkpVUW85UlBTTnBKd3EtVWhmUl84b3otRnlwaU9YY2tSWU83RU5hT2tRR0lUZGFhN3dhOUYzQjQxSWQ0RzBneEVqRUtoMGs1NDd5cGFFNWRTX2JMNUZtTHRvcTY4YWRjNDNZeGpfZlJidkNZSXlGODlrRndlb0xZNUNITzc5Y0FHZi0wN0ZiMTlLSzhCT1MtX3plQ3lfc0t1QjloQTlxLWNCb1lweThzRG8?oc=5",
+"title": "La autopsia confirma que Ana María Serrano fue asesinada",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNmJaOGIyVEI3dGhEUVFreTVxSjlabDZfaXpzeTBGWGV3V0ZleEZWLU0yTUUzNHZ5bEdfTms4YzlWM3pYRkF6OGdmUXBqSjBDaGJua0RKZVQ2d3VIVnl6OWxHTG1zeTY3aHAwdkVITkU2YlQ2S2g4bzVYRmwxWXlFY3BGeXBjWk9VSEphQXdTQU5CX0RNbjZmZmtNQnBLVTh60gGgAUFVX3lxTE9MSkQ3ODBqNUpZV05RaU9VOEVTUm1qa0VPY3VrWF93Z3hfTTd6LVJkMU44c0lIR3RuOE9BQk5kSDluczJIWF9LeEFSbGozVjZLWTBJaGRHSkdDblR3bWVwSlVFcm4wOWVwQWFVcDBvUERKcXN1ellYdWZGMURjUlRLdVJXZW9palRGdEFHN2lXc2g2N3dsUFRYR19FbldUZk0?oc=5",
+"title": "Presunto feminicida de Ana María estuvo en su casa tres veces el día que la asesinó",
+"desc": "",
+"src": "Telediario",
+"lane": "local",
+"st": "alleged",
+"x": "",
 "pub": "2023-09-18T07:00:00+00:00",
 "day": "2023-09-17",
 "bf": 1
@@ -144,6 +300,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPWmVwZGt0cDU2YmhuMVJiLXpqZG1GUUF5aTFDX3NqSGx6dFZTM2JMY2U1Y3BDMkt5TWxjeWNSMlRUR1hEUjhyRVZPWW9iU3V0RVBlTVZISElLWmFuQmhJR0dWVW51T1Fsbk16Z0xzWFRHaE5ubHdleU1pZm00b3poaWZTalAyZzB5ZXZFNU9PZjhPSU90MDhHdlVzeE5lYmxYTkNzT1R0VVVMSXlFWWVGaDZwTWpLV1kyeDVMVmpfV1dUby1rVG8zSGk5bl80enR1bkZxQmlhQjBpdjdrcy02Q3ZmdVJOMkdLZWQxX0V0WnZ4Y2RiRE5sUG8xcnpTUUswTGhUQ0VjR2I4a0lvVjR0UlZSZ0kwYnc3QThkSlpaVlllMi1Sc2taX2d30gHEAkFVX3lxTE51Y29LczBiUkJpd0xuMlpGd2UyZnNqTG56Ni1mUzJLbEJNQW8wdElOWFM1STVJaFllYVBISXJYMmwyeEd1Q0NDLS11aTBkQXRXdXdMZWtKYmJnSWJpNnR1djRYTFhGcldES1h0WG0xcHJVQ1hJMEVWNlhsU1NQVDhFcnJ2MWhTSU9pLWQ1OXlvbXJ6b1BhWWYtUEZ0NGswYThxbjB5WDNjUXM4b2xZdFpZb2JlS0FLX0RneDcyS2ZDNTA3NC1RcllBMlhnS2VQRnZlbmt1YkJmeGxuek1tNDdURkVnYjJLOVE4ZUpZZmxBbVNRSnJjaFBjS0ZVS0ozd1lpSl9oT3hjZ05DOVkwNGluWkZHYXJjalgtREc5aU9xQm1SeDB6MXVUeFF1RUNXNkswclVMUkVzVUNwMlVRZ3R2TWVQbQ?oc=5",
+"title": "Detenido sospechoso de asesinar Ana María Serrano, sobrina del exministro de Hacienda de Iván Duque: alteró la escena del crimen para fingir que la joven se suicidó",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYmgwYzNwdENnOWlyMUl0eXZoODMtMWZIeHhSdmFjMGhXZWZNUkZ3NWNQa0JXd0JvQTlTeFNDaDl0aElBNHdINzdaLUtNdU51VFdLcDNtb3NDSzNtdzVmNS1tU3J5SWJhUGJkUHR1ZUxkSXlac3ZEeHp6ajMwa0RTZVhfbHUxQXA0c1Y4WThZUi1xUmQ3ZHlSMmtLamk5eVZnbmJoQ0NTTEdnRzM3THFr?oc=5",
+"title": "Madre de Ana María exige justicia por feminicidio: Ximena Céspedes #Entrevista",
+"desc": "",
+"src": "José Cárdenas",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxON3B6MVFpU3Q3Q2FpczFzZ0pQY2psZlVKdHpkQmxMRVo5TkJ0MUs2MXNNZmJvNGRrNExFVktwSmVXNTJ6bVFPZEdmVDFzWDN5YjNZWVdCaTFxd0NQWXJPTFRKcUE4dXRCTUFPQW9LcTh3SUh0Q1BxcWd5LUFIdWd6TFNXRDR3WmdkTnhSWXFKY3RnbjRidFlfLUFQMWtidjFUeDZhTjZ5cExWVk9JTnVpTFNn?oc=5",
 "title": "‘El Raton,’ son of cartel kingpin ‘El Chapo,’ appears in chains at his arraignment in Chicago",
 "desc": "",
@@ -151,6 +331,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Sinaloa Cartel",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWkZZaERlN0lOcEJ2LU5LSHhVZnExNjNLeWJDcldGUzFUeUFLc2p4bjZuZWhfT3Y5M0dLRDVKd1lvTjFfVmJxUmhBeno2R3AtVWhER2lod1M2MUNkZGhFd1hpVkpDNEsyLTJhRTJXbmF0eVQ5aWFoTEI4NE5QcWNUb0ZIbGdOUnRScmwxR3ZEVm9UaUR3X2FkcGV5TEc1cmVWSzgxVlE4Nmx3Z0FxcGV1d0kwcw?oc=5",
+"title": "Cae presunto feminicida de Ana María; estudiante asesinada en Atizapán",
+"desc": "",
+"src": "Plumas Atómicas",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2023-09-18T07:00:00+00:00",
 "day": "2023-09-17",
 "bf": 1
@@ -174,6 +366,30 @@
 "src": "Zona Docs",
 "lane": "local",
 "st": "charged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRDlUd1RWQ2lpY0FNeVRPRU9WWWYwbTVBZ19aYTViYzRHMEl5Zk10YVJHT3B3S1NkM0xieEk2SkowWnB1Ql92UjBnVXlubUoxYmVHbHpwTDJmQmp3Y05XN3J0ZVVRSVVNRTJzVU91ZXhveDNMX0tZQ2pCLWl0NmE1Wk83UnAxWDl1SE5CZDUwNzl1ZDZDNUljVjRGLURSYUZGMXBYSzlFVGRZNWlvTW93TEZzWER6bFRmWHc?oc=5",
+"title": "La cárcel de Barrientos se ocupa ahora del presunto feminicidio de Ana María Serrano.",
+"desc": "",
+"src": "Contexto de Durango",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOXh3VFRtSGVVTHhnb2NjN21CS0QtVzA1UzNiZ3NTY1lnWXoxd3JtOUZneWs3QVFXSm85TnhoMjdRMlBRSFExaGpnRHVDNWxVSmw0aWZiY0d2REROUVBkbFNLZ28xNlpPUk9XRkw2TmY4QzRSRUJNQmFCb1lfU3paSUdtUXZneEkyeldUZ0szbUtveXZucnlVSU4yamdKTF8zdzVQa2pNVXIxRWR0WS1wMFNvQkNOLUxPRmRwZtIBwgFBVV95cUxOb3hsUGh5cE9FdzAwN01GR2g5NE94T29lTkZ3dEZxUmtSVTR2a1c3alJDMjkzQkhtaThNWHN5Si01UmlqUzN1cC1xdWcwcVl1YTN2QkltdDVtWHAtd1JTLWZ4ZWhRZDhpTWFkUHhtZFlFUU9vMnpMMElsNDRKbzNHU0RtejFzWTJrU2hQWXYyNFdUNktkVlhVaVZ1YjJRXzhIU0l4d3JhazkxVEtweVJQYjZDemQxWk9PQWFfekN0YlRjZw?oc=5",
+"title": "'Era mi pareja': habla el presunto feminicida de Ana María Serrano, asesinada en México",
+"desc": "",
+"src": "El Tiempo",
+"lane": "local",
+"st": "alleged",
 "x": "",
 "pub": "2023-09-18T07:00:00+00:00",
 "day": "2023-09-17",
@@ -204,6 +420,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQUYwUHZIN2lGUFA1Vmt1cWZlM2VwMHluTkdaSFJhME9xeUxHUDBSTFU3MUUwWTRtUzBuUjk5WEszektld3gxUlotLVN3S041ZUdPaUptSUVzN0NJMXdVNi1YWl9RRzVNNkx4QzlnUTRUWGYwRVc5ZnJONnlWNzhYOUxiMEtRWFJqWHVIYU8tMXFLR01wc09QbzRGbURnTXI0NVBOWkxvOUJhR3U5c2JzQ0dwY0lqTGQ3YmFVbklMS3ZoOXc?oc=5",
+"title": "Sobrina del exministro colombiano José Manuel Restrepo fue víctima de feminicidio en México",
+"desc": "",
+"src": "Eje21",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSnFqNTJWZzk5RFVVX3doN0E1bjVua01mUzBfZXlSTGhmM2RUZU1XU1JLZWMyMDJBU2p6SERqcEZ1NlEteURYSmoxX3BmRlZGQzFLX3JrMU4tUjk0dlpPaXBjQVVwVWV3MkFJLXVOdVpMVFVGRURJZGFkNFc2aURXdW03NkljR21ORkxrQkFlX294ajJMckp2Mm9FeDRBeXRscloyUHhKYjNpTTF4OXFHY0EycXl1OEUxYXhtRXpGanRnRVRqREpF0gHbAUFVX3lxTFAyZFFYSW1ZcGdzazV4OFJXcDdIdGUxZDExRXJQUlpYRWdFZVFVMVkzR3ZtV0lnNllWbzlxRFFOQVhlYy1vVFZLYVpWR0dkZFI5V2trclR6Y0xmWlVhLWJmS1k2UmxzaEx6aS1HWExERGpGczl2T0JnVU9fTlo5NWRZQmRlenJSeHlYY2o3LVdfbnBFbHdtcWx6OHpZd2RURDNrRkd3YmNyUXVyVkxtdlBDaVliTDZranUwYUFYakI4azN6Y2FhQWJQRVFXTk80YnB3eWhubTJ2cDV6VQ?oc=5",
 "title": "Ovidio Guzmán se declara inocente de narcotráfico y lavado de dinero en Estados Unidos",
 "desc": "",
@@ -211,6 +439,54 @@
 "lane": "org",
 "st": "alleged",
 "x": "Sinaloa Cartel",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZTFXSEpXa1hySUdnSHlmaDZPNjFFdVJQSUhPbXJ6WUQ4M1FwbDhveXNUZDlIeHgxdWt5MTNZYmc1M2JqWWxVYTZlejlIbHVUa01ra2c5WXcwYVJCOExVbGZ0OXpxaXZLN2J6ME5tSU4wblJxOEJsdkk3LVRLLWtucW5fWjVIMWlCOXJxYnpkRkNBSk5mQWZ3c3hocDlhMVFaaktqNm1UREhoczVlbjFhRm9TYldJNlB2S3dmZFJGS1M3SnA2dlM00gHMAUFVX3lxTE9rZzQ4ekFxeDZnZkh1YXotMmoxc1VUdWkybGg2Y1FJajludXZUZkVKMTZyWmFyOWwwM3R2Z3k0TnMyVi03a1RNUVJCOU1GNHJURmFLR015VDRzVlIwSFJjSnpRRW5DU0xlRURaWXJmTWp4MnpvdkVzT2VaUlI2M01BTXlsd280TS1tZFNkTzBNNzA2TXpieGJLcWZuOUM5ZXBVbjQ1UG0yWmtlMHdNSlZMTEhISVBqWW5WZWhFQWgxLUtfRHMzLTlWczdEVw?oc=5",
+"title": "Asesinan en México a sobrina de exministro de Colombia: 'Fue víctima de un feminicidio'",
+"desc": "",
+"src": "El Tiempo",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZDhNU1d6UmxLYkJRNlRzQ3JEdVFNTm9zOXNWV3l0RlMxYUdkMWRLbVJ5S2tLNlUzajZ3aHZQQkszYUdpME04VEdUX3d5Uk1FNGhWNjRhMHpLR1lnY1A4NjBZS0psbU1TV0xCT1lleWM5cFFrbWxRajBydVE0Y3BvN1QweURMOFc5UU13QmVvUzNnWkVZbVJVdk9VcFZfdVdwUFFCNXRoUEZzbGFOekRwRTdGMWRpSXY5US1YYWVSMW82cTlvRDh3Z213?oc=5",
+"title": "Detienen a exnovio de Ana María, principal sospechoso de su feminicidio en Atizapán - La Prensa",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRHJaZWczcXRFaG5GTHJjeGhtVEVvTzZWSjNEdndUbHMyVHM5dGQ1Tl9PajAxdUVKNmUwWWdhQmlHX19MWm05WHhlTWJVckNmMmc2MkY0SVBMcktTbE5mVU1QTEpmU09kRkFvQjN6dXdoSGxSTHVGRG0wazVaY1RUdVZEandLM0MwazMyaDBwWE54bU9xeG9pZTJWY1R6dUkxb0Ntc1ZXMXVhSm5CVm1YOENyLU9OZ0c2UmJYcy1JdjFZN3YtNEFYV21R?oc=5",
+"title": "Dan prisión preventiva a presunto feminicida de Ana María",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2023-09-18T07:00:00+00:00",
+"day": "2023-09-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWXpHSzhHZzBCS05xZlNrMDJwUUZYVE93Sm5nV3BJbVV1YWVvQ0FlQ2hYRHJiSXdwN2FGNnhWQWdYVnpZYUUtSDg1eVNyUktua1UzY0l6UWNfSV90aUpoT3hTWkZqelU4U2RkeTY4STNDMEtFNWpxMmduUEIyRHU2dE41LU5nZlczWEhYLXdYVENtM0wzaTBFczk0c2IwcnZFVmI5VTJfd2RxUkhjbXd0Ty10al9lcGJwV2xUdE1nM1FvaUpxTkRPampVZWVjclHSAdwBQVVfeXFMT0ZxczZCRHRlN0lVYWlvQktmcHFQeHpzc1VOcm9ETDVYZ1Y3UVQxdHpPRWMxbG9McGktT0JKb2tLNExFZWtBeElxdE9QVnNtZW1wM3FmMms0dUhua3BqcGpPWWxTNEJwX1ZWX2prbDM3VHZkWk82R0Z3ejYzXzRNeGFQcHRPUTdiaTBLRVRLYklnMlVSaGFPdnh2eUtPR2tXWHpXYUNKN3UtSEFQWFpTY0VXQ3ZsZmdoRHJaVWtiUFNvV1dsaS1kR25PUzhIa1VXUnVsbmFxUEdWYVVZUg?oc=5",
+"title": "Así fue capturado el señalado asesino de Ana María Serrano, víctima de feminicidio en México",
+"desc": "",
+"src": "Noticias Caracol",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2023-09-18T07:00:00+00:00",
 "day": "2023-09-17",
 "bf": 1

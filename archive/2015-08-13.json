@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1lbGlxU01weUloNE5qWV9rRXBsUEdoaW9ZWm5qLTJYSnJyLXlYMmpIYkh3b2NENVQtMVpyay02OW42bW9WOXZvUEVEUGw1dnVvN3JUbnZ6eVMtYnRIVGJJeEozMVdEaERGRTVHLTdCMmhjU29ZRGtV?oc=5",
+"title": "Ejecutan al hijo de jefe policiaco",
+"desc": "",
+"src": "Reforma",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2015-08-14T07:00:00+00:00",
+"day": "2015-08-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMFJwV1ctVXZpUzQzQXlQMVQyczFLVXNfRmhibzlVUXJ1YlpoV21IZFRFV1FqVzBYTVJjYTU0d2xwMGJmVWFqbk1rdVc1UEVHWHZTYkhNcTVia3RNU3JIYjFWeWk5YW84U294XzlLRU41LWdCSjNJcEZzTmt0M3FvNm5EVmlQbzFQ?oc=5",
 "title": "Periodista mexicano asesinado no murió en vano",
 "desc": "",
@@ -43,6 +55,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Gulf Cartel",
+"pub": "2015-08-14T07:00:00+00:00",
+"day": "2015-08-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYmplSllBMHRIeFZIU2JVdzFtR2xnZ0FsVjU4ZFZ3T3RwR3NiTmZiR3pXeURSdVI0UHlXc25PTkFHSFZub05maTZUeWpNNElYbnBXdUF6MThfVVhOanFMWFJGaE1TUmJoQUdYR1Y0T0dYV1o3VTJNRWZGY3QydXVHc2c3cDVzZWg1Tm9UaDY5d0F6U2YtMkhKYmxUNEtzX3htX3VDdFV1RHRYXzBURUNRUnhVRjRpcktqVDVv?oc=5",
+"title": "En Veracruz, ejecutan a un periodista junto a líder de 'Los Zetas'",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "reported",
+"x": "Zetas / Noreste",
 "pub": "2015-08-14T07:00:00+00:00",
 "day": "2015-08-13",
 "bf": 1

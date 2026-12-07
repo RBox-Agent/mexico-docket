@@ -12,6 +12,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPUi1SV1pVbE8tVzlqYkwzRE92MkJjSmhBY0J6OGtZLW44cGZvaW9XS1VRUWhTVFl0WnB6dW9VYTczamlKcnBWbkdsRVFlWVdndnc3eW1kbkZVUEg3M01QeU5ZRjNwdjhmX2dyR3ZZQlJvNUNwU1pMcnA4ZW1vUGkydmJjNmZ2ZndhZEdkMkxBVTR5cHlGOWlWX05sb2tlaU90X1hnUUZqZWVjWWFQUmpSRV9pVjg3S203VVVmMnJ2bm5CZlJKY29QSjVhT1I5NThCZWRacFlIb1daU011Z003NjVsZzJSY3h1Ykd3cjdOc3nSAYsCQVVfeXFMT0lsN2U0MTY5QnkyVjlQQXh6aE9iQm91T0FHWFhla285QUx2Rk1YN3ZNRWhwd0k1X095eGVCUy03MWRZc3gzb215Sy1IUjZxYnEtbTZjMV9qUUJKdXYxMUNQemFRLWZiZ2pGSXplY2ZRMl9YUG90WVJtdWZHOGlwNDlfOFp0SEFSNThFUlo4SVJvTVZWQ3BVOU9WTnRQYk5CSUVzS3c0OXNtQ2ZFajdUeVdTTkpXTXpIYmtWWWNkUDlGVzEwMTVkMzc1c25Oc3J3SW9xWGsySDdtVEhMN2ViOV9lXzRDNUQ1dTZwMXM1UXlwMTFNZ1RtdFBnMzRPNkd2R3VQTC1RbmhLV2pV?oc=5",
+"title": "Cayó presunto asesino de Sergio Isaac Jaramillo, agente de la PDI baleado afuera de su casa en Valle de Bravo",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2022-06-18T07:00:00+00:00",
+"day": "2022-06-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82UVlOaUI1bjBzVUtvVkxwYll3SG9pSGo2SkhscGp2UDhkTG1GYnBpOTVkZGF3dUVPVzVpMy1UVmJ5eFJnWXFqdEx6SkFjQ0lEbll2NDJ1UGI2NWkzUTc1VG9DZ2Q?oc=5",
 "title": "“NADIE PUEDE IMAGINAR LO QUE FUE PARA LAS MADRES LA DESAPARICIÓN DE SUS HIJOS”",
 "desc": "",
@@ -31,6 +43,42 @@
 "lane": "fed",
 "st": "charged",
 "x": "Sinaloa Cartel",
+"pub": "2022-06-18T07:00:00+00:00",
+"day": "2022-06-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZkQ4MU9DWk9QUTJjS01EcnNuSGJZZmlrbWlpOFJpWFJKcFk4dWpiWjNlZHN6dUVfYndySExERlYwXzF5Rm9ldE9ET2hEVzdZemxaZHRPZkpydWQ0Q0s2UDlUai1pWDB1NXRER0c0WXFPY245LXNHRG9TRkl2TEdBR29CUW50QzBZRVZfLWU1MDVheVI1ei1hTlZLVXBGRWEtQjZJNEdVQmw?oc=5",
+"title": "Confirman feminicidio en fraccionamiento Casa Blanca",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-06-18T07:00:00+00:00",
+"day": "2022-06-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRzBIbm0wZWNGOGEyOFNqajFDRzdENl8zU1RXcWoybVVpSEVfOFBIODRpVDFTTmJXVVRmTnl0aFdFZ0k5RmhScEtiYXpyUl9id0J3aGFTOXJxaG8zUG5URW84R3RUVm4tbVVDOHNjc3R5WFo4a05hR215ZkpZRUJNNGloeGZNd2pLR3lJdkhFZUFITUswVkZ4dWhMOUxCQXZ2V3NfY25wckFKUjFuTmUwNWJpd0dLREYydUpMY2Z3?oc=5",
+"title": "Feminicida se entrega a las autoridades tras asesinar a su esposa y abandonar su cuerpo en CDMX",
+"desc": "",
+"src": "Noticias en la Mira",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-06-18T07:00:00+00:00",
+"day": "2022-06-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTHFzQjBoSmE3dUU1aVhkdVhlSUpYUGxpTTV0Y045NE8zZnZsei1JNDlCdXJXSDU1TDVjd0Y2c0ZjY2dfdGhnRXd5UEZLVzR1ZkFoX1A3bWEzZ0dsOF9iUm95dWtEejFPR1pndVZHRHZFQUp5bEFwS3FFbVdxcGRHUDRUNXJFVDVaaVlLN3JuUHRMeGs5YjFRWGFsaGNCZHlub3Q4N1Naek5EcmtreGhQZ1ZjMXExdk83YVRiWU1vUGtiaG1sb3QwYXhTelhSUQ?oc=5",
+"title": "Caso Wander Rap: negaron tutela a la vocal que liberó al feminicida de María Carballo",
+"desc": "",
+"src": "Red Uno",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2022-06-18T07:00:00+00:00",
 "day": "2022-06-17",
 "bf": 1

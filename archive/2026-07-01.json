@@ -108,11 +108,35 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOWDExOHozaWhRY2VuajhNVU5tQ0FhTUt0SmRockpfTXI2N1B2aHVybkFyMUNMaDJRX3JmSTM5blNmTTN5cnAzUUV6TUdjUmQ1cnItUkY1N3UtYWlxbTRZTWRTZkxYVzBDUDB1M1pTOWxTcnd5cFAxdHhEYTdVSkRVLUdLMU9OS2Z3bzNUU01VNzdEbnFUcHFWeUJEUERHNVpMV0ZsLTJnekNtazViTF9MdXUtNEZtM29Od2sxNHVPcDdTbjEyUkw0bFQxTnpxMHRNVjZ4elptdEFPMzg?oc=5",
+"title": "Caso Roxana Guzmán: Detienen al ‘Delta 1′, ligado con el secuestro y asesinato de la periodista",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZDkxa2wwcmVGQkM5XzdsWnhQNjVVamdYQUZFcl9YYkR1QTROUXhfclhleWRyS2VGWHhPN3BmcG5kN3c5eExmQjFaWFcxR3RWX1E4VzBlb19yV291cWhYaEFFbkw5Y2JOQzNSMl9jVXBTRy1Lem9abjhNWmY1Vl9YOERlQnNYSmdUeFZ3SzZLaTB6X3ZTaXFhY2lnVUExSGNEeGJXRTR0aEoyTElHZVJ4SDRhZU4zYWg3THlMaTRBT1hoajloMkUwYWlQM19nRTlZN0lTQWZ4bU05N2tD0gH3AUFVX3lxTE1LdXR2NFlNY05NTU5MckhEa2lqQzRLU2JHa1I2MGpjVnluTl9tUmh3M0hoLUMxYU9LOWJqZ0RodmlNNmtobmpRc0tfYXJkRjBfU1hUd0hwdjdRTmpZazduZWRQYU5PZTljUUJQanJXM1JJV3FSSXNjZjNDcVR6VUQxbnA2RUdrbUpRZWEwa0Q4YUd4am83Qm95Vnh2TWFNcmptbndxSW1XMmdLNkI1SVVJUkE5OVlXQVpiejU2TnpGaE1rY2tMdVctOXBKZkc4M2RtSC1SR0hoeERwbFBQeEpod3RsLWl1dlk3WDhiNEtybGNwdXJ6QXc?oc=5",
 "title": "Segob y FGR abren mesa de diálogo con colectivos de búsqueda y familiares de desaparecidos en Tabasco",
 "desc": "",
 "src": "Infobae",
 "lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVmFYSlFtcWxpUGY4SzBCenk1MXRYcDNjb3dwYkpCWE8wd2RiRkxLRlF0U2s1T2swSjhlSzZzdVhqcFRUbGc0UlBMZUhkUFFHVWJkajVHQkRsQjRtdFhVOXh6VkxkaXFmTFBGTTREdlJuYkVZM0RvcTYtdWQ1czN6dmVCeGhNVmN1TjhrRFR3cUFFbEdrQmsxdmtSR3ZSY2FRNWRzcmxEanI1Nms1dVppN0FucFJjTTlzV0lYMFlHQWxFSWV3UlRtSkhONEo2dGE4Q3JqMXAxUjIzTUIxVEHSAesBQVVfeXFMT2VkVmlSclBlM1puZTlfRG90RDR4WHdVemNjelg4Rnd0eW9RdjByN21JS01Tbk1wTG0zODJaS01CVEtMS0kyT3ZVcEFMMWtfbFlwUVgtNnpseloybTFIMXhxMy1oQ2F6Q1hKcDh1ZjA0LTd6OWZ2Z0x4ZDJvQ1JmN3Q2OGJqZ0Nwem5heHFMZXRjcFRnSDB1LTF0RGFJQ1VTaTZuZ0Y4Zmd4d2tocHZLbUhPUWF0bjgxWHBySThobHdSZFduVnBCVVFURkVSQlZGUnBCazk1MUVSOTRzRmRsdi0zWVZfc1VUbmRGYw?oc=5",
+"title": "Así habría ocurrido el feminicidio de Natalia Villalba, según la Fiscalía: se llevó el celular",
+"desc": "",
+"src": "Noticias Caracol",
+"lane": "local",
 "st": "reported",
 "x": "",
 "pub": "2026-07-02T07:00:00+00:00",
@@ -144,6 +168,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQSVM4TWljTzFpZTNFVnhfUFdIVmdTTHV0c2hBN2NHQ251QkF4VFNPLXlXMkZGT3piTVBHX0wtcXRZUmlMZ05kV3BNbUotcFpwMmlUU2hyNzhWcGtPZ2psRFdOSDZCXy1SQTI3eklyOWpMMjdoTUZ4N2V4VGl4UWNWMG9MQjlqZ1RyZk1HY0E3SU1tTEJBR2JKelBuWkZ2eVF5Y1I3VjkyUWNLdUFTZElNa3RoWjhjejkzMFBjTzBHd0IyZmJtMnhTbC1xZWh2bG8tNG5lc2JYRG1qY1V0eVdZdW9LNVJWSTk20gGDAkFVX3lxTE1mOEk2VjF2QTJxczZLTENwb2xPTkt4ekRQR1MzV1Z1X1J3WEpZUS14UE9ya2VwdWRIeFA2TlhlSVdWZXcyUzc4eUxONjA5a3BxSTVKNnZGVHFXTlZFbmtNSGs3TnhMZ2w0UHdDdW1ISW1rX1NiMkkxV0t0SW1pZWFSRkVVQ0FZc2tSLXYweGRrNFYyOGJBOTEzOWJieVNlZGdRQ1lwZmFLdDlKX2ZHUkhPbFI2NGMwWTZCdFY1X3VIUDl6V0E4VjduNi1ZX3BnUUNsM2ctQmJDcG5GV3BUb1pCMFEyalBqZHRpYWU2TkNHV2g3SmZBdm9Bc2VpaTNfWGFWWXc?oc=5",
+"title": "El británico Matthew Foster, señalado de asesinar a Natalia Villalba Angarita y meterla en una maleta, fue enviado a la cárcel: estos son los cargos",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOTnkxRXlDdDJ1UUNIYTh5TkIyc2hkdkJDakVfbFRBaTVZcDVNUEFTeGFXZTBZVGkzQUVNRTNUb1I5QUxCNlNrZjJJeFF5clhDbF91OGtmZGlIZnVFeTFhNW9HZXJSQTFuQWlOdHFrSV85M2pIa3JlcFJudkhxdElWX2dSMXFLZ1hiMjRhYjZhSkRTUGoxTldick9DOEdXRjRjbFJ4bXhlV1Y2VE02ejY2ZC1IVlcwUnFQRXFQV0VocjJMeEdnTzl4d1N6eF9EWUEtME1aTFpiVUxpaVZCUGdxVDVfa3ZCeEVGWEHSAe8BQVVfeXFMTWpPUGxYMkxFUHpIZWFiMkYzbkM3WUcwVGVWeXRWZmtjUGFmWV95RjRKN0xiSExOUVFaOFNPdEx1bVdLX3VUUWREa3UzNEVlQXUzcWNfaV91ZHNTZlZNblhxVjVhSXRicFo5cUdzVW4xbVkxUl9Kb2JwVWFwZjlSSWdiemFjZGE4SGd0ZkREZEs0MnlDRGxlY2Uxb0ZWOFNkR2xZWWFZd2ZkUkdiOWxIamotMkh1RzN3SEZ6S2dJV3NKdWxFYVUtZ3E5RzcwWnhfWFVWbTdpa2hlUEZEZmZOUFZBWC13SERkeVlzRHNvdDA?oc=5",
 "title": "FGR detiene a Gilda Lozoya, hermana del exdirector de Pemex Emilio Lozoya, por presunto lavado de dinero",
 "desc": "",
@@ -162,6 +198,18 @@
 "src": "EL PAÍS",
 "lane": "org",
 "st": "charged",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQkxDYWxndHUybzdqclBCRzFZZnRBU29BcVBQTlZnNTh5a05mOFlpWDVPMnJwYkhBTi1fZnZVLUl1QTZBdFB5ZmZMaTBsU3lyNWlrUzBZUkwzTDdXMi1mTkplUFRra2p5eWlqV3VEZDZydDZVR0ZJTEFISzNKY1FUdHRSZWVNdVhUZUtHZXVKZ1ZkdDJQX0lCNjdiZXRtUFNwSEdvSV9zVWx2YW04SFR0ZjgxV1V2S1RIZ3pqaTAwQXY4SmtVTTZic2kyU0FkaWM3Mmxrbkc1cWozMnIwaEdmbXZmWUxmM096Tjhv?oc=5",
+"title": "Feminicidio de Natalia Villalba: a la cárcel el británico señalado de asesinar y meter en una maleta a la modelo",
+"desc": "",
+"src": "Revista Semana",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2026-07-02T07:00:00+00:00",
 "day": "2026-07-01",
@@ -348,6 +396,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOOEc2dGduMThidEI4QWNHcVdwOS0wbXJqMWh6bEM5Z0FsN19aanNOeUpKakJ6Ml9PaVpiUlpRcUJiNHJ5TklrNnFnYVdRbHFNVUw1a1pnYUFtb21tSUhGVXQ5SU44NEx4LVFRX0ZQRHRFbFgydTZkcEFHamV5S3F5Mk1zeEMwTDVrM29XTjQ3eXRnaDhJeDZzZzd2NEp6NFI3WXFHV1RlWkNobEgyaTdiRFpkNDYyY1Y2OE5GUXZ4NUdQMHhtSDlmN1hxaW5rNmtyT0pDVE1tUFROSkx0cGkyY1ZXc2U0TVpFMmt1SDM0WFJhbnlybnVkX2pmZG43OF9tMGxEaUJR0gGaAkFVX3lxTE9IcXVvQThFS05sYzgzb1ltVnI1QmRFQnU1UE84cnJOY2dIalhITU1DOHZHZlJ0OHdzTDlEYXFoaGREN2FCZE9rWlR2TjVBY3puWXZ5Q1RrNUMwSVdzYVd3R0tuSWU3aVB4TmNGZnRmaXhBdDNvNGRZNVRBaU9HVVJvUzhCS2Nhc1NuVGFwbTR3VDROT3NLRkdmbHc0QW5jWVM1aUJpRXVWQlVhTHFxbnpoUVMtS2NZaXBkMXJ6bXJnR1Jpb3FhNkhjYU9nZHJzeWhYc0FJNm5vOUlXYzZ2Z1VtbUw0dmdpbkY0SHNITGpsWGRuUHRaM3h2RDJNS2pKbmJsRnVKRW9tQU1scWRPSlNkcUJ0Qzkzd2l6UQ?oc=5",
+"title": "Un largo historial de acoso y un golpe mortal: el británico sospechoso de asesinar a Natalia Villalba es enviado a la cárcel",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQQ3Q1VlNxQU1Uc2V1a3pKN2pPMGxNaDBSZWMxTWtSdEN5bjZUOWxTZUNCUC1vNlI1aFZTRGxtM1pVaTc0TGp2aEttLU90Q1dtZDI4YU1POTN5ZGVsQmE4OGpzVmxRWkJCbjNYZlBzZEJtTUJHZ21zaUU0dC1GQWJGbkgxT2VHRFRZMnl3bUdMbzRuQnNfWVJUVXhsNngyRGFfSWZNNXBPQWFsd1F6b04wcHQ0UGVxenduMlQ3OFFKTVJzY2ZCQWNsUjJfYlJ2STFtNFlSdVhnWmRraTZfWDhhckRCRkQ3eThQOHdEZkE3WkI3aVo0b25hT0FxTXAtcEFsOUNEYUNndjdwd9IBjwJBVV95cUxQNC0yejhuc2xpQXA3UkpVSlBPRVgzZERmWXo3b2ItaWdZa0FHQjU2ZjRzczZEUE03ZURUdDc4eFZkWTQtYnVlMkluRlpPWDhOT3JsX0Y1ZWxQS3F4TG5UVUlfSFFROEhzZVIwMXg1TGxyUFVXamp3NlZYTzFjU3VpMEtKcm1HR1lxMlJGSlRoLUthbEhUWU9ORXRaSURYZ1hYNWVjclBLZmtBSG1kZUtPeUEyVWFjRTQ1VzB5WkVBeDN3Z294V1RWSzVKVHlFS2pRVW1SQmIwc2M3cFRpUGJyWnZJVjVOYUQyZk8yY2lMR2JwOVZtS3FaUTNBdVQ1UDRDRFJKVGd0VkxMT0o1bXVv?oc=5",
 "title": "Investigación de MCCI revela que Gobierno de Rocha Moya realizó pagos a empresa señalada por EU por presuntos vínculos con el CJNG",
 "desc": "",
@@ -420,6 +480,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNcDVGVnlwVjlnRmNZSkRtOGpwYWNBenNpdzJVbzduTGNNanpCalliXzhNUC05MDJ6bVV4M0hISC0xZlZtQzFwSTNyUjRxcVh6aHNvWEFxdnE5cXVfeFRvMngtZlBLQTAzWDBMNlBFREpLZElMY0xqT3pfRnJPellPcW0zbEFDOXNKczdRcjhZdHBHRW1RNU02bHpIU3VRZjhTM3hJU1ZxSkp3YXRMZlVUaVFNcnFGN1BTcUxTTVNYMFk0akJueWJmRkRiZ3dSbm1CeTZ1WllCWU8yVHJ3T0ZKZTdnaVE3UTc0SVltSjdxb0xkUld3eUxWRk5BMXB1M2dRdlRla3ppemdMaTlRbUN1Z2VTT3lWQUNlZ0hBR9IBogJBVV95cUxQeXhwOHhKeEZlNmlGdGluUEpGVE42cl9fOWVmdGFVT3RYYmpVS1I3M0FUREpJOTdSeHhqNm5hRGlNdThNN1huMjhSeWZCWjZEcFM5bmRqNE5KYU5qb0lwVG9rRmMyWHpLa3l1cGotWmRYY0NtS3lyMVlUYTBpTEd3R0N4TTFEX3UwUTNxTW9jbnRlYkJBUHlMa0JlYzRqbnNfTWRUNUMwV3RuMHlibGVwd0Z3MG5IT2JZdGZSS1VuSGZTcmQ1MzVaNENtMWx0bFBUdXh3NU5PWFpLSlBBN3lMZmVoVF9sM0xXTDRac3VkeEM1TFpaWVFUOThPemxkODl4MTJaZm1LNkhkOHhVWDItQXZtSWFxamtzR0NRNW5QamhXdw?oc=5",
+"title": "El feminicidio de Natalia Villalba: la Fiscalía revela cómo transcurrieron las tres horas que precedieron al hallazgo de una maleta en El Chicó",
+"desc": "",
+"src": "El Tiempo",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONEQxcy0xOVo1ZDk4REdiVThlTDZnaERHelFDZnF1OHJHajdVZTljTVZrNFE5UVJEQWYtZktYVUhMWEVYdkFvWVJjYklGY1l5c1YyM1hSdThBTU15b2RyQS1ZMHBOWkR6NEdvS2VXUXhTSXZSa2VDQ29mY2wyLXZmeExxbTd6X0NBSWVNNzdhUEloanBLUjJfNVlKQ1hHeEHSAZ8BQVVfeXFMTkhYazNCSXBvcURWbVF0R2lYNFV0TzlEajRPTVJRbi1td1NWaVU2SnZ3WC05eUJBWTlnbXpienhxeFB3NW5MbTBiVEoyUmp2M2FzMm40R2M4bzFaYmF1MTJuRk1FQ01kdGhxOUhvZGZGc3RYa2lFaEtNV0doMUw2b3J5NXNaQVVpLWJpcFdZS0U0dEpUdnI4NXFhaERfMDhR?oc=5",
 "title": "'Los narcos quieren que México sea campeón': Periodista argentino asume como verídicas amenazas a Ecuador",
 "desc": "",
@@ -439,6 +511,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxONnF0TnhrWF9OUlZYWVpHMWVXbnA1MGdPMGlwb0d6Y0UyeUhWZFlZWmVKQ0hlaU1veTN0ZXVDWnU2YWNsbzFSTmRrbElydDBZQWlMNXN3RUNwWmJ1bG1VbVZ4bll5dmJwbEs2dkI1cVY2Rmk2OGxtQ1cxdDNSY2dCN2lIb0JoN0xGcnFLZWV1Um9VN1Z3dFFEbjg5UUc4aUI00gGgAUFVX3lxTE5Fc1NKcEZMVHNDWHE1ejh2WGRQUFg5c0JBNnZHQ1hDZjFrcU5tRVRUTXhaVl83NHlMVGt2TGtmNzF4S3JldUY4V2taZGQySUxmdkk1Z2xmSElnalhmcUNZa0ZyOHdSLUZyS1h2Y1NnQ3NWZ1pxZ2dfalRUcVFLeWJNcHRHdWJDY0wtWVJPRW9iYmhPOExYOE1tVW1KcmJKTFA?oc=5",
+"title": "Acusan que empresario lleva 3 años detenido por el feminicidio de una maestra que cometió su pareja",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2026-07-02T07:00:00+00:00",
 "day": "2026-07-01",
 "bf": 1
@@ -552,6 +636,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaG04a3VKSURPTEdiYXBFeU51bld6U2ZuMVVveHhoQ2hYX0FjVUU3LWNCUzdQQ0NmWkZudmRtLWFLb05oLVpzSy0tY1RQTjNmazRWM2xyOWJROWk0MlJvMFRydUI5bHMtWEtsSGlZcVhHS0EzSGhNR1E1ZWVtVjBkVE1sRzRtYXlkY2R3ZzBIQmd1TFhnQmNRN3RjUU5sMlI3S0hWbXM2VFdZMXdId0FoRWZWX1BZcmR4?oc=5",
+"title": "Trailero que mató a Noemí del Carmen imputado por feminicidio",
+"desc": "",
+"src": "https://urbisveracruz.com.mx/",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbVpSUnI2MExDQk56cnNIbDljNE5oNHFWRTVLdmtiRzZYdzI4MHpyclU0SU5HX1dWVFA3UVg1RVJHbXBMZkhla0FWQVo5NDFKNjg5eTU2Z1NtOFZGSU5HS3k2UndqVXd0S2FTUnVtclNNOW8tYlV6VVdBRjY4cUYxc3hhV3poUUc1NVpUel95YW9pUnRXYWJwUVZHQmRpczRFVHVWb3JlZllXSUExUUw0R3VwVC1EV0Q0?oc=5",
 "title": "Detienen a Gilda Susana Lozoya Austin por lavado de dinero en el aeropuerto de la CDMX",
 "desc": "",
@@ -588,6 +684,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbDZWMXBzakVYUWVhM28tMlB2bW01eXo2X0NKNFVydlhxbU9zUWhwZDg0QjBRZUk2VmNYUFIya1lQNnJLMElzWlBEWEstTGtUMUk4U191aThoNVNkdDU2dmZvTHhYR0lXZGZGUjVwM2xqOWZ4bHZWb3JtYTNXU0xzblMydGtnZnNXTGUtUlZfbktIdnJyWkp0NXVuZmkySHZLNktOcnhqVGNCMTZadFgzVlpRTWwwTzdzWFZEUNIB0AFBVV95cUxNRTJ2OFR6aTR2T202T1lRYXJTUGJmQmlvbm4tYzhVTS01UEx6ZGJyRTVuZEdOMzFjMzFZcFlfOE8zMnh1U3BRNUl5TTk4WENSOUpNb3lrQUI3Rll2emwyRDJPb3ZOOHB5QklQRHJqbHM2YWVidUdOVEFUa3l4R3JocnZWOFRpTWd1VnlpYmxjSW9rNllWR0JWb2ZaMWZ3RlM1c25HMHZweU9LNlhKclFtakVvc3pnSXE1X3o4cjd1ek1ia1dEeXhvcjlBdUhBck5t?oc=5",
+"title": "Feminicidio de Natalia Villalba Angarita: Foster Martinson sería recluido en La Modelo",
+"desc": "",
+"src": "Caracol Radio",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOakFPNzRPNWtNMFJVRnlRQWJNdXRxZVJCRFhBZTV0ZGhjc2dEc3F1RFhsZTl5QXE4RlRISGVQaERTdS1EMEY4NURwdE1BRHc1czNuQVA0VUxpcjlNSjA4dzV4YjZrV2xPOWUteDFtZFU1eE9qQTBOQ1k0a1R5VEdlVXh2Ny1KZXlXcE1QOGtYejRsUThYMHFNV0Z4M3NuOVdwZGxNZ1JielZyVnVEYXczOF9YWWNBUGNJTzYzMG5n?oc=5",
 "title": "FGR tendría en la mira a Rafael Marín Mollinedo y ‘Andy’ López Beltrán por huachicol fiscal",
 "desc": "",
@@ -595,6 +703,18 @@
 "lane": "fed",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNV180Qi0zbHBXSmlya28waGZtZHFGN2lBWmE2ZVVfaE5VUlh1TFhxM0I3d0ltbWdvSS10ZVMyaE90SGtMVUFFVlRFRWhVX0hqX192dDJJbXJMdUJkUjY3SmREZ1V6amtfdGZZWnR5Rm1UQnNDT3dScEhpbmxvV0JlRmQzUVBJMGdJWkR5QXVVSEh2YnF0NW1nZTliVmY3REhNT052WUVqTVpoMEZqVVB2NTYzSVYyOWNwX2xBcVhjYw?oc=5",
+"title": "Imputan a joven por feminicidio de su madre, la agente del Ministerio Público en Chihuahua capital",
+"desc": "",
+"src": "Norte de Ciudad Juárez",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2026-07-02T07:00:00+00:00",
 "day": "2026-07-01",
 "bf": 1
@@ -654,6 +774,30 @@
 "src": "Filo News",
 "lane": "fed",
 "st": "alleged",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNTg2YVdJcGtkMmVUN3cwQXZxQnFJOXp5eTJXcEhVMDNDX2JOaEN0TVQ5V211VjFsY0liUmFITmwtRkZPV3hNTHd0ZTllOGxwTTBWQnVKS29oWmlaeXd3VmRqdEx3Ui1iVXp2V0I1SFItVzdLdXE3NmtCTEtUYmdUdTNlMFNsM1NFZGxqSkw1RFVKUHdCUzV1S3dFajU3TElfZkV5d1NfcUNBcWxCTC1SSXRVZFowelpxaDFrLVUxUTB5eHpvcGgw?oc=5",
+"title": "Feminicidio en Veracruz: mujer fue atropellada por su pareja con un tráiler",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-07-02T07:00:00+00:00",
+"day": "2026-07-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRUo2R2p6a0Y2bDBld1pRLTloelpTaTdZNmZzZnRfMnpYWF9OUW9qMl9KNkl5QTRHU052cWhpU0FWeDlTcS1FNFRtN3g2OVd4NERXdmJIb2RUR1dlRlFEa3R3MEpyNF9ER19sVHFLaEthUF9IemE4dHpMd2I2ekRRdFh6N20tZGlxNlhpWGpKZFMzREhDeTk2c0Rra2lHZTNQTGVtb3RhX3ZXeDFfT0t6MjNzMW1wYkdGVWcwSDhZOHBoT1hPSVpMRw?oc=5",
+"title": "Procesan a esposo feminicida de maestra de matemáticas asesinada en Cuautlancingo",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2026-07-02T07:00:00+00:00",
 "day": "2026-07-01",

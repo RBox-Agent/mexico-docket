@@ -24,6 +24,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9mejBDN2Y4Zm5lLVNZRXZNa3hMR1FQTVk4a0l0T183ZU1Kd216QmNaM3MweVhGTzloVndZWGp2ZlNwbjhMZnRTaEFQWllnV0VVRk5jdmJYSQ?oc=5",
+"title": "La ONU condena el asesinato de un periodista y dos defensores de los derechos humanos en México",
+"desc": "",
+"src": "UN News",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2019-01-22T08:00:00+00:00",
+"day": "2019-01-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWYkR3c0dyNEQ1LVpJRnk1X0hHMVVseVd4aDNkcThRZWktcG4tWDhzc25Oam1hRHl0aDFYakxBTndBOG5VdGxOYW9aeHN3d0JmaFpqYzhLam1oRkZwTTNlQWpKaXVLRGdPRnfSAW9BVV95cUxQZUxLbTZ1MlVxeFVDWVdWY1ZySGI0Y2pXQzNoeHc4SlpmM2FqNE5wOXNqM29xTFdGakhmUGVxWmoweFBEQldTbzNxSk5IQjM0MUkzOUhqZVctT2NTN0pOU2MzTnZ5X3hHdkk2V0JCT1k?oc=5",
 "title": "Rafael Murúa, el primer periodista asesinado en México en 2019",
 "desc": "",
@@ -53,6 +65,30 @@
 "desc": "",
 "src": "Capital México",
 "lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2019-01-22T08:00:00+00:00",
+"day": "2019-01-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMGlrRGZiT2UxZnRXaVlwSGNxV1RDYTBlOW9VUjhHZlFxbk1xb3JkeTFEc19pU1BPbzlVMU9rUXZIQlJ0MGJmN2RvREhRTkVHUVRrbmFUbjdrOWNSVE5PV0dIRVlLWnJnbjcwOFpJSUVTYTFBc3pCX1Flc2VBeEFRc2F5a25zWURFSlB6NkgxbUJ0Qkg4ZERTSWw4a2FhejlxSmlVVlkycWpxcm8?oc=5",
+"title": "Vinculan a proceso por feminicidio a pareja de Ecatepec",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2019-01-22T08:00:00+00:00",
+"day": "2019-01-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN3hNa0dqcVFWN05WVXdkNEtQLXhZQ05BeGxsZTZWZlhvNU5PTHNub2Fna191aUItOFVtSWNreGRPS3FEWlZlRW9DRG1RZFdjeC1aUWZWclZNSURvVUFCUUNkTG83aV9SbnNDUVlnTTg0VVRUX25WRmRRQTRzdENESzg4X0FPRERhMjZSOWg0LWZWU3hSQ2pXWmV5dWpXMGJVcHltMTRvdXk3Y3Y2aVhYOGNWb3padnBoYmZoNA?oc=5",
+"title": "Monstruos de Ecatepec, procesados por segunda vez por feminicidio en México",
+"desc": "",
+"src": "LaPrensa.hn",
+"lane": "local",
 "st": "reported",
 "x": "",
 "pub": "2019-01-22T08:00:00+00:00",

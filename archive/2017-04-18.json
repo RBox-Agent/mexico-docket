@@ -36,6 +36,54 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNmNBTmU5U2czenYtRncxLXdadWRPVldJdjZZS0VCOGJGeTY1aVhBbW10YUxIRUNOYzVPUjZLN09OX21OUTh1b2psWVNvLTA2Q1o0LTZxWmJvM2JvMHZ5cFdiSkRIbmowU2stdmhDUjEwRDlLLUw2QmhPTjlwN0JxSFNWX3VIUDlURWJGcF9RMFF2YldpTlVGcHBRc3NzN0wxcUlmZNIBpAFBVV95cUxPNmNBTmU5U2czenYtRncxLXdadWRPVldJdjZZS0VCOGJGeTY1aVhBbW10YUxIRUNOYzVPUjZLN09OX21OUTh1b2psWVNvLTA2Q1o0LTZxWmJvM2JvMHZ5cFdiSkRIbmowU2stdmhDUjEwRDlLLUw2QmhPTjlwN0JxSFNWX3VIUDlURWJGcF9RMFF2YldpTlVGcHBRc3NzN0wxcUlmZA?oc=5",
+"title": "Sentencia de 22 años para el asesino de Uzziel",
+"desc": "",
+"src": "DEBATE",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2017-04-19T07:00:00+00:00",
+"day": "2017-04-18",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNDdFR2NkdUxYd2syX2l6SGFUTVVXY3FLSTQzUGRuT1c4UU1xTkx0Smx4d2dQMEh5NHNpSzhVeDIwa1NKN05GeTh1MDJOaFdUck5NNmZRTWZ2bDlZd2pRa0h1STNrMWpON1dwU0xtWkxaTFp4STMwU2tZcDlWdldBOU0ycDlybTNadWowUzVpTDdCNjJiTkU1TVRfcWxOQVdNbDB3UmNZZw?oc=5",
+"title": "Sigue sin protección Carmen Zamora, sobreviviente de feminicidio",
+"desc": "",
+"src": "cimacnoticias.com.mx",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2017-04-19T07:00:00+00:00",
+"day": "2017-04-18",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOSUtzMUNZWEZiNWJyeEx1OE9GekQ2aldjR0lwVHR4U0tBajI2RHRWMGlKc1dITjNaeEVuZGZ1LUhJRzAzZTdzNG92TDVUZlAzYTFHekhaVG9tOGFJTHAtT000UzlZRFZTSWdZR2NXSVdWQjczeVJubnc5Zkh2MmVaV0VXdUlGMW96Z3l1N3pWb2RKN19IbFdleVQxODRGSWl3ZUh6MmlZclRwM09v0gGyAUFVX3lxTE92Y1FSdUIwWW9qV3MwZC1HVEt3SDVSQl93aDU1Nm16eG5IQ3hkNWZWMm91eUtIYi10Q3JJaHY4RzJaTm5FUXIwc0VZbTBzd3VsQl9fYzdRZEFKN3E1MW9PZFViMVYwbmtlaWhOQzFYalc1UGRzdTFYcFk4eG9nLXVad2xaQ3pmVDNkVnRVVVB1aEFyLTZrYzdDejlUQjhLSWxKZThmM2F3cDlldFdkSms4a3c?oc=5",
+"title": "El día que Aarón Hernández fue a prisión por asesinato",
+"desc": "",
+"src": "DEBATE",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2017-04-19T07:00:00+00:00",
+"day": "2017-04-18",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbnU2bU9mSDJCUjh0cWZ5aXFDMlRwLWZLTlJJY2VXNTZINFR6cFZWNGZTTlhGLW9Yak1DemhIbTYwM21BZTZrOE9lQ1pZbVBwdzUtTERfYTR4Uy1JUC1PMXVueGlMbmV3MWN1S285bWZFQS1oSGJyaF9oSXRUWXhWX2NvZ1pFUHJHVmpuRWMyTS1rMjBrQ1h6N1FSNXlqQUc4aGpVNFEwVmg4R2U3Szgw?oc=5",
+"title": "Mueren cuatro mujeres en balacera en bar de Neza",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2017-04-19T07:00:00+00:00",
+"day": "2017-04-18",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZ0FDUTZ0SDhGSklMVmZuM1pZU2NLZVZuRVlfZ2RqclJQYW5Ub2RqRzYtcXNjSUhBeExlU0I0MmZmSXdVUTZsSUd3Mm11czdSTXN2T085QU5WSmVJSnpyc2RhT19WNWxJRFpsbldPNmhsdzVrTUl1ZzdINkpheVZKQmJXOHA1bWpOVHgzVmM4QkFYUjZrOEtrOXpmeXg2b1B6TVpJaTZCeFpHS1hNSHNKaFM2a1hzbm92VG9FNzFidlVSekdieHc?oc=5",
 "title": "Procesan a Cielo Latini, la ex de Rolando Graña, por sus amenazas al periodista",
 "desc": "",

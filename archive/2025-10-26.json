@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWozLWhBaS1sTXdaeFBiMWg1SUdfQ2cwUjZOREk4VElEVFA2VzZiYm1iUEZ5dThGUFg5aHZLWEF4bzVIWDY4R2E0Mkp5UTVpZVhQWi1WNFhnTmlqUTBPeHM5dXFoMTNUbkU4UHZ6b3BVUWFSSFQ4Tl9vdEZzc1N1OHFiUUJqR3lKYjdSVGg4OGdlN205WmRDVUVyc2dlUlc0NVlrYzZjZTJBeEVQbjlUeHk4YmFnY2pYcFlORzZLNEpSbFZzZGx1SGhRdDZIaG1S?oc=5",
+"title": "Presentan ante jueza a presuntos responsables del homicidio del alcalde de Pisaflores, Hgo",
+"desc": "",
+"src": "La Jornada",
+"lane": "board",
+"st": "alleged",
+"x": "",
+"pub": "2025-10-27T07:00:00+00:00",
+"day": "2025-10-26",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQREl4OW9tNkpBODBNS0RxbnBrMkJZNkxrOWFWbThfZXhYc0x2bm9UQ1RlSi1oTGtmcUF2U3NWNDZhY214TXRlU3JzdlV2TjRIVHV5QmVpNDAwZHlpdGI2eEVtWkZqcGppNEZkbGdpTU5CV05hQ1ZuZEtQM1VtaWFKd1NDSmd0ZnBrVDlvckF6ZHJGX2JVRXJaWlpMVHVmYjVxN1FneG1XbkxlOGN4MTRCNjJhbUd1ZmpxM0g2VS13NmNDZU1wUmVTOV9Qb3IxSUVL?oc=5",
 "title": "Sada Goray, investigada por el caso Fondo MiVivienda, denuncia que es víctima de extorsión",
 "desc": "",
@@ -40,6 +52,18 @@
 "title": "“¿Crees que me sigan buscando?”: video de ofrendas de madres buscadoras conmueve a usuarios en redes",
 "desc": "",
 "src": "El Universal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2025-10-27T07:00:00+00:00",
+"day": "2025-10-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY05JMEYtcmo0blpsQ1RjeXNMemNKOU1WUWZVbFl6SUFkU3dVVGtjcHRwX1h2RDlIQmVqMzhtMk1UZ3FmM3ppbHNRcTg4TkEyOXViVFN3NjA0ME1xZ3VpeTJ3NFRWRldSY2Y3a1FRM18wcUl6Wi12WEM2MXp0S2todmxyeExwN0ZSdGxjbXdiRnhHQ1FwZk1wMzVfRGRtY1FBaU5SNnlPMUxLdlBnWWpJcnViT0xmVHF5NTFqYzl1R0h4b21iMk1ndFRLdENaa1VBWEF4ZDR30gHbAUFVX3lxTE1HeVlrTU9NeGJZbmxyMlYtSVk2RnFtUnlRaUtJZFk5bGZ1RWhFaE0zRVhMYzdSeDNoakZERXVDQ1R2Mkd5RFJMV3AzUXg5V0F4OTBaeDRkRGZqdkxkbjdFanBGc2RwZnVob2tCdEFEN0ZLVjlKVnJOaUlpLXZ0Zm5meTQwamYyYUlqNjU5blVFb1NLWVl5akZGZGNyV1UtVjFMM0VHQTQ4VDZsWmViU0k3b1lVZXFRWVFrbEZOMUc0eE4zOHBoRmFNY3Y3R1gyVld4NU9feXZkdVVNVQ?oc=5",
+"title": "Familia de joven asesinada por marino pide cadena...",
+"desc": "",
+"src": "Panamericana TV",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -180,12 +204,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLWo1OW5kb2x6VjdPdGw0MHNhbV9BY3BsX0FGQTdTOHNtV293cl94cHZXczNqUXlsSTl5WWhpLTNuZ0dwQWdncmowbUM3NGdmY1hEcHpPd1g0bDdzYzhqeFdNWWhhRU9rLVpMYy1oSENNZm5KamdYQUZNdmE5cl9tclp4cThRMG0xcEsxYUZCSGlSMzV1eUhtbTNhYw?oc=5",
+"title": "Detienen AEI a probable feminicida en la ciudad de Chihuahua",
+"desc": "",
+"src": "Fiscalía General del Estado de Chihuahua",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2025-10-26T18:38:08+00:00",
+"day": "2025-10-26",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeEh3WExNdndPaEgzTjB3NUVMTG5HZEpUOURfU0pzNHlDUDJMc3NLQ1gzaHN0UFVPMXZOS3ZXdzV6eHNqcVVDdFZFNUQ0Znh0ajNYRDFkeU5JVl9CNWFCT3FkRUdpaVJycnpBc2UzU2txTVF2TmVuOHlEYkJKS1ZkWHpyV2wtN2xuZm9wTVdLNnU1NFRUQ2JNQkR2TmdXR0RjTVhoYWUxTUxDNEhJTnp30gG0AUFVX3lxTE1aNVQzbU5RWXpMRm1id05Wa2xwT0R3MWdmZTU3MkNYbGFJbF82UFRkVkpVSE9NcDFsY2FfX3gwZG9CQlFiZzFlZmZKQWxhaDdrRWZmR0FPTDNBY2ZzbWhZY3dHdVg0aVRYZ05MRDhwV2t2RXdUbXNCTjEzZ0RaRTQxNVVWaGtHckY1amlaYS12QURyZGpPTXZ0Zm1XVVVmdTFXTGVVUF8yUTg1TGszZkFXQjJCSw?oc=5",
 "title": "Detenido un hombre en Burgos por el secuestro de una joven en un trastero",
 "desc": "",
 "src": "Diario de Castilla y León",
 "lane": "org",
 "st": "charged",
+"x": "",
+"pub": "2025-10-27T07:00:00+00:00",
+"day": "2025-10-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQWVJNQjZtNlIwbEtPbi1Nc3NYalByUGR4dWJUUDBxUWNZN1JHdFdvc0Fld0RUUlRRZUI4eTlILU9yLTN1LU1qOFlaTG9GSWdSeU1MUm5RRUhqbWhiZExPa21CWXp3ZDIxc2lTdEhnbUxFb0lSTVpzUXhQRlVndldzcnpvdlczb2lZMEhMNHpwUjFycDVVaHhPaDJRdUxxMFZjc3d0Z0xGNDlJNko4UXZrNlZhV1h3YjlYTE9yeHpCYjFjcC1aWHpuVnNTNk9Ld0dYWlZOb0cyaU5sWEdybDRVanFYdXNqRjU1NlN3a2RqZ0JaZjV2R0RTY1VRMnBiUmdOQ2d6M1FZSTBJRkdPVFNvQTR1WkJIR3ItQlI1azY3VUFsSEVTU0NVQjFqLXI4em1Icmc?oc=5",
+"title": "Corte Constitucional ordena a la Fiscalía investigar con enfoque de género el asesinato de una joven y traslada el caso a una unidad especializada en feminicidios",
+"desc": "",
+"src": "Tirant PRIME",
+"lane": "local",
+"st": "investigated",
 "x": "",
 "pub": "2025-10-27T07:00:00+00:00",
 "day": "2025-10-26",
@@ -228,6 +276,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZG4tSmVkaF9BRGZTaW55bE43T281QkREOEMwd1hhRU9ncUNCb2RMaFF4UHA0c0g5RWV3S1FwZjlncTVtN2FvQy1VQjlTMmdLNUhUYU4tMWdJZXNXSWY0cF9Xb3dVeGJQV002bDhYWFFzSk0yQTZXQklhRzVyQTJhbW5WcE5HcXY2c1p5MXZBNGwtczRXcGFQcl9UR3pIVzZwSlJ3YUU0TjdTd1BhdDFmLTVpa1paZw?oc=5",
+"title": "Fiscalía en Ensenada logra condena de 41 años por feminicidio tras juicio oral",
+"desc": "",
+"src": "fgebc",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2025-10-27T07:00:00+00:00",
+"day": "2025-10-26",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcG5uVUJXRlEzUlNnVU45Q25PNExNRDI4bzZpNmFIbDJsNGZEektJaGhLd1RwempkLWYtR0FOYkRfZ29BTF9ZLVppaUhsSHoxaXdHVFZwTUpPODZybnpLbS1LMWV1Ymh2aUNBeEcwY3NzUU1FQWtRVU1SVEJmZzhPbHZjcjdnTWQ1aXlkQ2ZGbmd4OHB5OFFFeERkNFBjU0RETlRTZl96ZTdGOWd4czRJcml6ZnJ1NDQ?oc=5",
 "title": "Detienen a cinco implicados en secuestro y tortura de mariachis en la CDMX",
 "desc": "",
@@ -264,6 +324,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZlFwLVBkUnZ4VUZmZENObmJEbTA0cWxMQXdCTFF0N202eGJPbzVCU04xczJIMTZEMjV0a01YenZ6VUsyaEpXaTBLTkVzRnNiS0ZmNlhweHpLZ05XcUhRR1J0eWUwclVzTERqRXRLaTVzUURRbk1IM2FiVk9lMlF3em9RSi1YLURHZlF1TnlZd0hERUJXbDRaN04zXzNIRUxBckRsb05oaDZzU3RoWkhsb0pkUklWNjVzM05LcFdFdC1kUVNf?oc=5",
+"title": "Familia de Brenda, víctima de feminicidio, denuncia hostigamiento en Texcoco -",
+"desc": "",
+"src": "Yo por la Justicia",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2025-10-27T07:00:00+00:00",
+"day": "2025-10-26",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMmpWcm5JY1E1RU5DTFZiTkEtWEN3WHJPbTJ2aHFIb0pSaDFicGVDcGhPUVh1bDg1Z3gyemFlbG5XOXFRdTdvU0N1cFFfN005N291WHptSGtHNURINFk0UEdQYXZRUDVzVmpmMVZ1d3RLbkpWR3A5QXRWNzU5NWxXaFB0RTZNS1lGQVNIVWVCdGltODhYY2dQeUlnRV9HcFUyNW9uT2t2T2Z0MXR1RmZLS0NQbWVybWdJcHB6WDk1WkdhNGxvV1ZV?oc=5",
 "title": "'El Colla' sigue desaparecido, pero no está muerto ni secuestrado, según la Policía",
 "desc": "",
@@ -281,6 +353,18 @@
 "desc": "",
 "src": "Diario Paradigma",
 "lane": "fed",
+"st": "alleged",
+"x": "",
+"pub": "2025-10-27T07:00:00+00:00",
+"day": "2025-10-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSC1KNWtkekpvdGlxWEItX1RhU0xrZEhNbTAzaFNxQWpQUWVVWjRxOFdZc2ZxaEdaLWw2SEx0MjJyUkFST0FUQUw3ME8wVG5UNmx0ZFlSQlZMVllaUEQ2RllWaHEtZHRYSWEzLUMzYTg1bVl6bl9YOHllYU5fQnVMQ3N6eUVJc0o4dzEzcWdDdVYzLTNiQ0ljSEZQWDRJNG85QTZPZVpBSzVUQTNxdzVIbHp1cDc2LWFrX1VHR3l5aVVqbVFyR3NWRF8yZWg3YUE?oc=5",
+"title": "Asesinan a Abuelita con Presunta Ayuda de \"Bruja\" para Quedarse con Sus Terrenos en Mexicali",
+"desc": "",
+"src": "N+",
+"lane": "local",
 "st": "alleged",
 "x": "",
 "pub": "2025-10-27T07:00:00+00:00",

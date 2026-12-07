@@ -36,11 +36,59 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbFpacm9keUZrQTQzMUJ3QS1VUjlOOERETVZJM3A5dERlbEgyb3RkNGRSMUxJWEl5eVdqMnYxUXZLaU9CbzhERW11b0Fvdm55SUJWekdXVDNsMkxqb3IzU0xiLUhZeElrVWgyaGlUdjRRdmw5VTQwSW01bmVFQ3ZBcFhkNkNMQ1FkSUV30gGLAUFVX3lxTFBFSmw1b011bUZtdERVS2ZJRjJTUC1sRFZIdFNfQmY0cjlSaHoxdVJTTVZuNjhqWlR1enJVZHdLVjJGZ2hHMUJyUTJGSHAwYWdMQ0Zzd2dPZ08yTWlrQVZtaERLaHUwMEtKSWV3SnpVZUZwYXl6OEZYc1RaZXlvcC0yZ2tCM0gybmdPckk?oc=5",
+"title": "Investigan asesinato de sexagenaria en Montemorelos",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2018-01-16T08:00:00+00:00",
+"day": "2018-01-16",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFY5VkhJU2dKTUxyMDIxZVo0OHVfNEN4cXl2VGtuR0NBaWhXQmI3N0FZZ3RUSE1MTTB4Y3E1aVFtMy11NmJhU2ZzUjJqbi1PVzJFQS11SzF4WnZ2aERIejd3Y0JZS0xmZ2lQMXN3UUV2dzFBcWlBTFVNcGRZc1p4LVE3eHdXVHQ0MHUw?oc=5",
 "title": "Agarran a secuestradores en Texcoco",
 "desc": "",
 "src": "El Sol de México",
 "lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2018-01-16T08:00:00+00:00",
+"day": "2018-01-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVERqOXBFd2pvOU5FNDh6LTVDbm5MTHJON2w0M2hCWnNWRktpT1NfeUc2bEFycTN3MXl0UjBqemgyOGdQWllVMFpYdEdyVWExejNpdEhEajlXN1NBSW9BVmVEZTFKNEF4NFFjSG5MNTF4SFVDRC1GeGdxd2dVODhwak9PUjREbnVzVk5SdDRYcUxLVFpiUTBKYVl4VnUyVGfSAaQBQVVfeXFMTjc0T0dnSWFQd2k1UHFqVGtmWXAxNzRWMzZFX0lsSjU2dmZuVkt0WXRwVjJBeVdySTU4OE5acFVLUXhyZHkxT3RCQWdrWG4zc1JXOThGQTA0RnFhZnlTT0hGUVpPN1R4MlFIcjlrZGMtQjRua3FEN2VfVEsxYjZNZ1FjdVFETXQ4cXk4dldnZ0xib29ycHBQV1ZGVno2VHhxaDdHVFo?oc=5",
+"title": "‘Fakir’ es investigado por homicidio de policía en Tocumen",
+"desc": "",
+"src": "CRÍTICA",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2018-01-16T08:00:00+00:00",
+"day": "2018-01-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2Q4RkNZTldvUHZ3RXRRbkliMEtjQVlsbDRYazR3ZEE3aF9pb0NjR0k0VmlwUW5sRXhMU0FoNTVnZHloa3ZNaGZzR09ZemhoR0Q5SzA2MF9XTXJiOTVhbWJ6dFh3MlRKVGJBN2N1TWhkbjJiM1dzak9jNnBxYkY4UkdNUFVTOUNHdlVXY2NTZGlIaDN6V1FBSmJxMEZmTFhLY01z0gGoAUFVX3lxTE9hVmM2X1lKOGpIQzdiXzFhU1RWbm8zWlhVZlQ0TUxGalZhdGVVSGZLSzBoSVRBQXBZSXdJNVRVZVFLT0xKNG45XzFzYUpIbGE5Y1VFSlJnY3h4WTd2cWQ5dlhpNmsxaU4xaXQ4UWloSTZPZWF2Z0dreTNiOFp6UzN1Rkw0a1IyR19qM3A3ZTJLaUNSVHI3MGEwemZkTGxMYXlJMVBOUG84dA?oc=5",
+"title": "Localizan cuerpo de joven desaparecida en Chiapas",
+"desc": "",
+"src": "El Informador",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-01-16T08:00:00+00:00",
+"day": "2018-01-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOV81UU9sckRlVllUQTJUM3FrWThLd0RZX25DSEE3aHQtV3JYWmpfaEo0NDZVTHU2bmprWlRQSWVNM3dPMFJ5enVIdGxnRmRJbVRGWkJveFZnSHN0NTRJT1lfU2QtUE4zU2RJMnZaZVY2Qkc3TjdyNTRxeDd1V0h2bnlRXzRQVEE0aHNkSUc5ai1fU2huLUFFNXJOUElDRzBveUFXWg?oc=5",
+"title": "Cronología del asesinato del periodista Igor Padilla",
+"desc": "",
+"src": "ElHeraldo.hn",
+"lane": "local",
 "st": "reported",
 "x": "",
 "pub": "2018-01-16T08:00:00+00:00",
@@ -55,6 +103,18 @@
 "lane": "org",
 "st": "alleged",
 "x": "Beltrán Leyva",
+"pub": "2018-01-16T08:00:00+00:00",
+"day": "2018-01-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVMcThHeWx3aHJ5b2s0SEFSb1dXeDNKT2tITUp0alQ0cllpcEtvcDYtYVZ2QUxZbGMxRFJKZk1ZaVlIOS1BSU9jOUQ4T1NLTVN4elJabFFHZzdCYlZ6Q2J1RjQ4aDhlT2hkZTNvRWJ2aG9RbVdqeFd2ZS1PQVF0T2pfcEl4NHFuUzBBeDlOSjgySmhmNXZjUXZuNUZQXzNBSjZESXhCem1JdUNBNEZB?oc=5",
+"title": "Más feminicidios en Puebla; una víctima estaba embarazada",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2018-01-16T08:00:00+00:00",
 "day": "2018-01-16",
 "bf": 1

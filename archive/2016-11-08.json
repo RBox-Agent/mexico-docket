@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdF9BVFBNX2p2V1AwSy10MWpVanFaQ1NXMWdHY1I1d3h3aG12OEk3WUtFR1k2OVVVRHZNdWdzZzZSVUVWUXRFNEVRNzdLWDdrUUplSWlBREJOeFEyX2NYYlAxT2k2ZDJhbVc4VFQyMkp2M2lSR254Szk1SElzMXJkaW5BU09PaFdlYVVuaXBxaE5Ld0RKTW80Z0dQN0JNVm9saWpPZWtlOTZNWFdDb1NyQ0Q4Nko5UXVydjRKZXZEZHU5SjdBRGNfbm5qdC1Nd19MbGc?oc=5",
+"title": "Juez condena a la periodista mexicana Carmen Aristegui por \"exceder su libertad de expresión\"",
+"desc": "",
+"src": "Univision",
+"lane": "board",
+"st": "convicted",
+"x": "",
+"pub": "2016-11-08T08:00:00+00:00",
+"day": "2016-11-08",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcmZtSkZ6SzZySXM4eTFPbkQ2Qm92QldsX3lZNEczNW9FSGJrNVZVM1A5MGYyLUZ6UkFZY0UzRjdaN2NieU5NdjBYM0JEWmpQVkZmem1xOERoMm94MWdKUzZfSlY2bVpGTXY1UVpsZnhzbFlicXB4bGVGZlNFT0V6NG5GeVJoRDlkNWVBLWFfM25DZDdVLTd5LTNQVUNDV3RneW5nVTNwLTZyZ08yOWFFN09XeENwamZIMnc5WUhqT3R0TERQOUJvQ25rY3dyWGtjYmstbVpxVUY?oc=5",
 "title": "Aguirre, que fundó con su marido una empresa que ingresó 4,5 millones en ayudas públicas, dice que la subvención es “corrupción”",
 "desc": "",
@@ -19,6 +31,30 @@
 "lane": "org",
 "st": "charged",
 "x": "Sinaloa Cartel",
+"pub": "2016-11-08T08:00:00+00:00",
+"day": "2016-11-08",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE85VmZoOFV0QWE3c3loYlZSRWxJcmhtY0o1cXNSSXZkNDdjblMwa19RS240MUtYM0dWVUJySTRzQi1Wb1BUZkJ3eXlzc3N3eTZFOVpvUXJKVzRFU0ROOEZPVnc0MTFqZk1TUkE4MTh6dlpxbUdQaTAtbE5BV0dHUQ?oc=5",
+"title": "Detenido el segundo sospechoso del asesinato de María Villar en México",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2016-11-08T08:00:00+00:00",
+"day": "2016-11-08",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYzRONUlBeFZYWE9ZaHRXbzhybWRhRWlkMlRackMxN3ZwbGI4bjdtdC1UVnZXVURXVUxleDBPUkFPa1pkY0g1QUExdDcyTFd1T1JPVWNfQnpfLTJHTWo4S1JwQVZGZFUwdFdTX0thYTBNLXNsNWs5NWYwRnFzaXlFeHZyY3lja1FMZE14WHc0OGRqUDhHWEoxNTN3?oc=5",
+"title": "Dan 35 años de prisión a feminicida yucateco",
+"desc": "",
+"src": "La Crónica de Hoy",
+"lane": "local",
+"st": "convicted",
+"x": "",
 "pub": "2016-11-08T08:00:00+00:00",
 "day": "2016-11-08",
 "bf": 1
@@ -48,12 +84,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcXV3TTlRYzN3S1BhRUxGZ1kyQkhmZER0WVZNWk5fd1FDdkNFN2FCdWJkVEREQnpXakl4VEtLVEg5SXQtSEgzOFFlNGZIWUY3VGtTTDItZWlaNy1mVzZnWXVlYldjaVRhc1RQaUhtUUNWd1BMVkVlLUwtTU5fZzZqNUVCMk14bDduV2xEUTVuUGxZOWIxb21LeFd4UGJ3TDJQbXBDQl81NDNGSlZWaDdrWA?oc=5",
+"title": "PF detiene a 2da persona vinculada a homicidio de María Villar",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2016-11-08T08:00:00+00:00",
+"day": "2016-11-08",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQUWVKUm5SUG5IblhsY29NeVR4LWp3NVB0LWFfbWNJQkxyU0YxdjFzS0VRYnBrb2hmRzgtNWUtSGM1eUtXR2J4NHZzWEJYSUVjeW5rdUZ0OENyZ1lwLWhpd1h2aFVVV09pM2prMGxEeE9KazJIdlExTXN0UFgzdVhHUTZfMWRmNHVyRmtzWV9jaHJkaWtadGtxcnRjbkVrUnpKTG1URy1wYVB3QURxV056OUpSRQ?oc=5",
 "title": "Genocidio. Provocación oficial: el Gobierno dice que los desaparecidos son apenas siete mil",
 "desc": "",
 "src": "La Izquierda Diario",
 "lane": "local",
 "st": "reported",
+"x": "",
+"pub": "2016-11-08T08:00:00+00:00",
+"day": "2016-11-08",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXp0NE9BRFBpMFc3TXNTVDM1b2ZJcXozakpEV1Bsc3VLQUFWLXYwNHBSX2JNdEtra215elA5RDZmTXFRY0RPZVNyYUxqNlQ4NXAyY0RSaElKLVhDWUluWnM2Z2ZxZUlNeFBMT00ySTh1NWxlMzB0QjNtSkpfTW15NjhPZHgwZXJ1djFHSWg1ZnhiZkRzbTVfazZfVktGREItLXlOU29zQVlPNV93WDZPMGI0UVl3LWI1RkE?oc=5",
+"title": "Detienen a autor intelectual del secuestro y violación de María Villar",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2016-11-08T08:00:00+00:00",
 "day": "2016-11-08",

@@ -1,11 +1,35 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONnV4RjhpYXpVNHVMNVM3WVNIS1ZXcVlic0ltaE9Mc1Q1U051OThOenRkQlpMc1g5aGR3aXlqVFNhNWFWV0R4TTk0VElwWXBkLWxTZl9EZDNTbEs5STVLV3NRODd2Y2lKTWY5ZXZra3l0ZnRSeGlBQnhTRTRQLXBKUEJfa2tVdGpESDdKLVZJcTQ5dXJHRXNIT0FKQnFhdWlaRk5WYndRRjB4NHZ3c3owQ3F1LV9QazJJcENQYUpndWJ0VkVHd0VOYmQtck5uT0dfTUJv0gHnAUFVX3lxTFBPakRJYi1IMzFRekF3R2NWS3VPRzB3THdfUXpXOGdxcFBzSzF4VEs5bjBvTXdqWmJ2bUJBeEdkUUpEdmtCX3ZPT0llam5xNVRTT3NwN1dJUHFPRnBoMHRfZXBhMVBTQ3ROYWl3WlpXaXR3YVFfaGtGeDFkOGw4ZERGbmhobTVmSlY3UVgwVUNRMWN3VzdGVmtZcG9WbUVTczBPa29rV1lKWkRsTGkwSGY3MzU5dFZWZWJEVXloYzhwMDJqeHBSRWpMckFlSmpGZmRWVTFuUnNTUHFxZGJoRkdCTmN4ZS12OA?oc=5",
+"title": "Asesinan a Iván Morales Corrales, el policía que se salvó de un atentado del Cartel Jalisco y testificó contra El Menchito",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObmtZa3lOTGl5clRTc2NnUzlMUFp0RjhnRzhTbi0xOUI1RnBxZ3hNekkwdTZMYnJWb0phcElaeVY0N09ybEU1YWpaRlE2eGJ5Yi1wU3JBejhLYjlQMG02dFFZbDFVclYwczctaldwVmFNaDNOb1NIWFRUVUFXNXQ5a1Fqd0FRb09lcV94ZlFXNUt5YnFRcnBHM2xYRGZyQlBaS2lJYm80OFFBYmJzMlNQV3JPbW5vWGdiMXVQeDFrdjVHMTJkRWk4clJNYzRVWVFiaTc1TjVR?oc=5",
 "title": "Detienen a presuntos asesinos de María del Carmen Morales, madre buscadora y de su hijo",
 "desc": "",
 "src": "Proceso",
 "lane": "local",
 "st": "charged",
+"x": "",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQXg0WUJHSHcwbFpLLTFsM2d6OXlqNTRJNjlobVRScFE0OGQ2VHoxSVNpZldQRVJ5dVN5ZkVTZE1tbTVYbGlGbGNrVGM0dFlRVDJNVDNUT0VGbnVKZjNIUjZ4cEEyRy1iNnF0TVUzVmNsZlhjX1A5R3N0bkxpMTJXajhQamF2Tkx0b0JyNUFlZFJHaUFRU1UtcDlCVThQcGJ4S01QNDg5V2RaZk8tSmZvb01uZlpUNi0wSV85V0NpdHY2REo1QVc5TWtwRy1XbkxhVUhMdGVLTdIB3AFBVV95cUxQWV9yNHRJTFpuQUJsUFNjZDB5bTZYbWlCaWFRdWJIdm00UFFMX2lyQW82Z2YzZDY5dVRSTEx3SDZOMnduOXR0em92V1k1aG1JU1dLa0Y2SWZReGpwQndjdkJBZUJfOFJ0TGw4RDJxTXN4VG4wV3poSWRsOGtudjhnTkVTdU1PT2lxYmdfRXVEWFNGbjZEaXhXOF9GMGVuei1Jb0ZQZWJXTEhsbFpPR2lfMjV1a0xOWW1wbUJDVDRZUWtWbDRfdUxOQmV0NW1rNS15cGFQWGpKR2F1ZzV0?oc=5",
+"title": "Fiscalía de Morelos investiga el asesinato de Iván Morales, expolicía que testificó contra \"El Menchito\"",
+"desc": "",
+"src": "El Economista",
+"lane": "local",
+"st": "investigated",
 "x": "",
 "pub": "2025-05-01T07:00:00+00:00",
 "day": "2025-04-30",
@@ -24,6 +48,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPLWloT3V1SFBjMHd4ZVhXZ0o5S1hveVFUejhfeC01VWsyX0M2aEVYemYzMHRUTG5oeDVOWjRQTWg1ZDItVklIM2lTU2ZnNVU0eW90YTZVLXQ5TS1qNTFPdUd0T2VnSXlyejFYQlYzLTNPRV9xQTNueUJRdHd6d2lVMW9qRENsNFU4NmdPVHBKUkhiRHdmcXJaX2psc2JaNGhqSFNvZEJRWnZfeFFDLWtnY0E2T3Mtbnd3WElhRWtFWXViSExNNjdZU0JqaThBMlBJc2syUXJLeThkdUlD?oc=5",
+"title": "Asesinan a Iván Morales, oficial que quedó desfigurado en operativo para capturar a ‘El Mencho’",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbUtjcWY4eE16MS1icHJfZUxyNXBzZUJyelpGU0hvVVZHcWZsSWtDaHJkRlVJREp1RjFFdk1nUnMtdHBOYTJJMEZIRTJfYlRxbWNKTHJRalNIRVBLWHlXZEdLQlhpNUc2SlZWd0tsTGlTYVljdXdzS2xQblFxcmQ1LTk4SlpQeGN4bVpnSE9QcjQtNUtTckFuS1RGYmVTM3VUYThmY2MyVElsOWE3dUpUdWg1V19jWVlSUjBZd0pQSlFfRDBjeUxXbUNYV25mOE1fRjFBQXZRU1QtVzNXaXfSAfIBQVVfeXFMTVA5T2VXVmNaMUgyWEV0QkZNTEJYWmhMVHFyZlRGRk11UkZtV0V1NVZUNmdJbURuUGItMHFSdXlTeWNhTTFRR0ZlamJzVWZhNUd3X19OSGhNa3VVN0hKUjhoLXNUbTVOM2ZjVlpwaXp1cUcta2RaZWs0a3RSWHFnVDMwU0RNbnhJaFY0SFBXVEI3WDRLWGtHSnRKTUxqaGdXOVl2dUlfUVkyUDJVUVdhdjhHUDBaTE9fQ0FudFcyQmEwb1VyQ0RUME1odkJZUlgyME5Rd1RYWGxMMWZySWludWlUVGNLRVBqMktORm84d3dDbkE?oc=5",
 "title": "Detienen en Querétaro a “El Ajenjo” por extorsión; era jefe de plaza del “Cártel Nuevo Imperio” en Azcapotzalco",
 "desc": "",
@@ -36,12 +72,48 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUm9DZnhNU1JkaFNvX3dha0xKUG8tZUl2UlR6Z1RiNVZLb2hKaGdRbmJlRUtTc3Z3cl83TndULWF0blRVQmxYZl8zMU82Q1VlbUptcFI4NFFaQTE0elczY0RJXzhWSDRCR3BjX2w0elh5RVpTeldCU1pOS25objJMSEFiS3ZVUC1Kc2Z5a3lYV1lzRWsybkROd2U0ZExRRWdfb1dKV29Tenp1NXlSNHZUSF90NDluN2FIOHRUV1BxLXhoUWpNS2p0SkVOYjdKVHNMSTlINnY4OFY1bTNkcmZLNHZsdS0?oc=5",
+"title": "Asesinato de Iván Morales: ¿Cómo el CJNG derribó el avión del oficial en operativo contra ‘El Mencho’?",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcWR3bWZhYVAyYkZIbGhfODZzcEZ0X1JWRjlCXzZ2Vno1cXA3djlLdDVRRDBjNkZleXpKZUlMcHhLTVhwZV9yUW00Z1RTVWF0V0R1WnpjOXpMZHZRREFGVmcwLXdZLXdVYUZESDZoQVdIVXhhSmJ1TXZQM0lfRHBxdDB6bHpxdm1MaC1PaUVqdTYxWUJockdFX3V3UE5uYWhrQ2Fzckp2YUItTzFpcU9JVUNTRGt2Rk5pNEwxU2Mzd0JuTWV5R0I1S1ZwNjRoeWN1TU9ucUlySVJRQUtRVko5d1FYZWdSSU0?oc=5",
 "title": "Piden remoción del secretario de Gobernación de Puebla por revictimizar a madre buscadora",
 "desc": "",
 "src": "Proceso",
 "lane": "local",
 "st": "reported",
+"x": "",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQeWdGLXFRSERCclRDTHJ6QmNPMlZBM2NBUGNNckFpR1JQcTFMNjlZUWd1d2g0M3J4R0tzVXpBUm5qUXBOZFNJLXpqUl8xb25talFJWFBWMVA0dHZneE1vR3VNam5wNTJnWG1iWGdVSTBKZ0xOOHBYYVc2Ui05c0FRYnNfNTNPa1h2WDFtd21hVnFrSWVnMGY2OHJlSHEwbURnQmxuYVhlS25ucDlSd1ZQZFp3SC1mcElEdUx4RjNzM1U1MHpBc0xKQTlfRnplbW0zeWRrNFNLM0lRLWE5MmJBZE9TUU4tMkppbUZr0gHwAUFVX3lxTE00bEhpc0FBWWoyY2NVMlZOR3JyUm9aRFNkVFZXdk1JN2FMUzJZYmtzYWRENjIxbUZKeTd1N0Q0eXBzOWotVjcwNmU5WFZReVBOazREYTlEelVPaFlsZElUUmpBQUNSLUlLX0lsUG5HQ3dJQmpjcEVpUkttSVJqTURDM1RyYnZaS2YxQ0pKOHozUVVSM3p2RWhxZ1B4XzBudkZpdGxDUHliT1ItX0pZMjMxYzYwdzVMeEpiazRObnpqVlFRV2xzZnF2RzRqNG9xZHpSUFliSnZXZ1hKdTEzbkxJVElJMHExRDZQMzlEeDJWWQ?oc=5",
+"title": "Elecciones Veracruz: Gobierno federal ofrece apoyo a Rocío Nahle tras asesinato de Germán Valencia",
+"desc": "",
+"src": "Reporte Indigo",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNek84bnhFb2g2emJzQzVzRWZXTUEyZzZEUDRWajVRSDlnLV8tbjltckNpaGNxSFpFOVNBeHdQUWxKTmhRZmJyenF4cV9ZaFJ6VTRqanJ3d241YjhkbVA3aHRVNm10Q1FraV8wV1pQME9oZV9Sc0JKd3hTak01SDdNckFVOExld2FmcDV6MUJTdWRRaGJ5bEhybjVrVUxyVUo5YmdUZEh0eUJkakxfYm1RVk1Ha0REWWZuNG1JSGpQRWRoLWdScURkOXZha1JSSGdjbmRFdWZYNHRoTG9XZ25RUG01Und2WWQ0SlphQ3dB0gGIAkFVX3lxTFBoU1BZX3NoeS1lWWsyLUVFTk9Ta2sxM3Q0eWZXRlFQYXBzdTUteHNjc2MtcFQ4LUR5cXlYRl9hX0cyV01VSENKNEhfanA3ZzZjSkpSRUx1N2xCOXhMSVNNa3FDa0dZd3JiSllSRVZMZXhuNUVXeGdDeGF3QkR0bnNCanZEd0s3SGJCeE9wWXF5WXZLQUFPLVVfSG0tN0k3SEdOUFFURmlRTG1MeUR0VFdaUmFEdGQzMElZMWd2VkFpbVMxblpqOXV3MHdwY05sckVUT1lIazF5cUt2V2ROLVdQUElHRUd3blg2OXJZM2NoeFlHSms5MjZ4U1NRX1QwRmVZTFg4UUZuWg?oc=5",
+"title": "El novio, un médico y un cómplice, los detenidos por el feminicidio de Hana Ali, reina de belleza de Huajuapan, Oaxaca",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2025-05-01T07:00:00+00:00",
 "day": "2025-04-30",
@@ -67,6 +139,18 @@
 "lane": "fed",
 "st": "investigated",
 "x": "Other / unspecified cartel",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUnBJQVUwdW9MWUNOSmFrbFZlRG1PZ3hyNk5zajlIRzVKREdyRnJsS05iNktlVnV6bXpMYjhWX0xkdk5RWDhzR0Vvc2RlaU8wVjc0NE1Qdk9uWTNvYnphMDIyNUVZUkE0Y2pSQ0lJU1A0N25FTHg5V2xYSS1XckZjX2Uzb2UtYXAxWVdGbUJR0gGOAUFVX3lxTE9MYnNKOV9tLV8zMFR3RXhYOUhWX1VHaThuM1dpcDlBNEtnOU5ta2sxZ0R5cTBzMzFHeWgwRlFxNExDV2tNYmtDRGx5UUNsazJDVk50UWpvVHQ4QnZiZXQzeXVMc1Yyb3hJZWtQZ3lyN252bEU4Y1ZOQVMtQ3RhYnVwaG5sQXJpLTFCRmpPMVE?oc=5",
+"title": "Asesinan a balazos a mujer en la GAM; hallan cuatro casquillos en escena del crimen",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2025-05-01T07:00:00+00:00",
 "day": "2025-04-30",
 "bf": 1
@@ -108,12 +192,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaTRKakxicnVhRFlSM1ZRblBnRF9CY21UUDBYNHR6QUFLTm5DNUNJT0FlWm1SYVZuNGxrbGdRN2RMQW9HU3FXajRpeUhFTGNPNEZXUmNGbVAwaTE3WFR0OUFocEh3WWp1cGx1dDBxVVpGRW1sRzAzRFZRX1owT0ZPbEVpU2NYYXJvOER3UUhucUh4aGtRWmxBdnZnTGpOQ3NEQW1OenJuaFRtZjU4TTZUajFJZ0Q?oc=5",
+"title": "Sentencia de 132 años; dos hombres culpables de feminicidio en Tuxtepec",
+"desc": "",
+"src": "NVI Noticias",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkJhOEsxLXdhNGZvOHZWTUI3SEhZMzNfMVpXSkItQjlvbE1CbTJUTjU1NTZUYVlJaWZiWUk0Zi0zYmkya1duY3VTXzlrX3ZGbU41WTZFcEo5MXh3eUdHNm5oM09kMnZjYnpHR3RaRUxBOVU4MTFZTXlZNTIyYjhhVEo3NnI1ZTk1T0hLNnAxVm9qN3BzWGcwbWJBbExjVHRQTTI0cVVwbjZBS1R5MWFhSmlGWXZhSHpaY0J0NXJYYmZNZWxn0gHfAUFVX3lxTE1kNmVObFhQLTVSbndfNUVmbUhCaF9NdHJiTTdPSjQzNndOTDN2Wl9wV2tTUGg0bWJhcUNoRjdjWUdVUWpOdnppaW8xT0NOZ2tzSTNhdzBOUkJhbXg3OW1jY0R6Q01DRkxkbTFIOWlxN1ZTUlotQ3JlSFhfeHJPQXdVNmVLSHJiaXVHYzNpaXpWT3JuU2hRbVRDb3A5Y1NEWnBQWmo1dUZTUk5zNXh5bXdEQ1VuX1JOM0NRenFQWmVnY2hsUEhyLVdUc0hjUXpsNFd0MklqcVp5UzJQMnc4NDA?oc=5",
 "title": "Ceci Flores es declarada persona non grata en pueblo seri; buscadora denuncia amenazas",
 "desc": "",
 "src": "Infobae",
 "lane": "local",
 "st": "investigated",
+"x": "",
+"pub": "2025-05-01T07:00:00+00:00",
+"day": "2025-04-30",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMjhPZWhJQ2VSTmNZaEJLUHdFaWdDeE5PUkFCTTBDQ0E4YVJ1S3QxQlZRLVMwTDZXZl93RWhwVlBndTE1NlRUdDhVdWVoQmpsbllLT0UyQ1dlSFU1elJjQWFxVHlvbGF3RWVYemo4WXBaZ3d1Tl9lbW8tdDNKbmNVV3NZVmo1U1QzTGRfVUlwVGVaSWlEbUxFQUhoQmVoc2d5NmtvVUtXSy13S0VTek82d2JJdE9md01vYVRodmw3ZmJKd3Y4S3k1WFZnVFrSAeABQVVfeXFMT3FLWUsxbEZoUDVpU05Gc1h1d1d4bWx4a0JDU0ZlSmJXTkNqWGZVLVNDWXladnc0Yk5oVy1RcV9yS2R1bFN5UE1UcVd6MVFwNGoxMmhwNXBRNndxZXA4TGVGVzZFbHBuaGNveDlMUFFDWmhnLTBLYW1TYWQweWVtM2hDUl9BNFBLblU4SjlrMXZIc25iSTlod2tDejlqczJOWFhHVnVncExkSVBIWE9URC0yZXV4S2p1Q1lST3hhY3FMOS1UTUE3djVxaDB4V1J1eHY4TnVkYzBfdFF0SVM5TUg?oc=5",
+"title": "Fiscalía de Oaxaca detiene a sujeto conocido como Joshua, presunto feminicida de Hana Ali",
+"desc": "",
+"src": "El Universal Oaxaca",
+"lane": "local",
+"st": "alleged",
 "x": "",
 "pub": "2025-05-01T07:00:00+00:00",
 "day": "2025-04-30",

@@ -1,11 +1,47 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcExpZGNHa1dmeXBwSGhPLVplSF8wRlgwZDF4T3d5LVpBMkR0LXhQbzZRNkRGRDI5MXlkZzlwTVBCblBpSWMwN0dJNXRKX2x4YXB3X2NGT082ZEdHaGxIVXgweGRKQmJ0Q0VsRlFFODlsdkZ6Y016LVBjSHFWRm1HRTZYZk1Jb2F4M01Ibm9Ld2VOelc5R3ItTzN3cjMtUXkybllqVnZPRXgtZUNPclBScDJkaG9zeFBfYU84YjR5eldheW96VTNOemNlMk50VVhTY3Rzc1Y0aklmM3NIVFRMSFM1MmxMNkx6?oc=5",
+"title": "Sentencian a 16 años de prisión a \"Chema\" por homicidio de Paulina Camargo",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2019-02-13T08:00:00+00:00",
+"day": "2019-02-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaEVXbEdIdTIzbnNrYmtyemI5aTl3bUFWVDhzM05zZzZXZU40QkRwZC1DeEZZZS1kM01ibmM3akNuSzd6S1gycXFwWEtPUkYwWFlIY2FvemZvUXFkSF9qU3ZKTHdSaU1WTzFKOGNwZ3FpZWFXclR3ZDA2NUt5cVpfSVR3?oc=5",
+"title": "Liberan a feminicida canibal de Tuxtla",
+"desc": "",
+"src": "alertachiapas.com",
+"lane": "local",
+"st": "cleared",
+"x": "",
+"pub": "2019-02-13T08:00:00+00:00",
+"day": "2019-02-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVnctUm54RHBnVklhODhZQVNaOS1CaEwzRTJraEVYbmZCNTF5Nmk5WXIwQXJRUmZxelIzMjFTUEJkYXJpNG51dFpqREtuNjdNbXJ6Q0xURHZQa2pMdXlLU21Wa3JacXVncml6aGZIbEJTZUFLWjdCTkRUa2d2OUhEQmtVNDFLUW9CMUM4TA?oc=5",
 "title": "Evite ser víctima de extorsión siguiendo estas recomendaciones",
 "desc": "",
 "src": "www.laprensa.hn",
 "lane": "org",
 "st": "alleged",
+"x": "",
+"pub": "2019-02-13T08:00:00+00:00",
+"day": "2019-02-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVmZXWThTYnk3SW03eW9PTVhBRElSdFNUZUVBUTlWWXBmZDRkVUNOMktPZ1VyeXRkZWp5U3hQX0lWYmJXQUNPd3pkUnBGUWpnX2Q2enFCR081MTM4c1NZd3N6LUJUUkdBTDJiQTdKMHpINlQ0OFlZeDNMN2Zta3VSOU9DTlRIMkRiNU9XYy16VQ?oc=5",
+"title": "Policía detiene a rapero de Florida acusado de doble homicidio",
+"desc": "",
+"src": "Los Angeles Times",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2019-02-13T08:00:00+00:00",
 "day": "2019-02-13",
@@ -19,6 +55,18 @@
 "lane": "org",
 "st": "alleged",
 "x": "Other / unspecified cartel",
+"pub": "2019-02-13T08:00:00+00:00",
+"day": "2019-02-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPY2w3ajRGaGt1dUpQWV83ajFSVTBoUGUxdGZTLXdBOU4tYWUxRGtzbDNUVFVJRXFCeUExY3VXb2ZadHp4SDNWdl83WG03OC1qMVJVV2Frb1JHX3pWaG55MHozV3BXWUt5YzY5T0NULThYRTR3TkZLYUdUWm5jeXBsRXpXQmJSZmdHS0MtZWREYTJub2xmWFhR?oc=5",
+"title": "Liberan a feminicida confeso; exigen congruencia a FGE de Chiapas",
+"desc": "",
+"src": "sdpnoticias",
+"lane": "local",
+"st": "cleared",
+"x": "",
 "pub": "2019-02-13T08:00:00+00:00",
 "day": "2019-02-13",
 "bf": 1
@@ -91,6 +139,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Sinaloa Cartel",
+"pub": "2019-02-13T08:00:00+00:00",
+"day": "2019-02-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb1A4MTR6dGdfV3lsWXFqdWNLRUlvb2w3cDFwWWgzcXc0VmNLTkpjVFV4eUlrNVBycGRiQ3A1VUM1akxqNUpYVWdjVXJCQjhtazZNdS12eHpYN2VQeUtkS2R6NlgwSExXaVgwSTMxS1JVaVFqbWh6Um5hc0FvSHZRQV9xSHdydlZONy1FUUJFdUw4SVZXdW1DeEFBUEJpaUpBWnNZOTYzaEtLcXZsSHE0ZEl5ekR4QdIBuwFBVV95cUxNUHd0TVJONHhPeFd0Zm1ueWthZHd1VUoxU1IxSmU0aENTTjhVSmIyNkRPRW9NRmJYQmpaTThiLWg3ZnhaZDJYU3ZMVlJKUlZlUlo0NGEtSzRtTkFMM1BtU2cxYkVROUdrb3ZXQ09Fc1pZbnloakVUZ1dfRGtRVHd0WjYySF9PbWdvQnRpRHF2Ri0tcm53a1pfcnRRa0JTdnRaRnk2VEw3SGJ2bmxNazYtbHZScGhZSDlabENF?oc=5",
+"title": "'El Satánico' sería responsable de por lo menos 10 feminicidios",
+"desc": "",
+"src": "El Tiempo",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2019-02-13T08:00:00+00:00",
 "day": "2019-02-13",
 "bf": 1
@@ -175,6 +235,18 @@
 "lane": "org",
 "st": "convicted",
 "x": "Sinaloa Cartel",
+"pub": "2019-02-13T08:00:00+00:00",
+"day": "2019-02-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTzhIamdJaFp0ZXRyQ05MQjdaOHBSNGxyTFVYQ05VS2d1Mk53WE9oNDZCMmFHcnRWOXFDbERjMDBaa1l6c0pBZURqU2V1dEVtVTF2cGt5NXNPZlFfczlpRmNzRmpYX0VVUnBocWhjQ19SSHdocG1EajEtb0gycnJXdmJ4em1oalpvejd3MEx0MmFZUlFCbWlISGxka3hrZ2dwekpsbWRhX2w3MzBsMFd2TE9xREVQX3RJT191MjVySjJZX1RSRjZLZHE1SG8?oc=5",
+"title": "A pesar de confesar el abuso y asesinato de su expareja; Jimmy Virgilio queda libre",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "cleared",
+"x": "",
 "pub": "2019-02-13T08:00:00+00:00",
 "day": "2019-02-13",
 "bf": 1

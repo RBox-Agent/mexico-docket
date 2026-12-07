@@ -12,6 +12,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9hVWtYeWJfMGlHalk1ZEJRVmJWNUY0ZmxrWkdXY1B0X3pLaWc4a19LYmZHODlFUHdUOWp6alFtYkV0VE1LaC1CRWo3bEZJSThPNllRX1EyZlRZYnI1TmM5dlpTY2c?oc=5",
+"title": "Asesinan a la rectora de la Universidad Valladolid",
+"desc": "",
+"src": "La Jornada",
+"lane": "board",
+"st": "reported",
+"x": "",
+"pub": "2020-06-30T07:00:00+00:00",
+"day": "2020-06-29",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WX3hCTHBGd2pRYTJybDdOOXNSMExZcjVTM1FxVFFDVmkybE1kQkNpUFd4X3dQNjdXbTdRaUU1b3hPYXhqSGZlU3I3eUZYZ2lUT0RFcmY3bThQcW1nV1N1bEtkSThEZkc3aWfSAW9BVV95cUxQVnZlM3pkZHk1Q1ZFTktRSm15bmRseHhnTG05WmFLMFRNM2NPajg4dkN4WndqMU9NdnlqOGNnNU9DUU1mT1Z4ZEhwcGtkSUhQTHk2d2x5ZTg3azRtMTY0SVRjNDhrQmJxeDZjeU1EOUk?oc=5",
 "title": "Violencia en México: cómo el narco ganó presencia en Ciudad de México tras años de considerarse \"inmune\" al crimen organizado",
 "desc": "",
@@ -76,6 +88,54 @@
 "title": "¿De qué es capaz una madre que busca a sus hijos desaparecidos?",
 "desc": "",
 "src": "Distintas Latitudes",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-06-30T07:00:00+00:00",
+"day": "2020-06-29",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX3dkSWpqc2g3LWdUcERmZ0RfT2R5LWc4NjJaM3FpYkVKbGhmMWhTektaRjdpWk9ya21oUDhsaHpjcFJEQlhTWUI2OVRCREFVNWw3RjFtbmF6bXRuOXJwTm1EZUVhajdCWWYyS0l5NkFBUTR0VVIxSGxZeWhMdjZJck81bkhnY2JmZUk3WThSZTBDYlpQeEo0RmR3ZGJ4YnZTNHRub25DYjdmS1FwdHNRUQ?oc=5",
+"title": "Cae “Chuy lavadas”, líder del Cártel del Golfo en Tamaulipas",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "charged",
+"x": "Gulf Cartel",
+"pub": "2020-06-30T07:00:00+00:00",
+"day": "2020-06-29",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOak5sa3MtOV84LUxXcFZnX0dMQWpHYmxZUncxNFUzUUV1SGxLTWV4UmZjd3NoTE5jZUtMTS1VOXZaRHJTMWMtckwyNzZnTnZNSTBTSGkzUUJXQ25Va0NvZG1SZkpmUERwTEdyVmZQd2MtZXFlRzQycGFtRThLcHpRSk9yblViaUwzMS1lMUNReVd6bm9NVHNMb3RMazYtc2xydkZydTk3cHE2R1h1T2pnMlNmOA?oc=5",
+"title": "Justicia para Kariana: Investigan feminicidio de joven hallada asesinada en su departamento",
+"desc": "",
+"src": "sdpnoticias",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2020-06-30T07:00:00+00:00",
+"day": "2020-06-29",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV01QZU5ZVjJobXhYVWgzeVJmd2V4NUktNk5ieVV6TXgwV3UyQXBGdkhPcVJOZnh5X3pJNmR3OUdUcVdfWkEwaENOZ3Nxc0JhaUpyeEFqc2VOZ3ZjaUVTVXh0Zy1GUENLbi0xYkJJYWZxTC16N2Nab19adTJtQ2txMnNIb0pMRlI2Uzc5MlRMX1VnLWQzVmFTNXZDdXVlSUhtNUc5dFIxNXFKbzR1MDF2cUxUYVplWUVJZ01waw?oc=5",
+"title": "Jaqueline, Jorge y Jesús pasarán 95 AÑOS EN PRISIÓN por secuestro y feminicidio de Jessica",
+"desc": "",
+"src": "sdpnoticias",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-06-30T07:00:00+00:00",
+"day": "2020-06-29",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNakl1SUFoQmgxX0RvaDhIT1BIbkdHVmFHb2x6NWEwNEtnZE5YWWtXVzNFbzJxZG1EN0JNT2x2dHhZYjlPdGtsTGdWLWxvMGlxaTZJZEdvczJBT2FjQlZpaFBBLVhvQ19jQXZQbjlidEhGaVVXUWR1ekFJSUJpWXlhUEdJd1E2bUJ3Q2wtQ1ZhTFJEUFFDM0ZDN3dZY0QzclY2bGE1Q29sY3RIeGVSYW8wWnBGQ1VWdml0bkd6UnBqTQ?oc=5",
+"title": "Confirman feminicidio en Tomina, el tercero de este semestre en Chuquisaca",
+"desc": "",
+"src": "Correo del Sur",
 "lane": "local",
 "st": "reported",
 "x": "",

@@ -24,6 +24,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdGlqSmQ1XzRoVXJvd1VqVzJFeUdXRGpuOVNJTzRpMGtmUVZUWk9mUEZQVHRQN0lYZlBXMUo3Y3B1S2NLandfQk56dG9aUDEwdmloSHdFcGJRN2dFODZnNDJMdWR5ay1rSmFMVms3dVJJYVg4RE9kMGNEY1I4a0Nzb3pEUloxSXRZNjJyZEFQODB6aXdBRnlteXlPVHppQkNRX1djRzlnVG14X0NSclcteXBDcjZPRTRNT2w3V3ZlRDllS1MwYmQxbmg2RUNBT244VXc?oc=5",
+"title": "Familia de Paola Moreno presenta pruebas rumbo a juicio contra presunto feminicida",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQkpuSmdwcmJrM2FIUzVWeXZSVWNNZDN2ZzNyRXNsNTh4eWhwTlZnNFVfYm9fT010Qkw0VHM0NEdOQXg3UkFBbm41YVRYdENhZEl4bjBwSkZ1emJObWR0Yk9qS1NaOERNYVROLXdTVmtsVUlfbGtyOGhza0dkNlhoTDU1ckVIQjlWclVHSE1fbmhyQmhQOHR4TDFRNlZqM2RSTmxtYnJfZDJDa212dGhyX3AxTkV4a0RJSFpWOTdmUkVtVmJwSDZBWXFlbi1oQU1ySndJUQ?oc=5",
 "title": "Mauro ‘N’, líder transportista de Cuautla ligado al Cártel de Sinaloa, es detenido en el AICM",
 "desc": "",
@@ -100,6 +112,30 @@
 "title": "Guerrilleros que habrían asesinado al periodista Mateo Pérez fueron neutralizados en Briceño, Antioquia",
 "desc": "",
 "src": "Agencia de Periodismo Investigativo",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLXVsUTI2MVFrMTlVWE1JWEdIVl81ZXZoRlQ1VFhwV2lzOXJENUotZllBMVVFS2N0bmcwVzdNT1FLbWxDWFNCbVJ2TmctOUlpTHB4dURxM2VXTjduQUtnUjhjVzNneFR3Y3RhdWp1RTFiT1oyNllvTEhmbkp4N2w5c1NpRFhVcW94M3ZnS3lhMHBScXc5a2w5S1M5WEh5SUdMQjZSOU1UUzVac3NTcFhic0lTNG14VTNDaG5jNHMwSnpmaG0td0RiTjl5b0NoYXgyUWY2ekt3UHJDcWJ6d0HSAfgBQVVfeXFMTWJJYk5zRkl0cEM0VUVic2dUNFdQanpER3hFZml3anRaX1RiMTZ6VXJkcUdXWWthTkcwcXh5SkxwOXpwUGQ1eGgxRDh5czUzandvMEZ3VFRvMXMtdnhKSFlzdnFpMmgzX2JKbXA2QmxDd1pOTnpFOVQ4dkUyVVJTNUQ3RV9na25aUFc0V21aRHFtWjhlXzh6cVB4UXJlLW9jT2RBRktxaXpTNXkwMFR2eDlaYXZDZGtEcktwZ0M2eHBwQjMxNU5TRUw3VDVrbGswTHZnWFpfaE5FTUwzUWNRWGxxUTBZMVdoQ1FnTDR1Uzg3N1V0NFVlOXY?oc=5",
+"title": "Detienen a ocho sujetos en Matamoros por el homicidio de Marcelo Vázquez, policía de Protección Federal",
+"desc": "",
+"src": "Infobae",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOeUpIRzZCTUFCUUs5UHFpdFIxaGloMzNCSWVVaWRLRklkcklLR1F4T2lid0ZlYmFiRkhLam9VZ2ZuejhRVXpZa090VUU2akpOcXlxY3htOERHa2dOZm1CaDVOQ0s3Nmt4ay0wWG5nTGtpUFFzN1FlbzFBQWluMmNNN0J5TEw2WGltOVlPZzY2M0JsREpQQVpIakhvSVE4LVhFMlJsUlFkdTNXNnNpdVhVcTB5WWdvcE5wMXNqejBCNXlTaWdNektXUWRYNW1KZ21XVzgzMjY3X29yZmczaFVqMlRHazjSAf8BQVVfeXFMTTdpNElfWHNCS1R2Y0c0dDJLNVR0QUY3U1UzbTlXNkFVbWxqODU3dXJka2Ffc2VaTmJQYXVTQTRIWHNId2RHZVNLMXlmdmNoejRZQ3piZG9ZWFZidVpmM3BoR09OY2xCeG5XXzgtYl9vdlJnUHR5VWcwTE8tdXlzTi1xcGFQcVdwaHRibWdXRTNWdENlZ2RUejhTUFhob1NIQl9iMnhqLVVRMUhWb0hqeFBfOHE0Rml0R0pMTG83SFh1WldYYmJPUVdybVlSOGcxYW9lVWNEMWVvNFRHWWRMN2NQa2VVZ2cycnJidktDeHBEUXhxY2VfZjNoU1ZINE5z?oc=5",
+"title": "De exalcaldes a candidatos asesinados: la violencia política que marcó los años de infiltración de “El Barbas” en Morelos",
+"desc": "",
+"src": "Infobae",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -204,6 +240,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaEYwVXBWOHR1U1hHSHpMY2ROd3RCamMyWkFoVHUwbFNxOWlWYWxRZ1ROMWU4RU92ZU4xZWhIeXVzVElqd2Z2eG1IQWpTcEV3Z2poZWt6djh4UkJ4TGVJZl9wTGxabW5SVjNwOE94RXBBN2RVT0xkV21FNXlmTF84RWkwUmpOTGvSAYcBQVVfeXFMTk9BdkhDdW5sbDlRc3B5TkRDNWtDZkZFTEx2OFpkaFFXM3Y0Qi15eHZUdnpnNGxlU3E1ZEl4d0lVQXNUWkNmMnotTWxucFBqNWJSdi1ic2E1dTlWTXlMRWxRS0Z6c3FnWHFIcTZmZnZqME9kVmdGa1ZMRzd1NTgyZURzLXY0emRr?oc=5",
+"title": "Suman tres feminicidios en menos de once días en Puerto Vallarta; investigan similitudes en casos",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNeEZVREI1RXQxQjRIRlIxNXJNS05WQzFiZVhhSjdUWGYwVnRtTmN2Mk5kQ3ZkSnFzUmdUeUpkMC1zTmJ2Y0xERnNHclRMUHhIV0RRRzZqRG5vTjVmRmFpSlFLamF1cTNXc05kYnphM2RJbmZGTVpKV2pYSDBuVlREblp6WEVsaVZjZzk2MnhzdkpqeGNBUDJjRWQ3dG4ySE5CeVB5SE5IeXdqeFpQcGFhSVNETFhsNnNtNmR2UzVUSGZZS0hhTWpqNkJEdEZQSGdrZGd4VWFoOUZndG44d0xXRHNzOWlKUDB1VEtxLWpSZzBNWF9IWmlKMHFjOW1yRUtaVWlhR3lSRlNPWHJzaW5wMmtRcWxWNFdnLVE?oc=5",
+"title": "DCS/220526/173 Logra Gobierno de Izcalli aprehender a presunto responsable de homicidio, en colaboración con la Fiscalía de Feminicidios y la UIIP del Edomex",
+"desc": "",
+"src": "Gobierno de Cuautitlán Izcalli",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaUVrN29nVmxEZWtpSUx5dHptMXNCMHMzOTk4ZDQwNkprZXpwRVNSLVlhSnFSMHVqMzU3a1NTNGZURUpnRVRvVk8td0lVQzZDbEtwTTdQRUJGS3piclZZaHFtc0hjOE9DRVladWtEbEQ4ZF8xVUl3U091NkhndTNRWUhCWlVFczB5akxUWkNnX3BTU25xSWlfZmpiQnc2c3M?oc=5",
 "title": "Juan Jesús González: \"Al Gobierno de Sánchez no lo tumbará la corrupción, sino el coste de la vida\"",
 "desc": "",
@@ -222,6 +282,18 @@
 "src": "ABC",
 "lane": "fed",
 "st": "alleged",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUm50OGVrNnQteEtRaGJvakxyM2JuVlEwd3JEWTVicjdmX1E3TEZTaGJ1RERuZU5NNjBtQzJyU3pPRDJuNGIwWmRLMUVlMWJiOUl0Tk5rczRsN2VnNlBVQWk4cy01dUJxYkg1eVNZVzViMDhudy1XWnMxcHJkVnZWd1h3eWZBSFlGc0tPYWUtY0M5Nmg3ZGJ5bDNPYWdMM0tWSzg0YjM5b3U?oc=5",
+"title": "Nuevo feminicidio en La Paz eleva la cantidad de víctimas a 14 y en todo el país suman 32 - ABI",
+"desc": "",
+"src": "Agencia Boliviana de Información",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2026-05-22T07:00:00+00:00",
 "day": "2026-05-21",
@@ -288,12 +360,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcWNvUWdTM1NDS0h0dnNQQjV6Q3lpVW15RGg5TFRuR0kyQ25PT0Zwb0ptX25FdDF6Ul8tRFBiZld5OTBBaF83VUFzRjVmZUxYNXdhUU5uN3ZjM2x0clpZTUxoRi1LTDl5NFdLcjk4TEU0UVduS0kxU2lUeTRYRDI1dDJIeWI2R0hNaFlFdHBVdi1sSURlZC1vOUxIcHd2eVNiU2YtRm9zR3hpSWVNNjN1VUN5S0xpLTY2VVZ4VA?oc=5",
+"title": "NL: exigen Ciesas y familiares de Griselda Mayela garantizar fecha para juicio por su feminicidio",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ3lZRHhlVmFOcWxDU3dBWm8wckhRckJEU0oycWVyT191RDQ4SFlaVWUxN2xzSmpwMHJjMGRXTVd6cUl3ZzdIWkNVY2tTUXEtUEdmckVkcjVzNlZCVDR2NjBZUHpZTHlKVmRycl9MVjZ0d0dPLWNzckpWRGEzV21tYjRVMTF2all4bzR5QUNGWF96SmxjVEdsaXF0M2tWd0dHczBIejZEaDVreXY1WXl2cGNRZDR1bW02b3ZMMA?oc=5",
 "title": "Por agredir a psicóloga del DIF, exalcaldesa es sentenciada a 5 años de cárcel",
 "desc": "",
 "src": "Aristegui Noticias",
 "lane": "fed",
 "st": "convicted",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMGlOdlIycmlsTl9YLXFwczNGYkJReWlySDBBdEpJLUxBZ01ZVXlpcXRBUzRLSVhKQXlLcE5scGxPd0k5MUtIbFJkNi1lMkVPdGNMempzOURHVklNYUdUZHg5OUdJMnh6cWVQSmJRa0tEdEo0SDMwS0NKVnJYTmhCTEtoTFZSX2hOR2kwNDhsdlRPYmhjdzVfMnFNN0JzbjlUaF9EblBKanB1VTRWLXJGWUVCOThoS3FMdlA0ZDh3?oc=5",
+"title": "Feminicidio en Iztacalco: mató a su pareja y le avisó a su suegra que algo le pasó",
+"desc": "",
+"src": "TV Azteca",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2026-05-22T07:00:00+00:00",
 "day": "2026-05-21",
@@ -312,11 +408,47 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTV2cThlQ3RzQVBBdjhKdjBxQWRIX3gwRW9MUDdZSEFsNHhSNmFMSFJEMm1MVThRekh4alk3TnpvYk02elFLbWZmZ1UwZjBuWnIxa3dMYlpHWUg1MkV4cks4QWNnRENiUXFzVENncXZ5WVRHS0c5amJoTEktR3g3NnlHOW91NldHTlJ5SnRyNnVKUTdGYTF6aVpBOGZIdXlkWUJVVVVxVjA3SFZJZlZJWkg3bVEwLXpGX0hzenVLVQ?oc=5",
+"title": "Detienen a sujeto por presunto feminicidio de su pareja en Iztacalco",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDMxNEg0THhQR2J1MUlDUUtJVElYdVh1Ym1QRHdqbU5lWUdLSzZxeFpnaER2cTlOVHpnb2lYdkZlVXdNLThvQUNsT0JINmIta0ZIclJhNkgwZElVTWdCVkplc2NSdWR3NlVNSTJUOHdDR0xObldnU0xkb0FLQVpnTlhJVkcxQTQwZ1NXclh6TW5JcjRmdG9kVTFzU2xqdnl5YUhrbkJqdmVac2ZUZ0Fna2djOHBwbWtQVDU2bnk2bw?oc=5",
 "title": "Cae “El Mauri” en La Paz: FGJEM lo señala por extorsión y despojo de terrenos",
 "desc": "",
 "src": "El Sol de México",
 "lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUl9XVTl6Rm1OZ1ozblBjS095OUNMMndOdHI5R3FlU1lSTldLVDhwUEJfRmVwNzFtYzE1a0hvczJHUTBGdnBoaVhRQUFRekpPY2ZJUEo3TEFqa0FJS3hOamRscVd3SU90ZWszRWthR2x0OVhtNHMwUHU1TS1fcnlaajFfemgwUVZtYmtnb3VNLTVLLUFaajNlZHNfUFJiMmZZbUJ6UnAzVW9WVWhva0hFdF8wMmU0OFBXVXMwQVlzbXJ6SXphMkHSAcsBQVVfeXFMUGsxRlRZT2VDREgyM3lSSzM3aHJtN0FBeWJVNjJWSjhHUUFiWS1oamhjVlNLX0dIa0JHX2dIY3h4d1M1Wmd3U0V4VkV2MW9idi1oelpUaEpCTVFJVFJ2X3NXR091dkF3eGtBVjBfd1hfdmtmbW1MNXBuRmZCX3liV3NiZEs0M05jVVdtVV9wY0tCVmlqcjFVWmE5NUpqdFV0VlVFQ0hhMXVreEdLcTgzYkdhMHJzeWtYR1cyUDZPSVdSR1hDdXl2NlZqRkk?oc=5",
+"title": "Estrangulan a una adolescente en San Cristóbal; autoridades apuntan a un feminicidio",
+"desc": "",
+"src": "Diario Libre",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcU15Z3h6SlpCTDczTm5ManFtdDItd3ZNOHI0d3Rtd2t4dEE3NzJTQjdfQ3hCSVRfS1RQM2JBaThsMUI1MkhyTXZlNkU2Wm1hQldMVkw2SG5feWpfbkpPS2UyaGticUVhTkw0SE5oN2U3QWlUVERLN2FIMmFBQ1lKUUxUNzdrSnNmaGl6LW8wM193ZDlEWC01aEFnNFNxVS1pSmpKd0dyOG5IOTZEM0tuNHM4WDQxNVdqV1NNR1ZVdnRFZmpEYWdR0gHiAUFVX3lxTE5uMFZNQ0NBVThCbjNDZ00zdHlLaUJIdjFGX0NsZ19ld2FZejd2OXZGcXlIY2RmR05wekV1eGJMYnZycEIxcWlRYzR4SUtRR2F6UWVYTGZ2MnBrWFFmSDNEdWxySE5Bb2ExVlNGNzhqSFVsUzl2c1FXZWVTdzA0ZU1iNWxYMWE2Vm9OM19PTnNnT1R1VGJPYi0tYnpkejVNcjRmbGtWQ3dEWERaZEUzTkQyamd1V3pia0dwY3ZYQnFzaEVQak1RYWNDbjRKUVl6T192WkwwaWRtbjR3Tk43OXozNUE?oc=5",
+"title": "Juan Olivas, empresario y político de Naucalpan, es detenido por intento de feminicidio",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
 "st": "charged",
 "x": "",
 "pub": "2026-05-22T07:00:00+00:00",
@@ -356,6 +488,18 @@
 "st": "charged",
 "x": "",
 "pub": "2026-05-22T07:00:00+00:00",
+"day": "2026-05-21",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRUtpTXEtZE1VSmJsSWRvOGhBSUlFTXJIa2M4X0FhS3p3enNCOUtKdFBKY29DV295UHJZOXRIVlZTRk1PclNiZjVhVXdMSmVBeVBfcGhtZVZac0R5OHMxbmdEdi1wZDV2NTNtaDd6NlluaFlSN0VGTHlEeUNXLUZaOVJnYUlacDlOS0JKM2EyME5xQ1NpU3dzZEFIamh2V1BVRDY3Y2kwRXpVVlNIelIwNzFtQ3FONF9mT3d6b2FBZl9uWEhxRnVzU3NZMWkydw?oc=5",
+"title": "MIMP acompañará estrategia legal de la familia de Yahaira Sigueñas, víctima de feminicidio",
+"desc": "",
+"src": "tvperu.gob.pe",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-05-21T17:14:56+00:00",
 "day": "2026-05-21",
 "bf": 1
 },

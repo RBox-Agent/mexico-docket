@@ -1,5 +1,29 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOZDQwcFNlLUdMZEdaU1YzYWlpREF2TDZIN19VbEpkMEFhUVpqR0J3b1BBUmVFYnVGRDI4S0ZYVTBaRDNGT1liWm04Mkp2TDVkUmlsdjIwNG1MN1RDSDhSVkl2Ym5DNGVIT3NrU0NiR3hvbHlmNEFGa2o0dmI5Y09hc2lZLW15NDlEaTBQSGpnN0J6U0RleFhQVE9DUlBoMUlDS2ZxNWRwWGxSM2R2ek1xTm5talZZVi1EY3ZBSWFhUi03bVRZSzlhVkF4b01rMmhraWhReHcxU2dwQQ?oc=5",
+"title": "Raúl Alfredo recibe sentencia de 56 años en la cárcel por el feminicidio de María Fernanda Contreras en Nuevo León",
+"desc": "",
+"src": "sdpnoticias",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQjZFM3dUZVoyUTNxZmVDTmd4TVFzTWpNZ1Vya3ZQMVg5UGFyRTZQOWFmNWNLLUlscWJ0a3E0VnJkS0ozX016Z0FkeFJlYlN5SXJGM0tmSXpEZEpHQXJGMHVwQzcwZjNNcVN1NUFlMVB3QkNvWEJUMk8zNDR1M1otakYzdFVrU3FvZVVsOHBaNFFHMm1JcmRHb3l3cWlINzh4VF9yX0VGMmNHMTFzaUxoVWtZRTB5RTludXFoOTBvZ3NXeVY2SEV2dzllQzFPdVZ1cjl1bWo2MVhPbVZVaV9j0gH6AUFVX3lxTE1GLTY5ZGlCNjFWN084cUhkVVdKZXVWZFpqMmpEeFRnN0JuNGhVbmRmMEJwWGVXVHZTbExxU1BuaUxvbGFtZy1sSjlKZk05ck9jX1dQaHBlU3BRVkJSdTRRZUJTTVRCNFhFSkFIY0t5d2o1MWY0XzF4Sk41QVRIbDNRUlFOalFja09RcFNEc3pDeEk4WWJIaDFJM3lnNlZWVHg2VmRtc1FCTXNydFN2S0dtdkp4SFlSM20wX3B0RlppR2dvWGozZkxxQmVibHZOeVVCU1FxQThQUWdsQk5nYjE2NnJtZC1sUUhlcHgwOVRIMEw2bWljdzJWeGc?oc=5",
+"title": "Quién era María Fernanda Contreras, la joven que fue asesinada cuando iba a compar un auto en Nuevo León",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLXBrOTMzVjJrNUtuRmNQNlN5d1AwYzBwczh1Um0yc2Y5OWctQVN4RzZlNG9RTmd5U1BRaGVDNkM1aHpsQXZrbVJoTlU1RUhEdHo4cUl3MXlxQ3d4MXFEbGN6RFItRTJMUmV6VXZ2REdKYjduZE5ZTHJMM2hxcVZyZ1U1NHM5d3JoZVFqVGJzdUpVYnVCeVRrQWVVdzBXbzVwTUJLYUNyUzdoVjhVV2QzblJWZWpzU1VpMXU1MGMxeXR0LUw1Mm1GUTFjWFVaV1hpWHdsUEdHdlpOVXVJT2tr0gHzAUFVX3lxTE4tc09nbFlVODFUUXVRSGZESzlGRkhya2Z0Z3lFLXlEeEdDNnZoX21McUpmSHlfUk40dlo1ZUhfTWhNUmVzMmpESzdtNmdJXzFQNFVwN210b1VieHhCLU9PV04xZzZpSTBhYWdYMFdfeDh0Y1U1ekVnOEtEYU54ZXJHaV81UW5MamJVZ05KeUQ2WGRhclFmSTBCTWN5amY3OVFXWVk5NDVyb3JBZFAyQU1rcVJ1WjNmU0dvMFpmLVpXZ3RMRk51eGpoaHhYTlF5NTdscFN3OFhScy1QeEU2NFVod2VyU0lnbjNXTEFmNmVDeWVIQQ?oc=5",
 "title": "Alcalde de Cuenca expone en redes supuesto caso de corrupción en empresa pública",
 "desc": "",
@@ -12,11 +36,35 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUzRmcW1EemtncUN1OEU3VDE2ZTJBTXJsMTcxc0MzSmdnb3lXakhkUVdaQkZYOXlFX2o5ZFFlWWZGb3NkN0h1eTRqQXgxSjliUmp4TExWV1ZTM0xqdGVucWdlczE4c2Q0REwybHlYbUtabWI2WkNUZzQ0aVo4QlFPcFhTUUExNENKR3NDU1VSLTZTeFpWcGdmUndjbzFzWFkxTDFGaEszRW03OWtNOVlXTl96VGVHNGIzN2hnSk1xQ2dEUE1GcFA0ejd2WEc2a1VqRUZSNGM3NkNTbmltWXNPWEJnTTE?oc=5",
+"title": "Condenan a 56 años de cárcel a Raúl Alfredo, feminicida de María Fernanda Contreras en NL",
+"desc": "",
+"src": "Proceso",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaGJBNFFzRjdPMW81TVRKREIxYU02bEk2RnF0ZE1lTEZlRkJrejlzUnRPcGFRbGYtNE1QQmtwa1pYRTVDQ254VkZBcTVYR3dLc19qY0loYXlrX1k4azJIc0lQSG5fbnpuTU9XQTR0SzM1S3MzTG5kcjFQYTFneVdBLUNZR0Vsa2FuczFQSWozcW9CclpuS09lbDlfRjZ2TGRlTGxrM3VHSUVIcUFEWjFPOFZLNl9MTlNacmRWWXEwV0RaWEoxbHY2eXlRSG1TVGg5WENuWGZ4TEpWa3k1QXd1SF9RZlJlZllkbWtXNWhGY9IBigJBVV95cUxQMzIyYy13UUoyems3WGdJSkpGVTQwVWNDWEp1ZzUtSFViY0xIT2ZSdnpvWENSZTlMWUNWZ3BoRFVhLXlFRTk0TWhDTnBjZUJocDBuQW0zeW1DRExXaDdkVnc2UDNERG40VXpfWXkyRjNncEpfWmdodVJ1QTR5UElFbDlwYmt5SThJUXZwbk1NaEhtQ2M2eVZ1eDJCWVRtZFR1YVFrUlB1Qm4wUmtRN1dkT0N6a1FkYXhobll6emx6Q0FscTJsdkRCRGRNUDBFZU9EVng1Z0Juczg2aGduSFF6NV9xZmttUXdMVllSelBxZGhrMXJDV19Wb2s2VEtZMjJqTGU3dERET0szZw?oc=5",
 "title": "De ‘la Chabela’ a ‘la posición de perrito’: así eran los duros castigos de tortura que recibía un exmilitar de la Sedena",
 "desc": "",
 "src": "Infobae",
 "lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKRnNsTVhCMnI5WEI3R2NLQTliZEdtMVFHM0wtMlZ6alBuVWY1VldIb3BzeHFTVUExRkZfSXZwUFpGTXJ2U0F2SUViYk5LVXZtTng0dFcwczhfcFlxNXl5ZHlRbjBaWC1fME1idzBKc1NzUEpQUEhLcQ?oc=5",
+"title": "Dan 56 años de cárcel a feminicida de Marifer",
+"desc": "",
+"src": "El Sur Acapulco suracapulco I Noticias Acapulco Guerrero",
+"lane": "local",
 "st": "reported",
 "x": "",
 "pub": "2023-09-29T07:00:00+00:00",
@@ -36,12 +84,48 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUzB1YkRubElXS2lna0RvMGIxbHRhQWRRQjVZRnFpNnJsZVo3TTBBcVRDTF9sUFk0ZjV1cnpuWms3WmdWTExWRjdxQ3hvZGRzSGZlQWx6a0pGbHMzaWRzTWtEUGVyY2o1aW5fZi1zSVlZcF8yd2l1NTkxZTJXSGhzZkRHbVN3VDhhaE1HbWpVcXI0cXfSAZMBQVVfeXFMTU9jSGRQcFljZEpkRUZCWlJadmJWUEVUMlJrNmdJUlhEREc1ckdEb0hNc0pPcm8xZEtSRnZjZEU1OFFJaXh1a1ZsOHpTT1lyM3JmWjk5RzdPc3lwMW9RbFZZWFZWSWNtcDQ4MjRtUmFQSE5jVjBiU3hkakhieWlDSHdBck95c3JvdWw1cDJZcXI3ZE9Z?oc=5",
+"title": "Dan 56 años de cárcel al feminicida de María Fernanda, estudiante del Tec de Monterrey",
+"desc": "",
+"src": "Telediario",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMnJ2X2xyZlBDTUlsZ0VHdGdhbmFZazM1QjY1OTF5aU4yc0ZINGtxZDhDZkRVdVpwaXQ1V1M1Zi1WQllqWXRRYjFMSnlyeUNyWTBsYUxJWllBM0toZlBGLWZRWFNKdi1yZWI0amllWHFDdk9UbnVMbjhQYmZiY0YxU2tCRFJZd1hFTzJOV1BmOG1OY19K?oc=5",
 "title": "La ONU afirma que las detenciones arbitrarias y la tortura persisten en México",
 "desc": "",
 "src": "UDG TV",
 "lane": "fed",
 "st": "charged",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVDlfR3EwT0lTa0RGWXV1bWU2b0JsSEk3azZKbTJtVVRrZ1hBNWRXeUhwYTAyWld4VWxpN2hhLThYY3VGWDNFWk1zY2Fjc2FfYjE4NHA3SWo3dlNhUWRHazhZaVk1blJsY0Zza0Njb3BFcDY3WGVCMDlBdDVjcE1jcUZtdXFvWnhsVGlLaHBrd1BoX2JpaFE?oc=5",
+"title": "Arequipa: estudiante asesina a su pareja en área de Ingenierías de la UNSA (VIDEO) -",
+"desc": "",
+"src": "El Búho.pe",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRlhqVWhDNkRTN0lZa2xZSjZqT3JwZ0ZxUEw0eDd2VUJpd05KTW1ZcXdjc3YzVmJlTlg3M3hoWjg4VWYybEtBdHpRMUoyWVNwYl80cko5N3VhbEIwRVNEVDdFdkRTQmhCdllmaWVVT0FhQ1AtMTk3b3lRcmE1SVJIVU90OF9VV0xoUTFpMDEtYlRZcXlVZWc?oc=5",
+"title": "Dan 56 años de cárcel al feminicida de María Fernanda Contreras",
+"desc": "",
+"src": "López-Dóriga Digital",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2023-09-29T07:00:00+00:00",
 "day": "2023-09-28",
@@ -84,6 +168,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPckxJWEhfbVNCd092MUoyNFY0YzZ4SkdXSWlibnVOSHNObFZYam9tdGVCSzNIWi1qU2JDN1d6cWtrTnFFdk1NY2lMM3VFUWRSNDYwenFzaXhQNkcwYVdsTjVNcm55OG40aFRaVUZBWWNKdk9YQnZaVU5fU29VbHY4LXVSekRFcl9hemVTRFRXY0daS3Bia3Bobk1ocjN1Q1N3cWxr?oc=5",
+"title": "Venganza por feminicidio: Hermano de víctima mató a su examante",
+"desc": "",
+"src": "Diario Popular",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMGRRbmRjN3FXS0I2Q3A4RDFudXlVR0FJN3JoNGNielAzQlcwT3V2SWcwcHU4TzlJZUFva0tSS0w0Q3FfQnBLTkU2Yk5yMEE1bFZjNTdId3RKZGw0U0FUSjZ1Tktzc3NRbTZud3duREJraTBncWpFYW5rU3JrWlpsLXdUWmVUODV4QnZRcXZWYWVhV0ptNkx3R0dPR0twSUFaY2o2U0RRZXZUV1ZDdjFiX2lGTEl1enlEclHSAcIBQVVfeXFMTkFpOGF2N0c1VnZtZm1OWFgxbHo0X2dhODA1SXlOaWVKaEdsNmR3QWJBZ0Eza0pER1JFWnprSmFsNzVRdW5aQVdOQTRaeTJsSGRmSS03anZJaklZZDNGRUlzckh6eDNIRWE4X1pqYVpuVWxWRHZvZm5FVF9NNXowNW9FdUV4enl6eXpCQ1pFLUM3SkVzYWtpQzJmWEVHdDlfV1BjMzExbFFWbHhJRDZfNkM4RlJYNUU1VHJXTk5Xay1lZ0E?oc=5",
 "title": "Sentencian a hombre hispano detenido por narcotráfico",
 "desc": "",
@@ -91,6 +187,30 @@
 "lane": "org",
 "st": "convicted",
 "x": "Other / unspecified cartel",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUEdLcDRzX2hWU0JNVE96Rnh2V3JSd0s0LUVMQ0w3emlwWGtuU2ZlWWhWd3pBM2l4TjVFcks4bUlPRXo2aENJczd4WkJaWEFkN0ZXV0FGaW5NSHZTd0RKYVhuTmFJYjI4Y2FCb01BbkhFenhLU29pZnBaQzBTU3QwMVhCWmdLNWZJbm5FODkzXzNrLTlJU3dfQUJlZ1pyYjlaLTVISU94aTd5QlFEV1ZLY1RFYzV6cW4wX1lqSg?oc=5",
+"title": "Feminicida de María Fernanda Recibe 56 Años de Prisión",
+"desc": "",
+"src": "N+",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2023-09-29T07:00:00+00:00",
+"day": "2023-09-28",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTBwZW94MldIdU9fZndYQ0VGVi1fNXRZQUVtb2E5dGQ1VldZenJrZW96b1Y1UGg0OVlESXF5VVB4SjgtWlZJM0h5Uk5fRGY3ckREbk9sVW4ycm1oT2p4NmNZc3VhczlocFdPWVphbFlXbUdERTBvdVVUR0lVNUYtV1BIOHIxX0hXVTFoaWFhUnF4S3g5N0tTTElXc3loVmpMWnZhbTFqYjl0T19aUTFwTTM0b0dGNXJ0dDJHR05uMXg?oc=5",
+"title": "Feminicidio de Ivonne en Naucalpan: Fiscalía de Edomex busca a su agresor",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2023-09-29T07:00:00+00:00",
 "day": "2023-09-28",
 "bf": 1

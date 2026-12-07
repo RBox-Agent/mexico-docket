@@ -84,6 +84,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUnRpQjA3cHdhUnRBdnBxNGlwOWtTOUdXc1Z4eEVWR1NRdF9uLUwwdUdyQldJZF9mQUxoaWhMX1UtMVhLdm14c0NBcENYSGwzcXVUaWNkY0JOaEFPY2lVdF8xODgzd1lPTUs2TWpVNW9DUWx6T2RkUGVNekNTSlpvYzIwZUl1cjZzSmRv0gGLAUFVX3lxTE9abmhvSDhrb0hQSHN2NTNPMGRJZzNTbXdzdFBhSzRpcWtiTEdpVzUtcGtPOXcxWDNoUzI2MVFyMmdudllKMlRQVlRpaUFocjRLWjJoMm9aNzdYOE50UWRCR2E3Y2tsQkF4dW5fOGplSktfS0JPSDBMbl9tZng1RGZVb1pHNjNlelp6cFE?oc=5",
+"title": "Detienen a joven implicada en el feminicidio de su mejor amiga en Veracruz",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2020-12-04T08:00:00+00:00",
+"day": "2020-12-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxONW9SVzd3T0pnd0czbm5iNzU4X3JSMzhZUFdYY2JzejhZXzlXWFJNaFdlYXNtamdJMUtsRTFQakEyVkdJTHBDZTVadWFfeENTc1I0WE5JNi0wMjkxbGRjdVFlamtsazZHd3NqTnRaTnN2QUdEemlsa2JEMEcyeWlDVHUwSWx6WUpmOVNnYXFvMHd6WmsyZEFYUmxhaFFMWjZqZ1VxQ0pLUGlMQQ?oc=5",
+"title": "Ratifican sobreseimiento en caso de feminicidio de Daniela Tapia",
+"desc": "",
+"src": "El País Tarija",
+"lane": "local",
+"st": "cleared",
+"x": "",
+"pub": "2020-12-04T08:00:00+00:00",
+"day": "2020-12-04",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTGktd2N6VGh0bm1yb1lvQmdGN3M4UjVlaW1MMmVoM1A2ZEhqeHBPQVVFVXNQN0xzYUZnS1ZEblpfUzVJWFA2TW5LU0JHZnFGTXdEWFd1Zl9Ba09pZERESkVZWVM1LWI5Rm0wNnNPcXlhWlFaaXJzVzZHNTZLTVRXNFQ5NldTd2kwU2cwZWd4UVR1MGlsSnRtMWtqZlFlalFjWjZmQnA4Vk5NQQ?oc=5",
 "title": "Despiden agente del OIJ que habría sustraído ₡13 millones vinculados al narco",
 "desc": "",
@@ -108,12 +132,48 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeDNvMnFLRjBhWnNJNzRZcjdpUVhuRjUxZkQxQklVUndNSmxua1p1TUczdURReGFPYmhCbDF6ZnVRcmRGdml4cGF6a0xRb2M0QzZ5c01xTXdMdFNwemc2YTBLWHlhc2c3SXJHVEQ1VTRJSHl5czNrSjRJS3V0UVo2M3VHejhFd2FrWmpxVElmYl91U0RGNi00U3lyMlBnQS0wVE5ZcVlXWjVzMVRZM3BTRllEY2cyMmJM?oc=5",
+"title": "Este reportero fue a cubrir un homicidio en México. Posteriormente se convirtió en víctima",
+"desc": "",
+"src": "Los Angeles Times",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-12-04T08:00:00+00:00",
+"day": "2020-12-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc194bWNaQjZ0ejhwc0oxVFQ0TnJlZVM5ZnBvbHVVa00xcG9NLTBidEdBZU9HXy1McTE0WVlyU1FUalB1ZUNDejdZMW5fMHVYNVBKd1lkd01oU3RZTDFpUFVUZDctV1hUQjY2N1h6U0FoeFRhamlJWHFFM2ZzdlFHQ0pYMU1Qd0hQNFZ3ZUhPUlgzSjlDdngtZzJvSTNVZ0h0SkMyTFFKQjFYZlJodUk5Ri0yM0VQVE9zclVF?oc=5",
+"title": "Feminicidio de Eva Morera: Extienden prisión preventiva para el sospechoso del crimen",
+"desc": "",
+"src": "La Nación Costa Rica",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-12-04T08:00:00+00:00",
+"day": "2020-12-04",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd1dNa1Y2bnNsamtXR0NfMmdJOVB4N0RiaWJQTlRwQmhZNFZzSHhOWXJpS0p1NlY3d0JKOTMtdklkdHpiYmxESmE5dVE2OUd3UFk0U0FpYmNrc3RIVXNxTWxjdjRQd3pzcU94QXZGUzhUQnVja1hPWTZRQ3lzNmhJdkhzTHJFNndhaVlHMER3V2xGTU9NbFkyZHJNbFAwU2I2Wm5MN04xczVpbUVpQmdwRDVZOFJyVkp3TXJXOTRR?oc=5",
 "title": "Jefe de Policía de tránsito amenaza a periodista de Canal 10 en Madriz",
 "desc": "",
 "src": "Radio Corporacion",
 "lane": "local",
 "st": "reported",
+"x": "",
+"pub": "2020-12-04T08:00:00+00:00",
+"day": "2020-12-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbmg1Qy0xdC1ndHVrRDJwS3phZzhkSmc5eHY4N0JBT2V4YnJVMC1peEhuMWV5dldrcG5OTXZESG9paEZPWUhYVFlDODg5XzYwbHktRzFFZ2dBVGcwSnJGSTZRM0tJWV9iQ2VGRHotV01MLWliS2c2OWlJZ0s5TklsMTJ5OEFobDg2RC1BaWFsMDljVDJNYWRtV2lnN2YzaXpYVWhhdGY4ckNCbjkzZlhhZGNMTzBpSFNCY2FGdjZwRlBUOFVwbVJPZTNDN0IxQdIB0wFBVV95cUxOZ1BBV2tIY3ZVRl9Wd1ByTm05VzBlWlVPcmxDMm1ncklTZ1JsVVhMQkRSamk2T1d4c19mWXY1UllaU1k3X2tTOTJoRTRyTWF3aFg4WEJhMnRSR0R5d1VVS3dzaDV3Q1hzc3lTV3lVemRNenNfZWIzampwQ1N2bFQzVHVQLVd5WGpreERETmJkU1Fqa3l2T1V3QmVySS1PTnBielV6MHVrN2x2SHU4eldPMnVXajM0RFg4QWZjNHphaDI2NDRSN1A4UUNYR3BBT2t2d244?oc=5",
+"title": "Detienen a presunto feminicida de Karla, profesionista egresada de la UAEMex",
+"desc": "",
+"src": "Reporte Indigo",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2020-12-04T08:00:00+00:00",
 "day": "2020-12-04",

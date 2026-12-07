@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNQlhOM1lFQkNxZHpoNHJPb25iUC1tZUh4TDZFTFhfZjdRV0RYcVBjS0FEa0RyZFdnNi1jdG9RbEpKOUQ5ZWpyRjZaS0pNOU4ySklLV1oxQ21yZGJqWFgtdFp3b1hKZm1lX3g5bUxtV01INkJiWmYzMzBnRjY0cWZPcVNHeDdTVGU2RU16dTV4Mkp2VjE2RWxRdkdiaFB2VmJRWDdEdXZ6ZHBnaFRFcnNPU2tVNUhqMVJoTkt6RXAwcVlPWExlMUJNNU1jdC03aGxEZ1ZMLVZ4SnhVQQ?oc=5",
+"title": "Detenido el novio de una embarazada mexicana que fue asesinada de 16 puñaladas en Ciudad de México",
+"desc": "",
+"src": "Univision",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE11dnNuLVM2T0VjemI5WE5KenM4MUc3VWJyZUY5V0I5bkNOUG1tWFBmSmxNeHFCQUNDN3dqdmtiaGVxYUJYMklwRzEzMS05OUdnR3N6Ujhkcw?oc=5",
 "title": "Se promulga la Ley contra desapariciones forzadas en México",
 "desc": "",
@@ -24,12 +36,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmRzd0bF9wZ0M3Qll5aHNZbUUzRkc1dWNyREFYUnR1aVY1YWY3b1ZOX1FnYVczejhLNThzTHc4M3Uwb0J3aW5EM2NyTk1oM2pLOGxGUEY1RFlEX2JIWjZneXU0TnRmbXRPS3FuVGc3dmZERWpzdVp4Q01R?oc=5",
+"title": "Fallece \"El Pata de Queso\", ligado a masacre de San Fernando",
+"desc": "",
+"src": "Eje Central",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51c2lhelh1eFBSLXdGQlZRckN4eExfU2JOQlp3cDJUeG1HXzg5MmxxWElDU0VXN0tCRzRqWldfLVd2amtqZFUxLVVNd1laZXdCb3BBUWl0a2VfZkFiWlJlSlJaeFNGRlpiOUpiRFFTSTB3QS1ycXVCQXQtbHBWUdIBkgFBVV95cUxNOWwyTFZoNnp2OEg3c2N2ZTBvMmh2Q2dBRWV4WHdLT3BOTDZOcloyeUdqNkZGZEZTeHFlelQtdUJLZ0pKR1Q2bkYxelUyUHpmV0tYdWVnNFdUbFRHYkotZTdad3BXWllTZXk1dENJRUZaSmQxYWNCU0YyTDBCWE5Gd1hMZzFLN3hCdkZvWDdkaU5RQQ?oc=5",
 "title": "Un líder ‘zeta’ acusado de la masacre de 72 inmigrantes muere días después de ser detenido",
 "desc": "",
 "src": "EL PAÍS",
 "lane": "org",
 "st": "charged",
+"x": "",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdTFrQVZxMFdFNXVIMFhZMGwxOTNyUXNPLXJuSzJNM3RtT29ORktHVTdlbXJVM2dCNGZ4aHdORzRjZnFYZXQ0b1NZQVpnVGR6ZVZLeHd1ak95UUhiSDRZZmN6NWlTbmlNd1EtYnF4SVlXSDk5U04xb2ZqdEtadkFCVnVSWQ?oc=5",
+"title": "Columna Rota: Mariana Joselyn, el feminicidio que debe cambiar a la sociedad",
+"desc": "",
+"src": "FrojiMX",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2017-11-17T08:00:00+00:00",
 "day": "2017-11-17",
@@ -43,6 +79,30 @@
 "lane": "org",
 "st": "charged",
 "x": "Zetas / Noreste",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdkRCbGdvYUJlSHUyekN4cUdwamZyX2tHdGd0NTJtVkh6amM2XzRwYkowaUxYRmtLaVR1ZThrRFZGcHo5QnlfTlE2ODBld2Nlbnh4SWNIaDdRTzQwZEJPdXIydVpXX0REazlhS3VTNlVsb0xsR1VkZHBnMFdlNTVHc2h0NVhNbzJ3UlAw?oc=5",
+"title": "Uno de los herederos del cartel del norte del valle",
+"desc": "",
+"src": "Policía Nacional de Colombia",
+"lane": "local",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVUFyLWtLVTdKVmtVSnNadks5dHdKRHE5Qk9ZenJqT1lPRUhMdm04REp6U2xmY3k2WWxsWnpQWEhxZ0ZkNU1QNkhDZWFpanJXRWp4dWNrUW5pUUhUblBReTB0dHN6VktvZkU3UDZiY1FrSFNYczhTOWNTLVdSeDAwMWlKT0RJUW5sVU13N0J0M2Q4T1BTY0RmTUVB?oc=5",
+"title": "A la cárcel hombre que asesinó a su exmujer y madre de sus 11 hijos",
+"desc": "",
+"src": "Zona Cero",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2017-11-17T08:00:00+00:00",
 "day": "2017-11-17",
 "bf": 1
@@ -96,6 +156,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeldCUk0xYTFvb2M4LTY1N2tWb3loSWJrTnVqLXZ1clBhZDdLR3ZGYkhGMnNLNl92T0NIQ3c3UDRsMnp5aldicVNNT0puYXhlRHhPRE5yYURocl9JM2NQWEpxQm5ueHZCR1JIMlE0SHIyNUJXNkRyS2FRVElqS1VMNzRqcTJrXzcyV1BGVnpVa3dsWmEzNktCamJKaG5HMlItbUpMR25rUTnSAagBQVVfeXFMTnpXQlJNMWExb29jOC02NTdrVm95aElia051ai12dXJQYWQ3S0d2RmJIRjJzSzZfdk9DSEN3N1A0bDJ6eWpXYnFTTU9KbmF4ZUR4T0ROcmFEaHJfSTNjUFhKcUJubnh2QkdSSDJRNEhyMjVCVzZEckthUVRJaktVTDc0anEya183MldQRlZ6VWt3bFphMzZLQmpiSmhuRzJSLW1KTEdua1E5?oc=5",
+"title": "Detienen a “El Chivo”, presunto asesino de Serdán, Puebla",
+"desc": "",
+"src": "DEBATE",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcW5ZTHJzMHNGQmVubTZwamRmbDYxUHpNaEdXZWRHa2lGMno1VWQtd3VqbFJkaUozUndibkpPa21XYlprNWFBUEU2cjdxZU5tNXBIMUt6TnEyN191UkFJTUhFdGpwMllpMjRrajFZUmxYWDBmWTRoemxyMWZCQXhGX2NNM2NqeHRpSFRja1pUSkVVQmhIOEdRWlp0UkN2b2dudDJ5dGN3aEVXZVlkclRtZjRB?oc=5",
 "title": "Capturan a \"Diabla\" en operativo narco en Alajuela",
 "desc": "",
@@ -103,6 +175,30 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS2wwWWowSzBvSVk1N1lybmV0Mmc4TWp5dThxVmw0SjU1Q2NyQ3lJOUlsSU56U2hnUWVyb3FWS0tBS2tJbFk2dThGbU4zdGJ1SG42d2duRk12UVNqQUFzS2llN0Nidzl1c2NHZHBNVWFUdXhGdlItMkkyb2ZKZGNKNjg3ek5LTzEwQlRPYWNUb192dkJFUE1lQTNfdk1taXdEQjI2cjJmaDZTS1dBMVQtdEtndVgxWm4zMFRfc2VqQdIBxAFBVV95cUxPM3RpRHV5eUJtVFMtVUhuVmpRdXk4MFJ6WU1BX01pdEFUZ1NzbHdJc1FQTHZ3UUFhZGREZGF3UnJxUzVSY0FnVThXRUFiZk1mb0xGSkF2Q084cVJzN19WbHZldmxHT2NPWUlRTnR1dnFuNTA0NkpNQ0Z3NFlPemtLbWtOUzY2MWxNaDl0RHdhQXdJd1ROWlMxWkQyc015VXVZb0RKTjBhYzM3LWl3TXlvY1NwcGZmMUQ0TnVrNHhiTVlQYl91?oc=5",
+"title": "'Lo dejaron ir', reclama la madre a 70 días del asesinato de Victoria Pamela",
+"desc": "",
+"src": "www.noroeste.com.mx",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2017-11-17T08:00:00+00:00",
+"day": "2017-11-17",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOaGZRU2d3ZjdtYTlxTXlGY2dKY1JBSE11N1YyXzYySFU2RVVhT1BSWER5QkxaSVlKeGJKQ1YwbEZSa2hkZEwxTzIzSGxCTWJFc0tBR3JIYzlXY0xtV3RLUWZ0Z0IyWnU2SnNPZnJBYm9IZTdaTDh1bWxKSU1pekpkdFBBNUE0M29zYVhobzNxOHVjSFNoUUNtcWRUTnhTVmVueGM3d3M5ckpURFY5UVM2Sy1iM0F1ejJXR0cyWDdwR0JGcENGcmFRZDRB?oc=5",
+"title": "Muere “El Pata de Queso”, presunto autor de la masacre de San Fernando, horas después de ser detenido",
+"desc": "",
+"src": "Semanario ZETA",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2017-11-17T08:00:00+00:00",
 "day": "2017-11-17",
 "bf": 1

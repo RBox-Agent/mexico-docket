@@ -24,12 +24,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ea3RrZnpuUWUtUWJ6R3R6dExvYzVYbjRyNm9vbmNJV2dkVmhycGVKeGdfdEgwa1p5OEF3eEp0anBsVEs5RDB5VTNybTYxc0RGek51R0YtNHZ0RDQ5WGZjZXFpOHFWLUE?oc=5",
+"title": "Dejan a libre a acusado de feminicidio",
+"desc": "",
+"src": "Norte de Ciudad Juárez",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2016-12-10T08:00:00+00:00",
+"day": "2016-12-10",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2c3M0ppc2FGakJLWGNsSjB0dDFMSW9sNDJ6SUxsTGJ0YzV0bGYwZS13b1lCQ1RUY1lJeEpHOHY1RVJ4Szd0S3drblFXTEE3VlNaSWFZa1dwM1JTY3BsM3dKakE1bkxuemliTldsdDJiYzUtbFdaRVNWWTVzdWNBWEMzRQ?oc=5",
 "title": "Asesinan a periodista en Chihuahua; Fiscalía investiga",
 "desc": "",
 "src": "Aristegui Noticias",
 "lane": "local",
 "st": "investigated",
+"x": "",
+"pub": "2016-12-10T08:00:00+00:00",
+"day": "2016-12-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOenJlbVZadFJOQTR3V3pSSWhoY0N0bml0X3VpeGxZVDRxRGlsbk5KYmRGMy04bVY5bkhhbXJEVWF5U0poNDhKc2FtdE9LUjJsVEZVeXRaZFBvYm02NjNCSE1SeGtZdXdlTGRsWnJHU0pfS25NV2hJZHhJMnBteUUxcTNwRnZTRFhNVUJYTdIBjAFBVV95cUxOTmkyOUdQTDJjb1VpMUYzb0JtZlBvUGM0a1h3S2tqUDJlalVUYzdUM2syNmVaLWRkR2dFeFNDRXhqcUdndFNmRXpnV3VVTEk3d2l3XzdxVjVWNE00ZUNfZWc3a0t2Q29vUUpxdEdDRlU4cXRDU1lMX2ZwM190c3Juei1kMVB3cVpRbWtQeA?oc=5",
+"title": "Encierran a tres hermanos por asesinato en Chihuahua",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2016-12-10T08:00:00+00:00",
 "day": "2016-12-10",
@@ -67,6 +91,18 @@
 "lane": "local",
 "st": "alleged",
 "x": "",
+"pub": "2016-12-10T08:00:00+00:00",
+"day": "2016-12-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOWF0bkRaSWpTckQxYlZEMVVndkswdUFVUkJUR3dwQnI0WEdTUHhmMGUybDlxZ1Y3RmdrZjZSbkw3Ty1PVDk1MFRUV1ByM2lEcVFLSmVLODdYWi0xTEx3YjNwZ3k2N05jV19VTzY5NkxDdU9qa2hSZ3ROOTk4ODA1MVdqREZadUVHRTlZM2t0UG96cktjQ3BucEtBNldpcXEyUlc2MVdPeEdnMUNNX3c?oc=5",
+"title": "Guerra contra el narco en México cumple 10 años sin lograr promesa de la paz",
+"desc": "",
+"src": "UDG TV",
+"lane": "local",
+"st": "reported",
+"x": "Other / unspecified cartel",
 "pub": "2016-12-10T08:00:00+00:00",
 "day": "2016-12-10",
 "bf": 1

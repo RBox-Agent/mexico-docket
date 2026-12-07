@@ -60,6 +60,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMVROZEc2VGp6Y1lUdlNDQVY5QzEtdkhLaXF0bmRSVmZMODBQTlhScUVtRFM5VFNMcmFfWkJrY0xhbUZ6alhuSkdBYlVHSmVYSk50NjBIOFVhY3lkakVNVVhMM0hQUUM1Y0HSAW9BVV95cUxNZzM1M3FVS3RaRWlSdmlRSmp2dlZGSEhkRTlndFJvd1VlajR0QVVKekdWeno2bWdlWWV6UmZWVmhjWVlZR3d0UHQtNmYwbjJrR1VCWGV0SXlnWEJQanRUOHpnd0FaeHhrRmUzTlhMMzQ?oc=5",
+"title": "Masacre en Tamaulipas: detienen a 12 policías sospechosos de participar en el asesinato de 19 personas en el norte de México",
+"desc": "",
+"src": "BBC",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2021-02-03T08:00:00+00:00",
+"day": "2021-02-03",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBzTFIydjNSTGh6cXZNc3VrcDBQQW8zRlY1T2JBWTNSZW9YcjZHM3h2TWJ0STg3VHdOaDI4bklUaEJlamVadUZ2RWZVNjIzcDZWTC05UHBTeld6MlpyREswWDhEeFp2Y2ZlejF5RVF4dXVPcjRtMkZYQjUzOE4wck0?oc=5",
 "title": "Asesinado defensor de derechos humanos en Cauca",
 "desc": "",
@@ -78,6 +90,18 @@
 "src": "Expansión Política",
 "lane": "fed",
 "st": "investigated",
+"x": "",
+"pub": "2021-02-03T08:00:00+00:00",
+"day": "2021-02-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQM3dTa19hS1EySWNLbEZxODQ1aHBmbTVHbWxXa3ZJSFU2TkpJMFFReHA2MUl2UHFVUWdqQ09kaTdvVFBBdnhtUXRfSmxreHFSSkVVaDgzX2h1ek1ycVpXWXdXenZ3bVZFaU9YZlFfM0tIcEpqWmRfZnB5eWlhNWh4NlpxUdIBgwFBVV95cUxQdVlJVjNleHVSV18tdUFyck9GMU80S1ljRVdIRFN1VG5Uek14bHo3WlBBRDVackgwWXRrUDhpRWhHdnpiOENRbHRiMUJ5UXZ6cmgwb3NKUEkzdVFOdzFGbDhZQ1ZwZlc5bHJkSG16NFVNSTFFQ1NldnUwd3FXTFIzYlFFdw?oc=5",
+"title": "Detenidos 12 policías por la masacre de 19 personas calcinadas en la frontera entre México y Estados Unidos",
+"desc": "",
+"src": "El Mundo",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2021-02-03T08:00:00+00:00",
 "day": "2021-02-03",
@@ -144,11 +168,35 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSF9zdFFVTERTT2lRWGtDcGRxdk04UHF0UWhpaFFWX09nZ3BndWJsbm0zWDFGcjNsU1M0bnhkT3lHQVhUcXYwZnhyRTBqQzhqUGQ2RlRuUk84UUprYTJxUlZTTUNPUmdzTUxlOU82eENVcHRQS1dQTExoaVkwa3l0NTRrWlpJM1pxRXNNX2c3eFNMdEw3SW0zSnMwaU9LUXhw?oc=5",
+"title": "12 policías de Tamaulipas son detenidos por masacre migrante en Camargo",
+"desc": "",
+"src": "laoctava.com",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2021-02-03T08:00:00+00:00",
+"day": "2021-02-03",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2RjQngybVo0Y2U5dUp1ZFVxbDBheDdfdC1kdlphLVUzdndseDJuZTNhVUx3dDFiVFMzcWgxcHU2TjFlODNwelpiR1doTUJZRlJTZHBKS3hqMTZsWlR6czNQR3h2dmttTXNTVFRocGp1Z3ctazE2VGdRRW1oNkhEMk9YV0pUc182WU9WblotRmtHTDdKQUpnS01BWmlsQ184SlE?oc=5",
 "title": "Detienen a policías por masacre de migrantes hallados en Camargo",
 "desc": "",
 "src": "Zona Docs",
 "lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2021-02-03T08:00:00+00:00",
+"day": "2021-02-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1ZkejNvX1gzcjlmdlZCYlVWNlZ0Q2dLZDBRSHpIaG5sNEdJejZzdjJmcmFkOXhneTZHTVhleVJ0RXBSazNDZ3JIeWkzdUM2dThZc2Z0Nm1lbkNselVVakRTcGFvUGxZUFZjVjc5N2l1VGxYNWFranhMN0JhTVZ6Y3hiNHRqVkhwWXctaHptX0ZLNnJGMUg4ZElHTlhkNXN3YUxwMjZRczFjS0gwZ04zZdIBsAFBVV95cUxPVFR2MDBXSEdLNklEeTZBTm83ZEhLQVlhNkw5M0Nrdko5RjNFZFJMMldMaW9YSWFJRmFvcjVQcHk1OGlSZHBMRnFIaHhTcmVYM19INWdFVURqbmw2Vm4tbGtOei1mdDRUQ0FJcXZyMVliNjhMM2Q2d3JWRWxPRTBIR0RyczI4cXdHUWFVVy1LQ1oxVVdhSEhzT3JKM2pQVTBaZ0oxdzVVUmZPZTlYV2JyaA?oc=5",
+"title": "Detienen a 12 policías por masacre de migrantes en México",
+"desc": "",
+"src": "DW.com",
+"lane": "local",
 "st": "charged",
 "x": "",
 "pub": "2021-02-03T08:00:00+00:00",

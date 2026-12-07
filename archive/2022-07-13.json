@@ -36,6 +36,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMTIyaklER0NGLU9JeENscU5jLVNjdUlYNUMzTy1LTk83VkxqMGRHVmtveGZIcUVGQTlqRjN4X1h4NVg0S3dtcG1GbnJsMGdhV1FXS25QMHNaRlhqX0d3ZFk4NkozSmJYNTIwVTlZN1FiZExWY05OeXdwNW9hamtpa21SWl8yYWxhNXV0T9IBjAFBVV95cUxOMk9FbHE4TFc2anhlRU9DZkZHekpCMEZHWHMwaWE2dllWUXdNRERfbjVlYVZ2YWVRdVNFZEJlcmQ0b0dWUXFoWlpUVWtxNU9pN0Z4SHpmRFFKaGxZWUlYTXA5R1Vkd0FwM1BBcnhRbTNnSXZRaVBvWUZlNEl0SXpJbk9IV3pjM2ZmWUtHXw?oc=5",
+"title": "En BCS, sentencian a hombre a 30 años de prisión por feminicidio",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2022-07-14T07:00:00+00:00",
+"day": "2022-07-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNOGlGS2VHb0xSMDJ0V0JCc0hkU0w0OXlySC1WU3hnNEVrWjBiNkh0a1FQTk1lN3U2b1A4Y2VrZ1NTdVhLQmNPcm4zYmM5aHFJazdjeTBQZXBEUnhwU1p2YjdTaUdwQ2tiMm5mVl90MVR5T1owZHppdjJydHdJME5ObnpYZlFhcEtpU3lsTg?oc=5",
+"title": "Feminicida es condenado a pena máxima: 50 años de cárcel",
+"desc": "",
+"src": "fiscalia.gob.sv",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2022-07-14T07:00:00+00:00",
+"day": "2022-07-13",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWJxSnM1RVktUHloci1oVThwUW4zTE0yZUFoZWtfX21lZzY1N1JkcURDeGdyWm9QSjFWWThQOE01SVFZSFd6aEdrUlY2eGc1VFZCZUdFMTl4WlBkc0sxdkpCOE52X09ldGtpYnFGT2FWRjlHTE81TTBKZ1AzckJMQ2EwLXVvbXBPZWhKRw?oc=5",
 "title": "Authorities say they have put the brakes on Sinaloa Cartel’s CDMX expansion",
 "desc": "",
@@ -113,6 +137,18 @@
 "desc": "",
 "src": "Infobae",
 "lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2022-07-14T07:00:00+00:00",
+"day": "2022-07-13",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNUHNvWEFaQ0c2bmxOUjdxdzlUWjRMNzBQalhoMk5RUWNIV212bnU0aU9XLXVsYklEbTh3M0dxSDdYREZEYnEza1NHcVluRll5SEprNFNXRFpidGFCMVVaWk1raG03VGc2bFhYbHNQUnBnMEhDaEN2WmVCMnZDNHVJUkxSbGp0OUlsUmhlSHVwQ2M5WFpUMW91QmRVbXN1R1lmUF9fSWFFaFhkeWRISUk4dldBZWxHZXQ4bENZb1FXOWQ2TGZsSnc?oc=5",
+"title": "Empresario italiano fue asesinado en México: su esposa contrató a los sicarios, dice la Fiscalía",
+"desc": "",
+"src": "Univision",
+"lane": "local",
 "st": "reported",
 "x": "Other / unspecified cartel",
 "pub": "2022-07-14T07:00:00+00:00",

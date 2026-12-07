@@ -336,12 +336,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRHprTDN5a2pPWTlJYW9lRk5zaWxibng4NEJ1dTVfdnE2X250WERETlRMazFlUmhsZ3pBVGRhdFVWeVVpb1haaXJHYVFZZ2hEbHpKTmx6Sl9Bek9MOWNxTXBrU3pYZF9pM2Y1WVpoZkEyZ2JKajdZVVMtYUlHd2M0NnV2WnhtUC1tTWxaNi1VRWtNQWxITVZDMnZnLWJZQUozUWQyVl9R?oc=5",
+"title": "Mella: asesinato de un líder de América Latina",
+"desc": "",
+"src": "Granma",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2016-01-08T08:00:00+00:00",
+"day": "2016-01-08",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUGRLRnVmZk01dXd4dGZaMEwwa1dYR2RLQWZId2lDRlFvU0VaLXpMNXpWblViNG52ZE9KVjhmYTh6R0lNdk8zUHp4TDZ6MF9tTnp5MVFsRTdvYk5qYVk4emRfakFSeEozNnFJWlpEUUFvaWhTcldEUGRMalJIa3lMUkllZ1AtbVhKOEZzZXBQTHVmZ01KbDZQNmFyWS11QTk3X0F5MFpn?oc=5",
 "title": "Mexico Hurries To Extradite Drug Kingpin “El Chapo” Guzmán To U.S.",
 "desc": "",
 "src": "BuzzFeed News",
 "lane": "org",
 "st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2016-01-08T08:00:00+00:00",
+"day": "2016-01-08",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSVZjc3Z2TkFhYzQ4eXdudl9wVkR1ZFBHdGhaclA0cndmTFlBbUQ2WHA3QVZIUGx5TU9jY2kwQlJHTEZhdjFlMzJwTE1jTVUzYkVzMXp6QjFiaUVHblFrMkVsZ3FjSjBud2RiZDJGMm1ZVzg5aTA3V0VRYm5QbzBiRXZtb3hFS0ZxZTB6Wlo5TUgzZjVOS2w4Vi1VX2pZVUY1OHFGVU9n?oc=5",
+"title": "10 hitos en la vida del poderoso narco “El Chapo” Guzmán",
+"desc": "",
+"src": "La Voz del Interior",
+"lane": "local",
+"st": "reported",
 "x": "Sinaloa Cartel",
 "pub": "2016-01-08T08:00:00+00:00",
 "day": "2016-01-08",
@@ -420,6 +444,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOU5sZmM3bjdISTZobDVlUEQ3X0lBa245OTdaUXRfajd5SXAzelVxRkl6M2tYRWNVeGwtTGtkZEhxbmpnZENiNW9qMVhycFNreVh6WEVTV1NYYjhGcmhsSXlsaER0UnVsMjhoWmJ3dUFUcUM5QXVCNEx0LUYwSFNpZC1ianRweWdhNXcyNFI1bk1idEhncWM3SkFXeFZwdTZiOHdVckJZWU0zVGRwWFdNYm1lVEs?oc=5",
+"title": "“El Chapo” es detenido otra vez, luego de la fuga escandalosa que generó una crisis de Estado",
+"desc": "",
+"src": "Sin Embargo",
+"lane": "local",
+"st": "charged",
+"x": "Sinaloa Cartel",
+"pub": "2016-01-08T08:00:00+00:00",
+"day": "2016-01-08",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRUotQ0ZQX25EdTkxVXpwTVI2ODJsN0xTODJZTFd0TVBZdkZYZXVxOWxtZF9JVEk2VXh4TmhNMFlNc0MtZ0ZKSXVFWnZKSm1oVGhLdzhaU3RlQzg3VVlNM3B2Wm44RnpqSmtmZm1ONDdraUFXWGo0eElFakhuNG9maWQxUmJSY2FLMDZ0WGcwbFlKZXhOZG5pdWJRSWIyS0cxUmJvUTI4SktJOEl6Wkd5RWZYbFppdw?oc=5",
 "title": "Empresario gasolinero golpea a periodista que denunció corrupción con el gobierno municipal",
 "desc": "",
@@ -451,6 +487,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Sinaloa Cartel",
+"pub": "2016-01-08T08:00:00+00:00",
+"day": "2016-01-08",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQjF2Tm0zVGR3dk5BSXRyOGdCRDhCejF6WHBwWGliM3ctTmNpU05BYlFwUF9aUmdHVGlpcUV2emtkOE04UTlUYWRMZ2Y0OWRKRWxOdHVsdFNiQUZzM3JYSGFfSjJvMnlfSTBXN0MwOG9rd3IwVWJiY2g3ZVh5LVFaS1RXZDFScVBIQVNMVTltY3FSbmlwY01tSFlxR3FWeDdJSE9ubm1fc0FETFRQT0g4VC1PQmRJMFpT?oc=5",
+"title": "Detenciones de capos del narco mexicano",
+"desc": "",
+"src": "Los Angeles Times",
+"lane": "local",
+"st": "charged",
+"x": "Other / unspecified cartel",
 "pub": "2016-01-08T08:00:00+00:00",
 "day": "2016-01-08",
 "bf": 1

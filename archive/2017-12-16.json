@@ -1,10 +1,58 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQc1R0cUkzSG1kMF9BZFFtU01DRnFrTlpLZ1ZGT1A5TFVVcnZfREtraVJFMGhZdHlTVWJJUUpKVzZJeURQMlNtc1dETFRZS296STczOWJITF9HNWhEMUlkVEVlSnJsQW1iUHhnb0pqTDl1ZWF5cU91c1NPMjVyaWIzZDgzbjhwMkFFVHZ0M2NCZDc1d3dMUnpsR0RtWTl6R2Rna1FLZDZsV2d5UWJmcjE3cE9QWGtsUC03ZllDYnFnYkxDQjZSR2h2ZnY2MVBUWko2eFQ1dzRZMms5Zjc0Smk1NWJB?oc=5",
+"title": "El feminicidio en Veracruz avanza con más saña y ahora, además, en municipios sin Alerta de Género",
+"desc": "",
+"src": "Sin Embargo",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2017-12-16T08:00:00+00:00",
+"day": "2017-12-16",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGU0JfZjZ5cjA5SU9Sa2pOZTRkS1FwZVZXMFRQcEs4cWpzRDVJOHYtM1VxaGREYVo0ek93bTZRRUJwdEk2MXRTOF9oNGJxWGliS08yanZYX2lRZTR5c0JaNkZTSFB3S3JKYmfSAW9BVV95cUxNeXFwenoxUFNFOVc0RFZ1UUpYbXo5NEthSmsyd2tKcmx1a1dZdXBrMnhTUEFxVUgyeVVyMXZSVG11UE9IMmpfd0g2VlV3R1N5V21EQnBhVDE5Q3pxdVpTLUpsczZFX3RzZWhUY3ZGa1U?oc=5",
 "title": "Panamá autoriza la extradición del exgobernador de Quintana Roo Roberto Borge, acusado de corrupción en México",
 "desc": "",
 "src": "BBC",
 "lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2017-12-16T08:00:00+00:00",
+"day": "2017-12-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUFpRMjZNSUR2QzFfbGlISVZXSzU4YkJMTWtZVWZTd3NQNXVRUW0wX3ZZMGxOM05ld1hxWUIyR0cxcURKb2pmcWxtMkpVMU00YjRLUEpVQ1gyUmxZbkVIalN6Tjd3TnYxakpNcXhFTGExa21WOTc3UmpuVHY3bkNwYm1HVGh0Zw?oc=5",
+"title": "Capturan a dos asesinos que mataron a un hombre en Belisario Domínguez",
+"desc": "",
+"src": "PueblaRoja",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2017-12-16T08:00:00+00:00",
+"day": "2017-12-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTVVnYkFjenB1SFNvWUJBS0dlbzRaZHJlcHVQMlJtbGQxU2dzTEJocWlIVUUtZGNGSVJ4S0V6RVVjb0E2VGIxejI1ZXhlMm5wRXU2RUxUWmRwa0Z3MS1IR3UxaWdMVkd6UzVqZ2V0bjBPVll1SFA5X2lIWFkySU16Vl9xdU9lRFk?oc=5",
+"title": "Detienen a pareja implicada en secuestro y homicidio de sexagenaria",
+"desc": "",
+"src": "La Opinión De Poza Rica",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2017-12-16T08:00:00+00:00",
+"day": "2017-12-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbDIxZ1gtSnBHaWxUdjBhVFJEX205VGRldFpvWkRMZDJENHdOVzNyNUp2SW5mMTdaQlg5VnJUcUU5OXBpR0ptTjZzT0pidUxuSFU1QXA2Q1BJdXhkZ0ZST1NJTXR5ZVJXQXJHZmRERHdtUUx4UXBQSENobk1qcWdGNHUwdG5EaWVvMjFB?oc=5",
+"title": "Capturan a pandilleros involucrados en asesinato de policía",
+"desc": "",
+"src": "Diario Co Latino",
+"lane": "local",
 "st": "charged",
 "x": "",
 "pub": "2017-12-16T08:00:00+00:00",
@@ -19,6 +67,18 @@
 "lane": "fed",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2017-12-16T08:00:00+00:00",
+"day": "2017-12-16",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWU9ma3NkMzNrMWFtaXJZTzlyZDBCUWloTXFESjdkempHajdGYVRXc3BUYjIycExkaFotcFpKU0FhM0pJUWNQV2RHLWtaV1VMRmJ4c0t0SURmMVA3ZFhlN3U0eENrN1V6dFVBRGEwNlBGT21WVy1oTHI5c2p4LUZmTlpNaUY5a2lZYU9CaDVaY3RxZUZkS25EVmZVQmhuUk9VWGZLVlZXSFFtY2JhcS1iT0hXVlE1ajZkcEJHbkMzdGlINTA4M2FV0gHMAUFVX3lxTFBjQ3BHay1YYWNhNjAxZnBvY2gyb3NVUzl0a2Vtc2tNMGpwY2hjMC13X1BwUGdMXzN1dHptQTQ1WmlpU2p5bTJRR2NBTXFoVHNrTk9oQzFRcS1QRFRvcTVOeEJ5N2pnOEdQOGVHc2Mxd29oVWdpVTA3NnhDaTczWGlCWDJxcmctUERJS196U3JoX2Z4d0huWFJJZjhBQksyNFY2bDFoeGFqQlZWa0VtMU5panp5cEtNQlFnT2c3b2E1WmJldkx5Wk1INW9scw?oc=5",
+"title": "Tres meses de prisión a acusado de asesinar expareja en Los Alcarrizos",
+"desc": "",
+"src": "Diario Libre",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2017-12-16T08:00:00+00:00",
 "day": "2017-12-16",
 "bf": 1

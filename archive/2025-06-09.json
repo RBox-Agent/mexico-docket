@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSTlQYUhabElTVTEzX3AweFY2Mzl2YWROaVlOQkxmZk1BeXlDOHVubUxMSTVHcFpmY2ZTUFV3MktrVElybURWR1o5T1RELWdCMlBUTXpiTlQ0NTY5b1V4bHI0dmppd21vS0YzZEhCZFdUVjlGY2JMODV2N2h3VlY0XzhESzBNWGhacUswRnBaeHFJWjNpeEZPZHNKS2JtY3hoWFBGQWRtMW1XekxzSjU3SWwxQ1BqM2pITGc3V3o2NXhUUGhjbXZ2YW1SY2JncVZWLWFkSg?oc=5",
+"title": "Cayó presunto feminicida en Iztacalco; la víctima fue hallada en hotel de la Miguel Hidalgo",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2025-06-10T07:00:00+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOLVdjRUw3Tjd3eXgzbTg0LW1wajlFd19NQlJfZHFNSlFjSEdfZ0xEbGppUmJ1S3JWSWJPbHRfX1NuNEcwZlRSYVJSLU5ONFVhZ3g1US1HLWpMTDllWS15Y2VadjdJd1g5S3NrTGtSZVdtV2VVU2p5T3VLdkFSRGVlbTd4bU1SRDlhcmRKamFmMjZqUjZBd3M2ZHBCTmVpR0h1bllNcGRCY1J6cllmcklqa2I3cC1Jb0RocnJ1NHJSLU14b2wzOHNzSktlWHJkMVp3X2NEWDVJb9IB3AFBVV95cUxNWFhCMTNMdlJQR0ZRNFRlb2VLX0VLalNySGczWTdXYlpLUDBMTjZkRG5vR096MGxoSmsyX3JLTVNleFFWMGVsNTZoSENUMGVsN1JOejUyajdpNUFPNFFpREtoRmJDVW10dzlVQzEzQndUcW5UZTV4cWJadm5JTF85NG82OGJ4R0h4UVg1enJCel9OaTZRcUpTdzR1MjhxNWZHbExhVzdjZEdOVGg0R0NvNUVlUmZuNGxJN1k3RlVKaVFhYTdaa0tMS3JfWmd0MS1nbFNSQUMtN293STZR?oc=5",
 "title": "Los presidentes y primeros ministros europeos que cayeron por casos de corrupción menores a los de Sánchez",
 "desc": "",
@@ -18,6 +30,42 @@
 "src": "Punto Norte",
 "lane": "fed",
 "st": "alleged",
+"x": "",
+"pub": "2025-06-10T07:00:00+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSUJSNmZhcy0wUG1SMDRYall0TVR4RGNPeXdEbThCYThJdEpDaDVqX1NrMkQxNlJVQjZwVmJqTWUzNFlRYkRMMmFPWW1lclp2OVFLek05M01Zd3pmZ1I2OFpPYzk2TV9aMDU1Y2JvSFduNzJPV3V5N2l0a0J2Um5ZNE1HUzdGeUQ1dkpJWFJEUS1HYlRLOWtwVjd6cDhESktwLWZSMy1nbXRkVmtxSjhQanFQNENNcjFvemxxV3ZvaFJJZHAyODVWUnlUX3kyVGRGR2xYV3RIbmbSAewBQVVfeXFMTTJwN3dyNjJyaGhCWEZnWERvNmNqSlNOQWZhenFNODVZTkktVlpWdkw4X0tZOXBXUFptWUsxbEM5cFBHM18wUE43Sk11WHY1WnFhblZtV0hyUjVtalRIY1BjRXVGMnF1ZEZKTFoxak1jc3J2TlMyZW9faGh5d2wyUGdtVThuV1R4aHM1d29nSHlSWjR4Yl9NSmxzWFdBU0hEREJVMzR5RTUwN1l0NFpkRVBrVTZQTVptTkZkel9lQXIxdXBvR0Zld0k4di1aTklWRFoyMEozVVVoOTFNaUR2a2RYSm1faHJxOWxqcEo?oc=5",
+"title": "Condenados a prisión dos hombres por el intento de asesinato al periodista Ciro Gómez Leyva en 2022",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2025-06-10T07:00:00+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPZDlWUkNQSURYRXQ3MXJBaldsbE9mQU8wSHBSVlNBNVM4azhvdzBZY1lTSGw1N1Bzeld3WHZxTDFTZG5zN1pVM2loOXRQWlQ1OGpuRy1LU1FrVTkyZGtJN00tdkoyOWdFVUpRTTMtSmI4aXVpc1pQZU4wbk1icng1ZDNfU2ZFQmNOcVdqWEhMTjZEZVhOYUY2Sy1VUU1tRE03TG5KS2hzczUwcWpON3Nxck9nNHFyY0R6M2twWXBadFZLbnhPdTZnTXNyQlFGSG0tM1VBZVVVNUdWZw?oc=5",
+"title": "Condenan a 12 y 14 años a responsables por intento de homicidio contra Gómez Leyva",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2025-06-10T07:00:00+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPclQ1OXhnVTFvVkl3M3E2bU0tb1kyZTFSUkxRUnZEeHVzVmlteXFVMHBIeWdOZGpvYVlKaDBzODE0MGJKVGNsYkcyY1A2VUVtNkZiVlF1SGNIaERRdlJIMzJ4bXU3VFcwcThqaHV2eDAwdXpWRVVyLV8tbUUtTkxTR1JMRGtpRDd6YzMxVVZ0Y05YekU2WGtDMTVCSmg2V0t1LUxiSkNDbTZvSy1DLUcwWUs2MVFxR2dNZ2NibW5SbWI1dVk2dTZnd1l0RDBRNmdWQkp5ZTNIR0NoU0XSAe8BQVVfeXFMTkN3OE1WUUwwdno2cnAyZzFROWZnYWZGU3kwMmxUOThielFFV2JjNXZDSERtVHAtcFBzV2xmZ0gyLWdUSDhWOXpyWTZLRTNFNTd3eDZSNUd3SklNdVhWa09QcC0zX0l5NXUySGN6UEZETGRsZWlaU19JTmtUVGFjelFfcWw4QS1fTXhZOGM0eFgyZWQydkVaSFdoVFRnVURvWjMxQmhlU2cxN3NJVFNpelFpalFmNjlaTFc5ZE9oY1RBaEh3dndpdTVtMkcxQ2NwZFNVQnlKUGlIbjltYXJpS1FVSVhPdkhQM1FlSllEQWM?oc=5",
+"title": "Detenidos nueve exmilitares colombianos por el asesinato de ocho soldados mexicanos con una mina antipersona",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2025-06-10T07:00:00+00:00",
 "day": "2025-06-09",
@@ -43,6 +91,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2025-06-10T07:00:00+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVnQ1bE9WUHV6N1prQmEwc0hHcVdYalFaZlRzSmtCYWZ1YWhFQUpoNHFndUNnNGR1elM3V1hjVWVEajhVaW9wWFluQUNQSnNYdkdoNk95VzZKLWhCMUFUMmN1UEZ4OVRKVlNRNnNNeUpkSmpxZEd6Nkl3RDhzejdNdjllVHhDaVdrUi1vRVVSMEVlZlNNYjN1MlpxdXdpYXpucHlvVHhtR1VHR2hOZXdJZk1MQ3FWeHVhb3E2ZURFWUgyalgwZ253T2R2QTdxSGM3V3J5MzhHM010Wkk5N0NUczZCOFQtdw?oc=5",
+"title": "¿Quién Fue Dante Gutiérrez? Matan a Periodista por Asalto en Tlalnepantla, Estado de México",
+"desc": "",
+"src": "N+",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2025-06-10T07:00:00+00:00",
 "day": "2025-06-09",
 "bf": 1
@@ -116,6 +176,18 @@
 "st": "charged",
 "x": "Sinaloa Cartel",
 "pub": "2025-06-10T07:00:00+00:00",
+"day": "2025-06-09",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM3p2NzJ1NGVOcDNHRG0zMWpZdTBHR1JqUnl5ejR6ZHQ1aVRHNVFQVWRVcC1jWFVsbjI5WHAzdmx3MFp3ODdrVDVHT3ZRVXpFN0FSUFNLMW1rbTZ3Uk4xZmJMN2M2aU1MUm9pX1gyOTY0SEVPT2REa2JUbDNaaVpEbC1uVTU0cldtdlNCTk1KWkdxczE2czM3dkVmdW1Talo3WXVsVlZ0bw?oc=5",
+"title": "Fiscalía logró esclarecer feminicidio ocurrido en San Cristóbal",
+"desc": "",
+"src": "Alcaldía Local de San Cristóbal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2025-06-09T22:15:33+00:00",
 "day": "2025-06-09",
 "bf": 1
 },

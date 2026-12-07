@@ -1,10 +1,34 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE94eUFhRlNqYTZkaDhkaEFhQU5BYUFldW9YYlNndEZsV3BQSmFoYXA5NWtUbUxJbTRIWkhxUlhTcU5XY293Q1VIcU53d2thcElzOGhQMmZxZw?oc=5",
+"title": "La UNESCO condena el asesinato de tres periodistas mexicanos",
+"desc": "",
+"src": "UN News",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2019-08-16T07:00:00+00:00",
+"day": "2019-08-15",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiQVk1dTNORVAxdW5sYTVDVlBLSG1xNVdPZkZORHJhSjQyMXN5a3BVN3Z1a3NTWlF4UVZvOGtvd1M2Ti1yeWM4QW5INFVsUWFxUEJpV3l6R0VkMU1oaWQ5WS02QkR1QW1KbDNUMC0zTk5VZ29maTd4RA?oc=5",
 "title": "Mexican Cartel Leader Jailed in Buffalo",
 "desc": "",
 "src": "Organized Crime and Corruption Reporting Project | OCCRP",
 "lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2019-08-16T07:00:00+00:00",
+"day": "2019-08-15",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSExybEJjX3RvbV9hVjE3YjhsLU1KRVdJRFJXLUhkZXVCM0Ywb08tYVRCU29Wa2NQSV8yMHNHRE1qaXpqXzhBQnUwV1hMMGFIWUowOHlkUGpFYVZYcGsxRjhDdmxlR29sN05xYTduQUxoLUZ2LVZ0MTV5UE02OGpjbnphUDFmVVE?oc=5",
+"title": "Masacres del narco que las series no se atreven a contar",
+"desc": "",
+"src": "eju.tv",
+"lane": "local",
 "st": "reported",
 "x": "Other / unspecified cartel",
 "pub": "2019-08-16T07:00:00+00:00",

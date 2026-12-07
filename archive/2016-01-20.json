@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WU2pkTmVsVVcwWFBPV2Nsczd6REFTalUtR2JUUHdnZkNfSC0tLTI4TVVmcVpUR2pMZU54Yk0wb1Z0WWlNTVhUSGFqTFVLbS1hRkNOeEkyc3lWdHRYN3dpWFdISFlZeWNKWWFRcnNiR0Qxb1JOSTBHSWU2cw?oc=5",
+"title": "Detienen a dos jefes de policía en el Estado mexicano de Michoacán",
+"desc": "",
+"src": "El Mundo",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2016-01-20T08:00:00+00:00",
+"day": "2016-01-20",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSRHB2U1J6ZWVncmY5VmZGUGt1dHVUbWJoOXZlRHY0SnQ4TTlyWGJ4TDVsdS04SVJFOHh4cm1NcDZqVk81UGRVUEtJMVF2TzMwNFgxT0hDclVMb0dkUlJYWWpGTGZRSHlqM0VpQUF3a3E5X0NWUGR1TW5B?oc=5",
 "title": "Asesinaron a periodista Ricardo Durán en Caricuao",
 "desc": "",
@@ -66,6 +78,30 @@
 "src": "El Universo",
 "lane": "org",
 "st": "alleged",
+"x": "",
+"pub": "2016-01-20T08:00:00+00:00",
+"day": "2016-01-20",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdlJhSktZOEpFaERnd3JCcnM1MmZ2ZDRWSEhWckFuOHhwUEFTd1NMaFZTeGFvUEdPY1VnZ25UOTZtemg0a3JYVEY0cWFWQnFsR2lRMEE3ZHNRVjBZUl84Z283dGg1T0Z0OC1NLUc5cDhVRE5IT1p5ZHZtMmdfelNkTmtzSlFLSzJXMWZPQkpyNWFGaE56d2V1aFFYV1J1UnRzVy1tb0NpTmRmczdubE9Kak03NlRIWkx3S3hPYQ?oc=5",
+"title": "Opinión: Para los carteles de México, la política también es negocio (Published 2016)",
+"desc": "",
+"src": "The New York Times",
+"lane": "local",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2016-01-20T08:00:00+00:00",
+"day": "2016-01-20",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUVhKcVJxWXNILXlJTjZ3WjBGWGRFbXdKeVJhaUFFaGlUOFh5WVY1YUVGZU9QR0RORHItYTU0V04tWHQ3TzVvbnlNZG9DeVREWEdEOEhTOTNVOUdpYzBtWWFtUWhrTGYxdlJjSkpVMkQ2OEE5YUNYWktreE5qUnlUUEVCX2pseVoybE1tRUcxN2wyNklNY2I4YnlXWERqMjhsa0QzSklfUjVQaWpTTlFpLTNnd2FnMU8yOUZINFlxcw?oc=5",
+"title": "Las advertencias al diputado Guízar, antes del asesinato de su hermano",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2016-01-20T08:00:00+00:00",
 "day": "2016-01-20",

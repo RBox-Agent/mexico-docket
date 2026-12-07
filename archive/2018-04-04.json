@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOc1cxTnpOU29ucmJVRzh5c2NDR0dGRlZ6cmNnOHgzRWNGTUNFam1IN1d5d0Q3bDFpVFVhTFlyNXc3MEl1eHluNVBMZ0hUZS04bWdCSDRzSUU3R2ZOdF94OG1OOGg3a3RpTzhiLWdxR2N5VEhKMEwyRXFyQnZ3TG1IR1hVbUtVM2s5UmNZY0hJRkNTdE5PSzJrNTJOYTZPYVEzVGU5VDJUMGdYanlsTXMtQ1lYeUpvSm1WamNVRnZrYkMyTlpfNWVDaExPYThoZ25M?oc=5",
+"title": "Le imputan el delito de desaparición a José María Sosa ante caso de Paulina Camargo",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-04-05T07:00:00+00:00",
+"day": "2018-04-04",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XT1E2RWdnLW5MNTBXd0FWUGNPZ2l4cWNQNVd0d0FkcnIxYnY5N3RuV29XU0h2aW16R2FMUnNuRGFOT05XdFFZbkVNNExYSktBS2ZRNHVyaVJFeGlVUHpMNmZsc3BtLWkyYm5LcVUtdXZzUQ?oc=5",
 "title": "FBI Offers $20 Million Reward for Mexican Drug Lord",
 "desc": "",
@@ -19,6 +31,30 @@
 "lane": "fed",
 "st": "alleged",
 "x": "",
+"pub": "2018-04-05T07:00:00+00:00",
+"day": "2018-04-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmlDSnZESkZQelFRbGI5SVBKZHpOOWxFSTdJcVdZWi1tMFYxNzRIVmVJTm9Fd3IxTFNkNE5QRU4xWFhxNGV6a0E5d0h1MWdOZUJzLW1DRjRPaHoxX1dZOWVDSGhJcXl2M20zMGxPWXA1ajVoS0pRb0prMXdaczRpME9hWm0wRDR0TWc?oc=5",
+"title": "Detienen al \"chilango\" por masacre",
+"desc": "",
+"src": "Periódico AM",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2018-04-05T07:00:00+00:00",
+"day": "2018-04-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmVRME45N0tMVWh2REZlWnZuVS10X1RRaFVyR2s1RTFlY3BuS2F2b2hBaUJxYjlraHFNUzBEQmxXWW15OTRuWEVxOW9IdXd2Y2k5bW9vN1hDYUtfckFwREdDOGRPcnZmTDdINUg1M3lYQkVtNm9fVVJXWklPUGg1dGphQ0xiNnM5eW9sOWdsMGo4QQ?oc=5",
+"title": "Caro Quintero: Ya no soy narco... déjenme en paz",
+"desc": "",
+"src": "El Horizonte",
+"lane": "local",
+"st": "reported",
+"x": "Other / unspecified cartel",
 "pub": "2018-04-05T07:00:00+00:00",
 "day": "2018-04-04",
 "bf": 1
@@ -65,6 +101,18 @@
 "desc": "",
 "src": "El Comercio",
 "lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2018-04-05T07:00:00+00:00",
+"day": "2018-04-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVXBXWE0yNjJxYjVWTFFpeEpCcjgtODhRa2RFVG91MGotMi1GaVAza0E0OFpRTlEweXBtWGZoNVBWRXlmcUY5bWpON0NMTjQxR1VKOENUWURjNUNjcFBQWXRKOUpXZHFCUVJpU2pGX1BWWGtsVzM0QWVxR3czQTZEVGFZNHBQLS1IaVVtYWdjeFduSGhWaTQ4WEJWRGxERUEyQ2hzSVlINEdYMk8tWU93dXhXZkFmaXN2eW5BMFU3ZzJyaE5YOTd3LTJ6aERzQQ?oc=5",
+"title": "Inquilino habría matado con piedra a mujer en Tepeaca; irían 26 feminicidios",
+"desc": "",
+"src": "Ángulo 7",
+"lane": "local",
 "st": "reported",
 "x": "",
 "pub": "2018-04-05T07:00:00+00:00",

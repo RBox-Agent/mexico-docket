@@ -12,10 +12,34 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWEpqZkQwc2FIelN5d3Z3TnNoaHR5bXN2X3hvM0dNYUJEaXB0VU5sR2tBY2dzN3dIdG9jTmJpOHk5Y0h4SkhqVHRhUEN2UlN1WVJaQXE4RlQzRXJQZTMwLTdyOF8yaERUWm9EcEpvbmQ2UUR5TzBDODBDZ3FMTDNadnZJeHdCVjlkdGx4NG9MbjJmdVBJbkNTM19zdWNpSTBLVFFabmZRWFhWcWJQOGpRcGpRbF92MFlZbHJjRnpzU1k5dlpjQTA3aXkyQ2o3Wlo5Nmc?oc=5",
+"title": "Detienen a Sujeto por el Asesinato de Sus Sobrinos de 10 y 13 Años, en Albino Corzo, Chiapas",
+"desc": "",
+"src": "N+",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdXQ3ajItQjVkTjNfWEFjNUVKLXJIeWt2Z2hRQUZ0S1o2TjZjRmFUV0ZHM3ZJQkJQcnlzVFpVbTU1VUVKMkMzYldyOFdienlWelNtSW9nR05HSDNYaHVKTjFTRTd3NnJhSkdla1JYcUIyckNscEpsekxtUTZtTGZSWTIyOEtrSkpReTdtSVM4dmNUZzQxT0VtZnJuOHVneV9qOTFKQkRhNTJGRTY3em5pRC00a1UxcUhhX2pkR2JPdmhRZXRWdXNicHNoV2h6UF9DdXc?oc=5",
 "title": "Familias señalan fallas en búsquedas mientras desapariciones en CDMX aumentan 42%",
 "desc": "",
 "src": "La Silla Rota",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWEVDR09Bbi1WbUFVWXNmM1puUzNlcnJsbVQtbDhRWGJPcGlYUkdKeDF0NlY0UG9GSnY3a3FHU0FTdkpwVFNScVozOUFKNGMzOExmdUpvU0hzTlIyV1lYRlN2QW9tNEpENTBQWW1zMzI1RXBieXRXaHJ4UF9mMVZRY1BSblZaUTE0ejZETzZ6emhUNVBJTnpRaHNQRjFmUXQ0UzIwY1NZLW1oNFBzb25sTDJ5X0FrR2JHbC1fQzhfTkJQN2h3QzBnUno1YzBaclh2bzFF?oc=5",
+"title": "Netflix estrena serie documental sobre fiscal de feminicidios en CDMX: video",
+"desc": "",
+"src": "Dallas News",
 "lane": "local",
 "st": "reported",
 "x": "",
@@ -48,6 +72,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNmYzSnNjYkdfRlR3WU16OEg5eld6UGtvQk43QVg3R0w1a3RVSWNCemxuTW9hc2phdUxUbnBVbmwyVjNEMHBsUTBhRnVvMTdyVXVMekpSX25EQzBKb21EWlRHZ04ycG9wU1VoLWdnS2pqWW1YclEzeUdyZE84MXdDNjRiSm5rTUVNQUM3ai1WSmtQblN5ckxqcXhjUHFTY2gwRmhlMGZXU2pQZkFIeVRRWEdNU0ZncHRZeUw1SFo3aVNpTTlpSmNCc0ZnbW9JUzJ5cGhwSGl3Mm43Ui00NDlF?oc=5",
+"title": "Acusan irregularidades de CEDHNL tras feminicidio de menor en centro de rehabilitación de NL",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPamI5VjlsOXJ5WE9seU9aVVVJbHpKVy1kYTA4RmZOV2s2LUdFMzNzVmxvSEdqeUpuVUt6cGZ1bjdtdjktYTYxZE1pM0tVTC1tcFhkSE1NWDJYTS1ubENramNtalM1RmY3SjJoOUV1ZzdPWkJCZzlNUlZXbl9oNlJWMzVzM3BMcnRQdXVXaUZYWWloZXBFdzJnZ2wxTm1mUmRkQkFmaHNxRnIzMTZTU2RaNGtUZmFTbzNHZUNRUFVfQmF4ZGpoWVZDQkxPTFJHd0ZCLXFwTWdaMXlrRjloclB0WHF3?oc=5",
+"title": "Estreno de ‘Los asesinos de Colosio’, la serie que entrevista a Salinas de Gortari y familiares de Aburto",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcFUtTVFpanRFMEpLc25GTEVaZVA4eGk3Vk1VZmRiZVUtb0VEbWc4WHA4WkxwUERYaVJCb0NNalIzN0R1YS1jVUhqblNzcmluOGFTTmNRM0pDc2hqZVBaY2pmVjFhZmdpQndNQVJvNTMwRGJrcDgzS2ZEcXhiSGtXQ0dFSnV5Tzg0SnNVSGtoeWt5eU1IWlE1b1JZV2NScnJFZjhHTTFPQi1GYkppRzhHdzJzZTNhRGM1elo2NUNuWGdTSllaWnpQVHRQTFJ4X3F4WXJxNmk2emhTckFPUGtldEh6MU_SAeoBQVVfeXFMT0FtcFZQSm1kUnBzWU8tc2l0Y0tHSkF3VkpUNHB2N0I4c2tkZExMZkJRMHBKYlRaZkV5dzRneU1PNmI0RHpzT3lxeHUzU1A1dFBvZXN2U25FMDg2NXIxLVlGN2ZkTDJ4VEJYMXpQYVo5clVkYkNhdElrR0pjYjZLVkJ4TXRsLTc5ZEF3TS1uYzlWTWhxYjdPc1BsMWhUVmh0RjNhSTBCQzFrVGtWQ29MTm5nUnpLNUxneHhZTURUUnNnUmZUX0R2QlRQOVFXM0FsdGZWS21ZaEtvMEdYUWRRQmhiSE5LdE5oYVpR?oc=5",
 "title": "El Gobierno de Cantabria paraliza los contratos con la empresa implicada en la trama de corrupción de Carreteras",
 "desc": "",
@@ -65,6 +113,18 @@
 "desc": "",
 "src": "EL PAÍS",
 "lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWHRNTUFUUjJjV0lUc0didkxWemNYRHdGZ0M3cnBreVJDNFozeW84dTQ3R3l3VURkRVpZLWhiaEhSVXQ3Sk03dFRaeW1PZ2hUUXlyM0ZfbFltX3JVYlBsUFZUb29sb01UajNVUjhsZ20zX21abEtXUTZFNG44VUlTTXRLaDItYjg3WkJkQVFJSkpURXdTVkRqMXpHcVZnNnFHcHhHTlFwWWYzaWpwRlZpc1A2NXJLR0p1ajBBSnhONGZYY0NHRzExSVg0cGZPcFI1STVGd2JEbEIyS0NkMWF4cW9wc1ZnSjlKeW1LVw?oc=5",
+"title": "Fiscalía anticorrupción investiga denuncia contra juez de Parral por reclasificación de feminicidio",
+"desc": "",
+"src": "El Sol de México",
+"lane": "board",
 "st": "investigated",
 "x": "",
 "pub": "2026-03-11T07:00:00+00:00",
@@ -144,6 +204,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPek9UNWhrdUlNWEx4Wm41VjR4bE9ZTUlNVnJzU2lad3V2T2hvR0tqeHRBTnBUR204SWdPWEhGdVhTdjVpQ0NoOF9ManBMYVNLdGNBZGVHc3VaamhxRThlZTFuVGUyczlRUXdqUVd6d1RNdGdjWm1ZYVlQa0MzdkhrMjJ4YlliLWVvblEyalpMQ0FacmxDU3lmUlhhQ2NqOVdYaDlPVHNFV1NKQkNrNnpGMHdNSU9ndHlsRjNEWFdMb3o4RjF5bGZXaWhYVWcwTUdGR3VQODgzekVUN2VEVFAtanl5WHgxaFNmeGpaM1ZvNzBnYjU2SHZ4cEVvUzctQnNzMnJWR00tMNIBmwJBVV95cUxQUUduQW1XdldvLWQzc0d4S1RJRFNObG9SamwtOW1LdXBzcGNfU0FWd3hGRmJtQkowTDVlczRjcVhMVmRRaHpuZ3BpWmpyZC10cVZXMjBIRzlFTTFsWDhRNTRZdWd5aS1YS3dZbVp2RHZ6U1FEQXZtMzhlOVpkREwzcUNIb3NjWjMtNHFWRE1HUllWRDZtQ3dFOFdRalZFal9OMGdLZ3FSeEFabW5aQjJWOC0wYUtfeExyeUdIVTh5eFduNVFDZU1mZ0R3bGtobl9yWXo4UEtSZFE3SFJFOUttNkQ0TEJLNlk3V2ktU2lGUThyX1RvMlR2Nkhqa2JfQWZlOUp1T0JLZ2VEeUhVc1JGNlVFemtxN3d1RWtJ?oc=5",
+"title": "Fiscalía de Morelos investiga amenaza contra Karol Toledo, una de las alumnas de la UAEM hallada sin vida",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPS3V5dUJHTk9haVJ4OXdJdl9HOTNXQ0lBcXo2djdsUVRRd0p5UXd0NzlyM0tLdHQtRTUzRjVjODNZUURhNmIwelRqaUNpZzlOa18zU2ZJVU05WDV1ejlHSklHWndSb1pabHV2T1pVMjRRcnZKdFlMd1hHMEkwQzZmSnJMVVVuamxRYWNUUUdCb2ppTmVZT1VWUENFN0NiM29tTU5NLW5NVm5HSThoVzlmXzFpckMzOC1CeWdQUFI1eDYzQnZuUUFRSjZkODN0RnlNYk1rcU5aUzVaQWFGY04ycnQ3dVJwOWdRZlNPb3dsTHRLSXIteW84Sk16ajZlRjBZUUt0LUtkSENrZ9IBigJBVV95cUxQcDlxWm96V3VaaTlwTV9ibDRqbVIzb0cxVmRKakVLVUpvci1MczNOZ01CX0Y3X2JyelZYUUZPOWRZTUVleW5yUGVCSnJidTgtZ1k0aUlzR0NQQS1vLUw4eDBEdjdRR1A0N2o4QXJKRTl3UjNoTDJNV19YWDk5WVJBbHc0ZjA4U2VTclhxQlo0Tl9WT2RjNDVoX1hMNElrT0lEX0xOd01kQmpNN2JYdkZZV1NHU3haWUxHZXh6N3RuU21Dd2ZrWkZUWG4wRmdLdkg2azVtSTctc3ItUWpTUEgtRVFfbGNjTTBjMjh4aEJZZmdaelNsSWEzblY4V21oM0VKWXhwc00wRnRUZw?oc=5",
 "title": "El triple crimen machista de Burgos destapa los fallos en el control de los agresores: el detenido había sido condenado por secuestro y abuso infantil",
 "desc": "",
@@ -168,12 +240,48 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOclUxODljZjhEMS1zWWZrTEEzTExJWm9aRk9rWVZsNXJjZVFLV0Y5Z2FPbjc3RFBvUks2MlBGbjNHSTJETjFQQk4yeWhqbXVvRTdITU9ZTUtsQTlVODh1WlhIT2V0RU5YdUlOQk9nVnJvVklkejJBaUR5QnNxb3JIbncyek1QX05QLTdhV0V6VEg4ZmM?oc=5",
+"title": "Familia de Renata Palmer, víctima de feminicidio, alerta de reclasificación del delito",
+"desc": "",
+"src": "Grupo Animal",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-03-11T07:59:50+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ2t3SC0wUzZDWW02dWRvUDE1VjVfZlgtNWxXZk9Rb0FDSHVVemxvNE9ZdFJaNnVPTlNPaE51NEVYUC12UktzMGRFZ0xRZHhVbVRoUmJPRFNUaTFuTjFHMnJ6MllWdkFFSUM5N3VMTFFxRTlDcFY2dGdrM1B4eld2U2l6MVNxX0ZxWEd3WDdfUVhsaXhUMm10R2tn?oc=5",
 "title": "Rescatan a tres migrantes y arrestan a cinco presuntos secuestradores - Norte de Ciudad Juárez",
 "desc": "",
 "src": "Norte de Ciudad Juárez",
 "lane": "org",
 "st": "charged",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbzgyZjZXX3J1RFkwSHlnS3pyaFRHUkNKeHZkWHRRb1pzaFNoaUVoVUFmUE82dUtfLVp4Z29BUVpFRm4tVnRoZE1McTNUT0o2UlRYLWlwZ0VCUFYtN2RtSl9kU2d1ZEF2VHJ6QjN4WnB2QTM4V1h3ZDlIN3lKLTBBbEpOMnlOWTVKWTM2QW5EQmJvN2JXX0RVTFZMVGnSAZwBQVVfeXFMTzdCdGdKWmk5ZFVkOFBEWThnN2ZvazQxYVg0WmVmRmZQVVBBVlpJdlh3T3pnYUZmZGNYZmdaU2U5Q0NoZTRmelBNdFVTRGh1anNRdVBESjN4cEt5cHp5TFZIb0pNZXcwREU0RUIzZ1JBaml4YVlkSGdrMENtcFhveGxXRnFaQzhCcWxmUnI4Ylh3eHZXdW5LeWI1WTdM?oc=5",
+"title": "Vinculan a proceso a 'El Pollo' por el feminicidio de Tania en Peñón de los Baños",
+"desc": "",
+"src": "Telediario",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeW1NLUl5U2xrdWdYS2lILXJFY0VBYTNNTmY4Sk1BNnRZYUxvQjcxWDJkLVlCSEVGUlctc2pSeldxalZtR1hWRlV4MDE1cXJGX1lFaDlReDBWSFRHTzBfbGhQcXRHOWxxdkp3aHNoQVc0RGh4cXpFdHR4Wk9qU3JUWUhDYlZkb3JSZGNCaEJfSElUY05PMEhoTHR5bWc5MFJUN1E?oc=5",
+"title": "Juez amplía seis meses prisión preventiva contra presunto feminicida de Aline Reynoso; juicio oral sigue sin fecha",
+"desc": "",
+"src": "La Jornada de Oriente",
+"lane": "board",
+"st": "alleged",
 "x": "",
 "pub": "2026-03-11T07:00:00+00:00",
 "day": "2026-03-10",
@@ -197,6 +305,30 @@
 "desc": "",
 "src": "El Informador",
 "lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNam1jaFZvNFM5THhBLW95SktzNDV0dEZpR05oZl9vSXR0dWRYSEhITkw4UUZjYjAxdjJqX0g0V1o0amZRYXdTYkNROTJ1U242eHIxb01EUFR0X0hlUHRwYzJHWWRKVWJvR281MUc1NU9fVDVtUDRhaFR1VTZXVWJleHJhRW1ma0pJNXdsSEhzVGRGOVRNTFVPbFBzSDVsVDlMRkw3bkY4UQ?oc=5",
+"title": "Morelos: otro feminicidio; activan Protocolo Alba por desaparición de estudiante",
+"desc": "",
+"src": "La Jornada",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPZGNyQnFZYjQzSHY2Y1RUZXZxM0JqOTBaVmI4c2pFY3lXT0lVNXpvUDRXZmJlRzBZZFVhaXJhczhGU0hXcHV2NFlTeEFQbEc4bWgyY1RrZ0EwbVZ6MnV0TThPQ3hIQU9lLW40M0FOYnJuWVRUUVhXbkRzY2Y5ZGNYN2VDVnlZUWRCNXl0WnpPdkFiRkVMMGxENEgyRC1oTndGN19pdHF3TmJrQQ?oc=5",
+"title": "Yeritza Sobrevive a Intento de Feminicidio: 6 Años Después, Exige Justicia",
+"desc": "",
+"src": "N+",
+"lane": "local",
 "st": "reported",
 "x": "",
 "pub": "2026-03-11T07:00:00+00:00",
@@ -252,6 +384,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb01qMFpQQjlhQ0NKaGlObjRJQmx3RENMazVQWURvakNjaUdyRHQwV19wdDRIWlNocUlLQ0tvVjJ2NHVHZHMwM2hFUVR6RGZlSlhCNjdqQmRLQmR5cDk2a1gzSnNuenVYcWJLbk5WajdsQU5MY2ZiYXh4NnE2N1hfUEt1c3BGWFFXa0JIWGxvRm5KMjNGNnN0VjFGMFhfNkdPcDd1QWtiSDUyMUkwU3dnWmFnY1hnVlhnLTZCc1UybHI1NkFxZFE?oc=5",
+"title": "Renata Palmer fue asesinada frente a su hija en Edomex y juez no cree que sea feminicidio",
+"desc": "",
+"src": "TV Azteca",
+"lane": "board",
+"st": "reported",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcTBaemszcjgwU2F0VUtVakh5Ums4dnVKT1ZzeVkwZXI3R1pCNFdBVnZaX0oyVE1rSUctb09WcXdCMjFGYndMd2RoRThweWJIbnhvTGNvekxzZ0hweG5iRFp2WTVLN1RUVHc1UVZaNzhrOWtRNXZ5eFlXakFfTVRCTnctc1NzQW12VnQtWnQtT3ptWVQ5UFZ4U25lWDJmUXZkREdWcl9uVktQWnFLSWctLTRvNWVNWXZ6NUgxSmJWWW1yZWRVd1E?oc=5",
+"title": "Reportan asesinato de mujer policía en Los Cabos; PGJE investiga feminicidio",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVm9ic2EtdWpUVFpqMmxxa2NpanpBWlVLWUpoLUZDdDBrR29ReU40UkxEQV9JampxYkxFRXlxMnJmUHJiM3l4RUxqTkowMEZtRTUyVlNCOG9HTmlKQWtjbHMtdDZWOWxLNHV6eWFsOFpQSkxPN3NVSWQya3ZQVURGUktlNDV6cGpzSV9iNU5kX0VsR0R3MENjUzBjVXVsT0NMdFZwRVNYY1JpQTNQcENydDlEanlQWmJ5ODJBcXZKVEdKY2RSaXhIR9IB3AFBVV95cUxOV2NSTWxvVGlpdXdpRjNtQVdlM2ZRdHptZDJnQmsyWnJKRzlsTnEtWWpSbWdBbVdySjJYSDFCVnRKdGUxeExzYzdKdVA5WkRaNGRNb1AtUWZvemsxR1d3bU1SWHlFSGJFRHB4Y1Rxdmx6alU1NUNkS3p2c2JQMzNhVXk4RDRmVXJIQ05KRXVCakNOcTZtWXJMREk0SGRuNlk1dzRSMFFNdDJfVlV3alpCWmhfNnljZGhfOHpPTlk3WDVwXzZ3LW9vWWlya2hRZW82eWhXR09GbUJ0SXpm?oc=5",
 "title": "La CNDH señala a la Sedena y a la Marina por torturar a una persona en Guerrero en 2011",
 "desc": "",
@@ -271,6 +427,30 @@
 "lane": "fed",
 "st": "charged",
 "x": "CJNG",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaXJGdWc1cFlCb1BvMERROGpZSnplQk5JekxtYXpiYnNPTnI1M2swdTNabEpfRV8zeUF5a1dwQnhuVlBJcUV3WGt2UnpRbi1uM2Vaekc2Ymo3WGpzODBiS3ZBMHZMTXpuaFBRaTlLYW9zRXJjdUNKY3hENjdMTlJJdHYxRnhQTUQtUy1PZG4xVi1EYlFORWowOVpobTlNVTBCa3BDWThKTkNnYUdiTTJhU29TdnE5aFdxXzdkYzlyMG9xa2lkOUNISnUtajd0MzQ?oc=5",
+"title": "Dan proceso a Ricardo N por presunto feminicidio de su pareja en el Peñón de los Baños - La Prensa",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2026-03-11T07:00:00+00:00",
+"day": "2026-03-10",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMEhTWUQybEZkenREZl9VSlNlajVXWGI1a2tGbWlRQVJXSzhMQ0RldG5vZXJJdTBubnEyVVFhM2xZVlpFZ0tDUExVT0JDV1F6RWYwaXM4UkZaM1lfWW1FLUVQZkVsUXdIdkxZTXpEWXNtOEtWX2FlVXYxNVpGdEpYUjF0VF9aN2xxRG5KZ08xcmxTUm1ZbHVYZEQ0OC1tQjRCLVFROUJwTTV1OWhCLVRoOUoxOS0yQ0FVUXNEQUR4YkVFMTZ4cG5VN1FPNzFRME3SAeoBQVVfeXFMTVk0VEVNZFgzczVKcTd1M1kyNmQyeUpCb3VtaWdaT1NkWjR5SXdoWEJ3Rm9hLWFTNWRZTGNsdGdCSGRZV3JETnBGcXJ2X2ZiZ2xqLVlQYXdVS09LckdUOGIzT3Z3NzY1Mm5jWFhGVnRGSzhRblFYNkJCNzNXbHVHSkVENVBLRXZ2QWtRS2ZkdEpHQXc3OElRZUFSem9MbGlyTmg4SjJtMEp1YWoxSE02dTA2RWpvWU1ZX2djQWpCZEVSNXF2YVVzTklRcDJqbUVoU0FHVDU3QkRpREtJUGR4REVkNDJnd1JwRktB?oc=5",
+"title": "Juicio por el feminicidio de la costarricense Nadia Peraza revela detalles estremecedores",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2026-03-11T07:00:00+00:00",
 "day": "2026-03-10",
 "bf": 1

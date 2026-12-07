@@ -13,6 +13,9 @@ exec(seg)
 norm = lambda t: re.sub(r'[^a-z0-9]+', ' ', geo.deacc(t).lower()).strip()[:70]
 UA = 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/120 Safari/537.36'
 QUERIES = [
+ ('local', '(feminicidio OR feminicidios OR feminicida) (detenido OR vinculado OR sentenciado OR víctima OR fiscalía OR colectivas)', 'es'),
+ ('local', '(homicidio OR asesinato OR masacre) (alcalde OR candidato OR funcionario OR policía OR militar OR periodista) México', 'es'),
+
  ('local', '(madres buscadoras OR buscadoras OR "colectivo de búsqueda" OR "fosa clandestina" OR "fosas clandestinas" OR desaparecidos)', 'es'),
  ('local', '(periodista OR activista OR defensor OR buscadora) (asesinado OR asesinada OR amenazado OR atacado OR desaparecido OR desaparecida)', 'es'),
  ('org', '(extorsión OR secuestro OR huachicol OR "robo de combustible" OR migrantes) (detenido OR vinculado OR sentenciado OR denuncia OR rescatan OR asesinados)', 'es'),

@@ -12,11 +12,35 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaGFENVh2dDNtZm9kc3lmYXFOT1dFTEVrSWQwdldxVTNuRjg1bzEwdFpsS25aeEUyY2owNnBZd09jOHhUVzdiMEVtVlRZeWV2MkJkVFQtVUJpc2tXNlZMLUFXaWRlZ1puMGxiSWdpQ0xjT2dObXNrUkQ0WDZtZzRZNmZMSmJWSkdZU2hyeFdXT2FobWQ4TFlmSGx3QW1zSXcxTEZkRmlBUnJkRkJjT2gwZlpfaGZSNnl4YzNRRUhSM3pzY1lJRkxEUS1QUFdabUhiekNKbtIB7wFBVV95cUxPd3ltVzBTd25FZEd5VVhqOEt2VVFtTHBvVmdoUkFGQWNEa3JkQTBJeXJId0xuVFVGOUtibTEyV2w3WTlaOEJxZkc0WDJuUEJsdkM5REI4aXdHUzl1b1VZMk1fV2hIb0ZpVkRzYklSYm5OTy1LTlEwTDcyZHFnLU8zVktuS2ppaTN3NUxWSkZ4QjJfRm1QMkJTVndEQVFoQ0E2ektiWnpCdS14QnpPcEVZWF9oak5Mc1A1NTVmWVpzNFIxSnVQRXhMSjBjcFo2cnU0VGRncy1aOXVIczF3YXJHVWxLUGFnNXhDZk9nRGxHcw?oc=5",
+"title": "Danilo Chavarro confiesa intento de feminicidio en Bogotá y relata su versión desde La Picota",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxONDFWclhLRUt3MUUtdDhlMVJNOEhvM0tXQ2pJYzlkQjNpR0s1b0IyUXlxWlFFcXZFWDdKUndzV09DaEFZMVplbTNiOHhraWVTTDNCdmFlOWlGTm9Rd1pvWjBaNEhwOGJLR0ttZHY1cWNCaFpuaXRFNld4SnJMT1Q5M1pWU2FBdktKeFo0bnlUbncxUm10OC1HQTJWMVFIdGstMFVJUWF2bGVvSkIyLWVWLWZmTUp2WFE5bmh1ejJNZTN1TVA5NjJ5Z0U5N01lajYtMVU1SWZn?oc=5",
 "title": "“El Mencho” y su vida en el narcotráfico: así fue su ascenso en el cártel más poderoso de México",
 "desc": "",
 "src": "LatinUS",
 "lane": "org",
+"st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOEduT0QyeTM2RGpaSUprbk9fV0Q1WVJ1UUc3V2l5UDhRamR2WDZ2aFk2endnZFIxT3JVSWpWNjA5bXlZeFVJQzUtcHNWVkxWTnBHbUZWR2FKM2dmX1dSV2JWZU9DY0ZEOTVGZW9jT2dCZzFIbThMdk96S09CbGpKR1gtYWlkODd4TFpOdmFWZG1NYldPWXNHYWQ4QUIxSmI4OHp1MjFkTHRBOE1xMjNBalMyQXhUR3lZRnpOMHBJZzRMZEl6WkNPTmhvSl9TUksxTDk2ZVNESdIB6wFBVV95cUxPRW5keDZSbmxBOEZfRVlPRlhUalljMUswY0U3Y0tRNXFtbUhiLXdZWHZhTjFXQzFIYTZXZkllV0pCMFZ5dExveS10UVBGOUk1dWlzdEtfc1NyeXZlb1owdGVRU0g1Q0ZhY2NCbTREY2NsaDRMOFJKd080cE03SnFMbTE5MVZZd2JILWVNVDNBZVVoUWM4ZjJWbk5PU3hjclVLLVdVdkNNdjVSMEFCVlhlRmtJZ0tvajNlRW1VcFBsZ2NPLTF6VF9HQ1IwcFBjU3FTR2tva3llelBWRllwS24zM3RBY1d1MmV4bTZ3?oc=5",
+"title": "Con el apoyo de EE.UU.: así fue el operativo militar para asesinar al capo narco mexicano \"El Mencho\"",
+"desc": "",
+"src": "TN",
+"lane": "local",
 "st": "reported",
 "x": "CJNG",
 "pub": "2026-02-22T08:00:00+00:00",
@@ -60,6 +84,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOWXN0Zm1IdWY4OWg5Yjh0THZSYnFKN2hlY25lUkh6dU1WTkRzbWg2WE9jSS00eTFxMGFjZmk5eDhCOHpkZkctOUVxUEZtTmRyTUlxM25ZZWxtRElOVWxrcS1ud19KT2xOdjd1bmhGZm4xLXhWVFpkT2o3OU5iZ0xWNnNDN0U3dUJhT21zczVtUEsyWndrYTZpQ3F0QWpYOW82OXdTdm9TbmNPd0xoRWVsNURrcFdsdTlxVUNwaXBvaE9CUkpaWlRKTXpadmJmZE5qRjgtcExqQWNNYlo5UjBPNHhmWQ?oc=5",
+"title": "Matan a Nemesio Oseguera Cervantes, alias 'El Mencho', en un operativo liderado por el Ejército mexicano en Jalisco",
+"desc": "",
+"src": "Telemundo",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOczNXS3R6VjJSRTl2WEgyQWp1ZzB4Z20zNkVqMy15ekZjVWNUZGdXSTB6TVpCajl3TVZtY0Mwdm9mejRHSXUzN0RzUUNaalBjNXdlenFEdF84YnlEQ05md3pYUUl4VDYzLVpVVDhpdFZtaldPMkd2LWxhYkE4RFdiaE9zTWljeDM1WE9lbjhpenFnR3NWcG03b010UGtjSXYxc0NRbVJpazEyTUtCblNtazRkNV9teEppTXBBTFdYVWVPWVVDbjg0eDhvZGl6U1Faamd2c3VJUTNfb0NJM21Pc2I2V0FRZ9IBgAJBVV95cUxNdXNsMnNkZmFpVzRSU1RVTWIxVUFvaVNrcUdlUnB4YjgwZGVCVE9qSWdIV3h3U2c0c0hsamtabUFNR1RzenRYb3JaS05YMnFKX2t6U0pjeE5QRGVITENsVVBteTdJMDhTM3VQNW9XYmc2RU9zdTgwT0tSeW00ODVDM2pvbVdWVlJPOVV6ajN6MVBWeVZQWkQyb3U3VWFtR3RjeTd4cjRBbEwwV3lPWHU2aHlXT0xwYzVuamUtQ0xyQ1hHT3FmZXQtYlRfM3JPWjd1c1dGRGQ4X2szNEZxODJqVS1CRFJwUHg3UzM5bjBCUVJrYjRkclNmUGtMZ3FDOThy?oc=5",
 "title": "El día que Joaquín El Chapo Guzmán les dijo a sus hijos que se retiraran del narco e hicieran una vida mejor",
 "desc": "",
@@ -67,6 +103,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Sinaloa Cartel",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxOV2tfZl9QeVJfVDlQTjg4NjZyT3ZKNVRENEVOam5INzBveVdyVUJGRHVrMWwwSmF1V3Axa2hYQS1ra3oxVGtZTVItWnZtbXI5Z3VwNUJnZWxfMEFXZTAwQlU2NnVKMmVUSERuVEdLOU9lQm42dUdtUk1QeVZXZ1U4TTNiTzJjaV9ucFV5eUdKZkU3N3ZBMnB4dEE5V1o0OElrSUo1TWhTTFRKY083dUpXMXJMNVliNDdZZWlLc0pGT1dwMHd5bVlQc25WT2FqWThyRXpNOFRtSk9raWc5MmpIS1JrSXdvOW12Z21Rajd1VzcybWhGTENFVnpoM3NsckdLUjQzRTNkd1lvLTdlT3V6Z1RRdllaYVVJOGQ2al9ZdXFWRHNDMkNOUHZNc2F2blpBQXJDXzh2SktQUHNvQTRxUHc4ZWFuVWZ4cVlWdXN3aDBMVW5zMWdVLUVpLXNlR3BLT0FFN2FaS1Z1Z9IBhANBVV95cUxOR1kzRmNBLXFzUFBHaXZhTnpseUdCUDRTUlhZdXZSX1lIdEhlNTdOdnlRdXVhS0x0b2RqVXdrRWlBME1sdGdIUklfVDFWSUEwMXVJeXJndXRBV0ktbjc5YjRaMENzRTBzSWZDRkc0T19OUDNUaENxYlBZOVlxRElDVERMbkJINzMxRnZvanFtN2l6bUx1T242ZS12dVhMQVN2YjNxSGlNR1hmdGdLT1ZBSW52SGg5blU1dGpEZFRlTzRvMzNMbnNxeHI5SXF2ZmdZQmdQZkV4cDF4eWlyTmZ6bUJ6RFo3dEsyeDVaZmJMZW5LNTVVWk84RmVnT2dfckwtdWdQOGtsVDlhVVRsOVRLNnc1NllWN25ZcWZfYk9IVDdUb25UU2Zqb3JfSXlIdVcwRGRsYTR4OEJ5dUFvS1c5a243V3lNaUFXa2I3Rnd3YjZncXFxRDdURzlQMkNLVzlmTTRTZlFXQUpnajZ1aFB5SkpmZ0pHck5yVmh6TmwzSFhsQzhi?oc=5",
+"title": "Defensa confirmó que EEUU participó en el asesinato de “El Mencho”, líder del CJNG; murió tras resultar herido durante el despliegue militar en Jalisco",
+"desc": "",
+"src": "El Imparcial",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
 "pub": "2026-02-22T08:00:00+00:00",
 "day": "2026-02-22",
 "bf": 1
@@ -84,6 +132,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVW5WbUhfZ3Z4QnhKaXZyQ0J3VDNlX2JfcThLQjExVGRhbEI0VDJyRUpJQWZ0MDQ5aHlDbmh0M3VuUElBQ1RzUHg0RHJEWmxQZGZad1A5V1FvTHdzbk9HY25WR2FPUUEwbFhWSWxQczBwMUo3UWd2QnZKU0U2Wm5tWVZkQUZaaDA1ejRIWEtXVVg4OTItbVdwTlQ3OW0tbG1uQkh3S1dPTEZBZkVkNUU3VEduOUk2Q21xRDFyVlFxSG5OWjRJcFhLM3l6UHM4WEJVVTRFMkIyZmNSNVBOUnJmMk9KRVFYR1pLeEJuckF6UdIBigJBVV95cUxQWmtCeU9NeUJnb2dpV0drWUp2dnJ3U3U1RVdiS0xDTXpGWnlXcHNKalFQUnZLTjdHTk1TOVVFQS14Z1JXNER0Yy12aHUyZGlUcHB5cW8zU19kYTRLVWd5b1JCTWpjeEtNN3c4UkRwcktCTTQwendqUlJGRGYtYjVmSmlOTDA4N2RsRl9pNzhnQ1lDWklMZXhMZnUycm9udG9fVGtfZ29iSlFzWW9IZW1NaGtmemVOcVBRS2JXbG9NQ3k2Y3RzSUxCak9GckhKSmZ3S1hvWTlCc0RHMks1YzdwZ0R3SEpFalBURFZDY0c5anUyeVl3QjVxWW04MXVfazhweTh1UmdFb2lHZw?oc=5",
+"title": "EEUU dijo que el asesinato de “El Mencho” fue un gran avance para México, Estados Unidos, América Latina y el mundo",
+"desc": "",
+"src": "El Imparcial",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeUtfX21RaXZVN1hpRWlleXl1dHNhSWdiNVBKZl9fU0ZtWjZHcTBNbE5CZ0dKTlpJZ2JDaV9VWmZuTl83c2NuQWhtOTZyTEJrNjJRYkl6bTBXRE05RlhKWWUxS1JOc0VsS29XRzlMX19aaVVySXpuRlRYUWUzSTgxcTBBcklYeWNTOV9fcHg5Umg5T0xmUjFacENSWGltWVBlcGdkUVFsdEsyMjBTRTFERzhFSkE1bmlfWGI1c3VSR21taGl6eTZtUm1hdHdsYk5WT2txR1F1aWc0UThHTGxtdWJfaWFvdG9IUkVjR2c2MF9Md9IB9wFBVV95cUxPLUh3VkNsZWhGdDNBcVpzcTNoNnRNdUxJLV8yOUIxeW9HVElyOFVObWptVWVJblpyNFlnTjZjWnZsckFQUkNNMEhhdjRUckhBUFo2WHFTdnpDQ25RWk5nZUljYlJtRy16VVl0di1tczRmbk5xXzY3R18xdzJYcUdJSlVfMG50dVVrV3hIc1NqRHA3TTc3ekFlTVVGZkhGUXpTUlN0UEwxTHNWbGZwa053ZmczWEtHX0J0Q0ZEajNGTVZodGozeDYxbXppZzRla2NBTm5iN3Y2Vk9aN1I0M3AzdU5ETGloUm1FZDhuRnJidjRBLXFKZGcw?oc=5",
 "title": "'El Mencho' dead: Local travelers in Mexico amid unrest, army kills Jalisco New Generation Cartel leader, Chicago DEA most wanted",
 "desc": "",
@@ -91,6 +151,42 @@
 "lane": "fed",
 "st": "reported",
 "x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NdDhYSzM1Yk8zT1BLNHhUbW9ld2xYQjNLalR0RUpnTGZpTmg4SmgzNUVlN09COVdfMndUU180anRiZ09FdGRlRGVkWnhkbFhsRWFJNG1udmhiNHPSAWBBVV95cUxPSHd6Z0tGRzNfOHN6UUp3QWo5cklTaWw2VlpEYjhIWWJUWDFVUGVFNXNEeURObjFEcllSNTRvOUNJMFZfcUdhQU1aWWVqeUtaVFJZTHJ3UFVSb193RDdFQW4?oc=5",
+"title": "Qué se sabe de la operación que llevó a la muerte de \"El Mencho\", el narcotraficante más buscado por México y EE.UU.",
+"desc": "",
+"src": "BBC",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZUtyR2NTSG9maG5rbDg0SFFSQ1IyMlpENEhaUXdHMFBpeVNrb3MwM1U5VXBpZXhvRzQtR2Nzc2JWaXlVYXV3bzVrcnBPRXBQc21jYVBmcmpxTlVsZ1FtMnV6bHppTnpGbHBNREh4cXZsRWVCdnBPamR6cFdlUXBleNIBgAFBVV95cUxNYUZMQURCUFYxdVpMV043WWJJbkJYNHNybXpGVS1FSGIwVnNkQ2Q3ZWdfZ0p6ckd1aDRLN3RUU0dsTlpYMGZreVVNZ1FXQ25NOHZ2YWYzOUdLV0stYnRlOUZfUjk3X3YtX3FaODdmV19YNm80S2JMamRsaEd6YTMyZw?oc=5",
+"title": "De Gómez Leyva a Carlos Manzo: los atentados y asesinatos atribuidos al CJNG de la mano de 'El Mencho'",
+"desc": "",
+"src": "Milenio",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZ0dzbGdhd2JGS0hVZWp1YTRQbGY1UmtIbXNhT0FNWDRPM3F0U0RlZUNjV29lWXJENnB5eWx6ZmN6eEFIa09fVWstekZGbXBrLWNSVGFZVWdsR3o3cllTYXZGR1lTZmhUcHh1OEdpdU9lckx0NUN4R3d3cktsbXR0ZmxveHk3a0xtazJCelNHaVJ0UHFyVW9lLVQ1Vl93Z3RsaUlvTExMUm91Z04yaU5wODlxTVEwX0l4d1BTM1JEVHk3QldXQ3dkUWNETzl0VV9aMWJ6VENzUzE4YUcxUWJzbmZ1UkFGc3oxOGJEa2NINUliQkNqb3dLOXQ1ODdoZUJkazdWVlN2Y01ieTQ?oc=5",
+"title": "Dan 70 años de Cárcel a José Luis “N” por el Delito de Feminicidio Cometido en Veracruz",
+"desc": "",
+"src": "N+",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2026-02-22T08:00:00+00:00",
 "day": "2026-02-22",
 "bf": 1
@@ -144,12 +240,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUWxXekxpZlhyNjBKYjN5LTh3dVJlVUk2SEhfUmJmX25wVDdZeUFCbF8zUEJoODMxd1FoSXRJQktubEdSZjZ0dGVUWWJHY0ZrZmtrX2wzRHdNYkRUcmxLYWtoRzhZOTYtR0VFcW8xQzlCWXkzVmwzbDgtbGZvRzhETW1kRWZfN3NxY3dDcmZ6bmxlaTN2Y3ZVc1lnMjhwa281ckRj?oc=5",
+"title": "CJNG: Las masacres y atentados que desató \"El Mencho\" en México",
+"desc": "",
+"src": "TV Azteca",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPQkt6Q2xjTzNXcmRsZldqblphMnF1QWpkbi1FZ0hLNFNFNGJvQU1PaVk0bGNrakNjVW1mc01vZXNtaHcxOWZsQ0VwMUdNSWNfaWlVUGRmWl8yUGpxWFBFYnV6UERWNXFoQ2RlLVA0WnZ3WGJEMjRWN2U0UUFqeTNwUmtFel9RYlRhcVJvNUJJMHJpOXFBaW12RHBjaF9PTDM4RC11UktB?oc=5",
 "title": "Mexican cartel leader 'El Mencho' killed in military operation",
 "desc": "",
 "src": "USA Today",
 "lane": "org",
 "st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPMWRMRGY0WlR0Z080Y0tLWXUxb0dvSHRrZE5FMVA2WTdPWHJ4U2U2SGF1aTJtQ2FPVGNTY1BKYXFXeWVqM0ZfRkRxS19WYy1wX0NPSXNxcFBFbkhtU3hiNEhCV1EwT29LSEIzN29YN1Bzb1FFeUgxNnpjYnU1Ym95QmlfTE45elZFMUx1TjdReDlMODhoS2dGMVNVd1Azb196SUxoMXVBNzRDTEE?oc=5",
+"title": "Atentado contra Harfuch y asesinato de Manzo: los casos ligados al ‘Mencho’ y al CJNG",
+"desc": "",
+"src": "PolíticoMX",
+"lane": "local",
+"st": "alleged",
 "x": "CJNG",
 "pub": "2026-02-22T08:00:00+00:00",
 "day": "2026-02-22",
@@ -353,6 +473,18 @@
 "desc": "",
 "src": "PBS",
 "lane": "org",
+"st": "reported",
+"x": "CJNG",
+"pub": "2026-02-22T08:00:00+00:00",
+"day": "2026-02-22",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQd1RfQmtNanpKeHc0Q3BBVTZ5RllEVVRVcFNhN3RxTUpucTNrV0IycHd2bDY3VFRHSUdMUjJOaWsxUEUwQkhSVFRMcWMxN3hxUjRwbktKNFF5OFRyLWk1OUZfZVRTdGgxUmF2WnpEZ1VFaFRIdXlHTTY1WUZtclIwSjA2RnBETm5DT3Z3Wkszalg1V05XVHFxLXlkY3kwaE9EWjBBaTE1ZnFyeEJVWFRCOUpFVEVfSkdhWVpYX1VNODZhMm5pR083NXBZNkg?oc=5",
+"title": "De Tijuana a Cancún: asesinato de ‘El Mencho’ desata ‘infierno’ con balaceras y narcoviolencia",
+"desc": "",
+"src": "Nación321",
+"lane": "local",
 "st": "reported",
 "x": "CJNG",
 "pub": "2026-02-22T08:00:00+00:00",

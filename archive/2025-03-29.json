@@ -48,12 +48,36 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYWJkTWM0Q1F6YTVvcWpoSUg3aUlpOGNna3B3ekx6aVdFWThnM01idTV6WkwyVldiendBS2tDXzVQT2docEdWcElDODhieF9iWFpKTVhvaWZRd2RwVTNJempqM3lud0pyeTBWVG5YRXFzTGZnSGRndmhqcDM3SF8xUmJnWm14QlowdkI0bll5MVZlZzBmZXlJZkhuM1ZMLXBGanBmOU0xMjU2dVdrNWM5SFFWSEpKUlJ0aEpiZGhQaHJ6eU3SAd4BQVVfeXFMTzFuRTJXeHlEQkVpWGxwSlhLRldKWEdyMFY0cS1sdy1BZDYyMWNlaDJUQlRTR3ozbG5oNjdpOENha1Y5TC1nX3RKc0k1ZnNEZkd3SWt1TGdFbUZ3eGZrLXR6eWtGVUxIa2hVekJGMm15dWRDME5oQzBVd3dOb0tRcnNUa0hsV1oyeV80WkkwLWxDbDFya0x2bjV5S1JhQU1XekpMdVZkcGU0OWlPUTlpT1hRY1dOcjNQOERjZFNEc0lEUklpbV8tbUxuSTZxQmpmWW5LeEtMbjVxbDQySW13?oc=5",
+"title": "Asesinan a madre y hermano de ex líder criminal del CJNG en Tecate, Baja California",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "CJNG",
+"pub": "2025-03-30T07:00:00+00:00",
+"day": "2025-03-29",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcDhqZDJYdTRuazNuUzNhRUU3R04tNEFDeW1oMGltUmpfSE5mYWZ5ZXhCb0I2V2JqSTBSbk81a3dvdWIwbkh5X3lKbHVZeUNqb2FqU0c1UFd1S0I5Y21ZQzQ4VlM2VTV2dzNoT0VIQUg2YzNNT3B3UEFyendUc1dLV1dUSFhlei0tbW1FUDVycHY0R1oyMXgwU25JOVdBMkQ5dVhFYXdQVzNodDFaak1oRzg1dFF6X3U1d2Z0b2kyQTJiOUFXQlE?oc=5",
 "title": "El calvario de una exatleta que denuncia a sus padres por trata, abuso y secuestro",
 "desc": "",
 "src": "Perfil",
 "lane": "org",
 "st": "investigated",
+"x": "",
+"pub": "2025-03-30T07:00:00+00:00",
+"day": "2025-03-29",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQVQtaU5xdlgxczF0Q2pHdmZ1cTZESU1LYzFycVM3dXQ2bnR1M0lnd3YzeEJVOWhaOHBoSGc3eGU5dGFld1dlYVF2Y3NXWWVfUmVXLU45ZW90SzlQa2FfYnlkRHZmTGFJVExBbGxJVmJIVEs5eGhuVFkwMzdBQWh0bDVBb0NUeUtFS3BFZ1ZxM3JyQnh6MTNacE1zTTJyRE43WTdOcnhKZTdQOEowRXEyQlhvVXZxeS13Wkc3Wkh1bkFBQmlNeWNwbNIB4wFBVV95cUxOdUJlXzUyMGRZajNLWUUxNmhrTmt2Z3E0LWRnMjdQeVZ4UEIxMFRKLTVqdkgyNzY3T2Q1Z2xzM1cyUWZjZkpNSFBBV3RxUmNuMUpjeTgtX3ozZEFqX0Q3dW1iZHZYb3NvNUdHaXFxdXFzSk93S3NRb1BKbUF2OEpfb3E5UVlOVlQ0QUh5NXBEV3FsalJYQnFOWHNZZzFmaElCWDBvcHNlVXVuUlMyZzdEMkl0RVBwR1pvSXF0eXZNaGpWa0xMamgtSVNsTGNwNUlRaDFhYTUzUnB6LU0zTmVuck4zcw?oc=5",
+"title": "Cae feminicida: Giancarlo mató a cuatro novias, secuestró y asesinó además a empresarios",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2025-03-30T07:00:00+00:00",
 "day": "2025-03-29",
@@ -67,6 +91,18 @@
 "lane": "org",
 "st": "convicted",
 "x": "Sinaloa Cartel",
+"pub": "2025-03-30T07:00:00+00:00",
+"day": "2025-03-29",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNU1dUX0VNdWFDeXdLeHlBNVU1YzFsXy1aaDZDSlcyVUlrUXpHbmplSEx5ZTc0OE1haGJaX0hwcVdsLTRNNkw4OUF5anUwYzdzaUM5MlJDajYtYkM4UlVBdWlWRThFcTZCT0RBQ0d2RHhyOG1uYl9lT293cUgwWVd2V3RyV2lNRHJCenZjR1NaRS1MQUpEeEhjMFd1VDBjdVllaTAyVjBvZUFqUFpac1llNW9jQVAxU1N3SWdJdlFlSTlpZmg2LTI0RXhTV09IOWc?oc=5",
+"title": "Edgar Tamayo Arias: El mexicano, asesino de un policía, que esperó 20 años su ejecución",
+"desc": "",
+"src": "El Financiero",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2025-03-30T07:00:00+00:00",
 "day": "2025-03-29",
 "bf": 1

@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSzA1T1lPY3VQeWhDQjVHVS1TTUNNZk9obkVTWTRvRGhtQ3ZobWZtWnhQRlBhdkdGcjJOM1ZpanhLOF84cVcxcFI3REF4c09JTDZaRmVTbWtLcUtCNnUyMjhOempCSXhxU183elBLR245QVRBejlqcGwtWm91Z2daSnJ1dWVKbWRUbEozeXNiRkpyb0tObXljem5UVFROdW1zVGFDbFgxZjg3X3d1TnZPUzA2QklYR2JsNHpBc0JUSWtZN3RGNE5LVWFncUZEYVJpM09R0gHuAUFVX3lxTE9jS1g1V2x0ZGVUNkZ4MkhybjZ5MVM4dmJRR1RJamJscDFsRkY2QXU3ZFpnUUtBbEYwMGNIaGV5QnozRFVpNDRZUXRXdlFOYnh6RDEyV202YlVtSDhMTkVEUE5yakltM3g2SHV5MC1WSjFScXJuQzBiVzNqSjFGaDJuODJPZEVna2tvYlA3cTZGdXFkMW9laUV3RUFlMlFzWVJXSkJEeTBmdklpU0RxMXJ2VkQ1QUd2N1FyQ1c3UXRsUXZPSmtEN1JTR1Q1R1NfZTduTzdObkp0b1lMZk1hZmhNRnRzcFdYanl2OGpyYnc?oc=5",
+"title": "Furia en marcha por asesinato de Giovanni López, el llamado “George Floyd” mexicano",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-06-04T07:00:00+00:00",
+"day": "2020-06-03",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcFVjRlVlVzZtNGZTU1NNUmNoUUtlTWExUDV5c3hDV3ROZ3RSRW1qd0lxOFREcVFvcUQyUXBRd0xYek5lMUhPcFlSMlFVdnZ5V1RHbDJMZnpxQmZyTDU2QkN2ZzdRWmdQb3d1RmhRblB1UkhhLS1LdXJEQ29CYS1kd0RZQWhfNEVwY0xqU2tvZUdNQWstdUoxTW1NZUZrSDZfYmZCYm01d19aZWZlUW03VmJJVzJvR2tWM1J5RFF0SEFUcC10QnJrV3Y3TGN6aGs4RHh3bENn0gHwAUFVX3lxTE9sVDQzMEVrQkswM1JXMHUzWDNQWUhxWkRFYXJfalhEbmVma3phM1VqdFppS3JFSjhNa2E1ZkpobEFvME5sUGN6RzhaU3dwZjNCYnRxeDRJWHQ1cjBFbllVaUkzLXFha3I3aDdfYnNCT0YtbXpMaVByQXZybEs3MDVXclpUdm1ieU1KNTdGbW8zNTViNmVTOU9FTUw2dWdsU1lZYlFRWmR5YzNyX08xMmRDZXUwc2xZZmZMXzBDejZONHlsREEwT01xM1BlVGI1MFJtZkdOSEM1NWtIQlluOHlJeU1xY2J2Z1ozUUtaNU9hUA?oc=5",
 "title": "El Cártel del Sur, el nuevo jugador del narco en Guerrero, encabezado por “El Señor de la I”",
 "desc": "",
@@ -7,6 +19,30 @@
 "lane": "org",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2020-06-04T07:00:00+00:00",
+"day": "2020-06-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQcjdhbTQ1ZGF0ZHNxNWtwb1dvak16NFFZdG1qYjgzMlRSYlR0TEROUkR6QVhwR0NmOGN3SXNKekllRU1wWksyYnJaMGlwSlRKMGdtZWVCelFhXzdqbGN3M2NLNElvaHlNM0Vsb2d1TWhlay13SnlXY1lKaGhCLVVONDI5N3FyaWVuTW42SnlRSElJVVY0VFNDSTFwQVBZbVlETnJqQkNzTlA3bVZZMGJEdlBNa0I2em5oLU1KMnJOTEVwWFcxY1V1eXlGbFd2N2dGak9HSjRBZ0t5Zw?oc=5",
+"title": "Era funcionario de Puente Grande hombre asesinado en Tonalá",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-06-04T07:00:00+00:00",
+"day": "2020-06-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFFiT2p5RjVmamMzMzE0MVlGeTQxT0RaUzZpQ3JPVDVYMG5Nci1rWS1xRVlNLVZkLTVsR3BhRV9QcEVkLTQtRzVFcmljZXN5azBMMVVhZnRWcVBMUlhFVWdtclRLQXlmd0tENUFFTlA2RU5GblF6U05ZYkVEbEkwMTZMQjdVdGFXbWV2UFVYNTdjZlpqZVhfRW5tTWFXQnFMbkZwNExERTg5X1l3ZnJVSDI1cS1nTTNScGd3MjNXZ0t1TWFsT3g3aVBWal9uT0hCYlh1UGJ1WW1VMHJKQ1RUSUhIZVNWMjZYLXc?oc=5",
+"title": "COMUNICADO | Sin reparación del daño familia de niña víctima de feminicidio en EDOMEX.",
+"desc": "",
+"src": "www.observatoriofeminicidiomexico.org",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2020-06-04T07:00:00+00:00",
 "day": "2020-06-03",
 "bf": 1
@@ -31,6 +67,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2020-06-04T07:00:00+00:00",
+"day": "2020-06-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORUtUeDBTNk9UcllLUndKUFF3Ykh2UHZUbTlGQ01EMVlwS1hTMldVZkhaVHlBRlFjS3NSNTFqQ0pXbUQtSHl4aGVSNEdCOFRGUnpLSTg2d2ZhQ21MN1N4TWN3dERzTGpmOUMzVVMyOVIzM19RQUxrNVExRVZPbi1HSGZISkhkRm92M0UtMEFBS3RxVmxFMlc0Z2daaklJdHRxcm1RVExHek1MUTZha19EZHBKZThmWGNhR3c?oc=5",
+"title": "Instan a fortalecer Unidad de Feminicidios de la FGE de Coahuila",
+"desc": "",
+"src": "El Siglo de Torreón",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2020-06-04T07:00:00+00:00",
 "day": "2020-06-03",
 "bf": 1

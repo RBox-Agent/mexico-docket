@@ -1,5 +1,41 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY05FRk5KQm8xV19DNHlXVFRhRGFrZzQtM1J0ektJU1FBa0haYXBjRFc5RkdEaUQyOXlvOVJaYlVDNDBtZ0FsRHFHU3dabVZsR01CTm92QVlhY3A1UXpCUXp4QjlCNXQwWXB4YVZvcGxCMmN1LXFWNjNZQnh1c0QwUXZXSzZCaTlWR3djNE52aGNiZjFHbGJYbUZfYXlPby1oaVJ1Y2ZXRGdrZE9wUS0zR3Y5dHp0TGxRb3gwV0g5eTNMT0U5Zjk5M2VJZUV1WTBf?oc=5",
+"title": "Imputan a Luis \"N\" por feminicidio de Karina, estudiante de la Universidad Veracruzana",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "board",
+"st": "reported",
+"x": "",
+"pub": "2023-03-03T08:00:00+00:00",
+"day": "2023-03-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOTzdraGNhUUM5RF8tNGh2T0hWTHd2S0tuYXF5ZlhBS0RHOWc2U2swejF5bEp5elVncTU1bWZCV1R0X1BZT1hyMlVTNC1tajc0VEJsZ0dpZUxoX2xvOXdSRm9TcFM3ODlKbUNqNTdLanRpcG5kMndiVTFKMkFzSFlSZWtqTnNWeks5THpGQUMyTUlaWmFpcmUtc3lyZ2xJOWRtNzZ3aWp1c0dSbWc5WTNCVE1MVHVxNC05X2paVElyZlRsZnZZQ1JMdUhVMlllVUQyNnpQUVZfbWwxVm5LS2tLOGRRUjVpMzNPTnktNzhaTQ?oc=5",
+"title": "Ciudadano de Sinaloa, México, fue asesinado en El Darién, Valle: este crimen tiene en alerta a toda la región",
+"desc": "",
+"src": "Revista Semana",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-03-03T08:00:00+00:00",
+"day": "2023-03-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYXZFb3Q2bEJmMnQxQWdJZjBjWDNkd1ZSSUEzd0wwdXFMVnpha3JSaVZpLVpIOEw5UHJ2NWx5OTNRUFRMX1NySkZkbEJELWJlNE1TNFdyUTFzcVJyUDRmYUJVV3RBUjdFeFJWel9fNzhidDJnaFZPc05oSEVKYUw3Z0MyendTU3fSAYcBQVVfeXFMTVpPT2RNVFZPZlI5RTQ0RFRaXzNINU4zN0lHUWgyTEpzMUdTb2l2bzFwMDFmODFQVmVjeHk1N0xQT1JRVHNibmhORUVhVmw2Y1MyV1prZ09COGg5eC1FdFJ5N0tPT0VqdkN5aVNEYlBjMWpVT1lHQ1RQdU54TFRleGVYUUZJWG5n?oc=5",
+"title": "Detienen a turista canadiense por presunto feminicidio en un hotel de Playa del Carmen",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-03-03T08:00:00+00:00",
+"day": "2023-03-03",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGpjcFBkNGZUWGRYdEtuMHpObFdCOXJraTJfV0NNWnVkbHl4bWJoNFdiMGxSVFlVVHdlR1ZoUEtHaWhMbFNOUHBhbllybVZKQXdIcHJFRlBlMlhVWWkwSUE2OG05ZWpNNHBGTVJrb20zUi1rM0N3ZmdRVWxubVN4ZTZYZnZqejJIdThaTjVVQQ?oc=5",
 "title": "Australia's biggest drug bust: $1 billion worth of cocaine linked to Mexican cartel intercepted",
 "desc": "",
@@ -7,6 +43,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Other / unspecified cartel",
+"pub": "2023-03-03T08:00:00+00:00",
+"day": "2023-03-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcWNtY2FjNmtBMlRaSUJ5R1JDZWRFOFV4RFJId3c4LUtrZ2d5SmdrbjU2ekRLbS12Z2RhNEthaVBGalRTZGVLd2xQSkFVSnFIVjVwZ0ZBOHFwWWloRFJsbHhlcXc3ZzhvQWFCd2g3YnVDTWMxWHp2Q1Q1YWk1bTctcXNfUU5wNklUYlRibGdnYkRtbFFsVFR5WTg1WFFuNGM?oc=5",
+"title": "Delito de feminicidio a presunto asesino de Karina en Veracruz es imputado - Liberal del Sur",
+"desc": "",
+"src": "Coatzacoalcos",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2023-03-03T08:00:00+00:00",
 "day": "2023-03-03",
 "bf": 1
@@ -55,6 +103,30 @@
 "lane": "org",
 "st": "alleged",
 "x": "Other / unspecified cartel",
+"pub": "2023-03-03T08:00:00+00:00",
+"day": "2023-03-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaTQ0ai13cFJqMXNfTmpSb0tyT1ZHa3g4LXBWR0pCN2IxU3UtNmYtdEhMMWNxdTBobkxRNmczazdaN0hGbnhkTlE5T3lQR3poMlVUR0hXRzRieXZPQ0ZzeFJSNGgyRS0tajFCNU9JcDhremVnZmMxYVpyY2NZd2hNVktyOThqajVPTEF0N0VqTkF3SndfQnR5bll3aXA2M3QyZXY1NzFXZU4wV0dfYThscUVuZUR6bFprNUhtTTZZVVk5NTRnRnNB?oc=5",
+"title": "Arrestan a un sexto sospechoso en el homicidio de Abby Choi, la modelo descuartizada | Shows Primer Impacto",
+"desc": "",
+"src": "Univision",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-03-03T08:00:00+00:00",
+"day": "2023-03-03",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdmp5TFJYdXVpTEo3bVQ3MGNrWG5DaG1wdnVha25wZ3FtUWZ6elVncXZOcTRTS3VxY181aWVlWFFDYktHU3NMc19iel9OUHEtNVdVOTV6eW5OaEQ0eUpWOVEyMmN1R3BDWmtFVkxMTWJJcGpYb0dtb0xndlQ4NVlQY25LRkFveVRMM0w0MzFNX2dDTzR1b2dIQ2dDX0pYX3hZTDZKT0dGMW9QN252WFRiNFZqNXJqV0dIelk0QndvaU5SQ1F4WjNHVzN5YXnSAeABQVVfeXFMTUpkMUtQRktfVXVGUjZ0cGZCWF94LVZiU01hYXdjeHVlbHc1UTJfWHZGQjlNMVoySEJwa0N5NWIxalU3OGNHRHNtQkp3dV9IMWF4MTA1Q0pqVDl4ajFMOFVFanR5YkgxRkFNdkNJbzMteEhaX290clEtVXY1TkNhSjY1dTh0aEoyU2JoNFhLQmdGU01mVXR0ZDNTN09LRjFFNU0tOE0xV01sYjdLalRHdDFNcnN0Q3pfZXlrQ0thRmhjWUVNNUM1M0NPMzA3OWs1b3FwMm1DTW1MSWd0OHVlb24?oc=5",
+"title": "Detenido el séptimo sospechoso por el asesinato de los hermanos Tirado y su tío en la Roma",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2023-03-03T08:00:00+00:00",
 "day": "2023-03-03",
 "bf": 1

@@ -53,6 +53,8 @@ FEEDS0 = [
  ("News search: journalists and activists attacked","org",_g('when:7d (periodista OR activista OR "defensor ambiental" OR "defensora de derechos") (asesinado OR asesinada OR atacado OR amenazado OR desaparecido OR secuestrado)')),
  ("News search: missing persons","org",_g('when:7d ("persona desaparecida" OR desaparecidos OR "desaparición forzada" OR "ficha de búsqueda" OR "Comisión Nacional de Búsqueda")')),
  ("News search: extortion and kidnapping","org",_g('when:7d (extorsión OR secuestro OR "cobro de piso") (detenido OR vinculado OR sentenciado OR banda OR rescatan)')),
+ ("News search: femicide","org",_g('when:7d (feminicidio OR feminicidios OR feminicida) (detenido OR vinculado OR sentenciado OR fiscalía OR víctima)')),
+ ("News search: homicides of officials and journalists","org",_g('when:7d (asesinado OR asesinan OR homicidio) (alcalde OR candidato OR funcionario OR regidor OR policía OR periodista)')),
  ("News search: fuel theft","org",_g('when:7d (huachicol OR "robo de combustible" OR "toma clandestina") (detenido OR aseguran OR Pemex OR investigación)')),
  ("News search: migrant abuses","org",_g('when:7d migrantes (abuso OR secuestro OR masacre OR asesinados OR tortura OR extorsión OR detenidos) México')),
  ("News search: military and police abuses","fed",_g('when:7d (ejército OR militares OR "guardia nacional" OR policía) (tortura OR "ejecución extrajudicial" OR "desaparición forzada" OR "derechos humanos" OR abuso)')),

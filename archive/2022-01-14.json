@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOd05IenAzYTFMVnBsX0dWVHRmRUMwNl9qZFhYU1E4VngyS0ctYks3eXZmbEZiem0tX3RmaDQzWTJkNHI0Mk40Tm43UDNaVm5BVFlaTGpsTE0zamJFM0hJdXZnazlzTmFndzFNMkpzN1BKWDZkUFpBbTZ2QWxSQnplUlNMcUFwRW8wWkQwYmphRWJtaGtzX0NmWEJhQTJmZk9naWIxVVBQSmJEbWxhMFJKZEY4TUhCdG5xcjhXRktwcC1nQVYtM3lrUXVnUnExWVVDdVZ1VTdB?oc=5",
+"title": "Pandilleros encaran cargos federales por asesinato de policía de Los Ángeles",
+"desc": "",
+"src": "Los Angeles Times",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2022-01-14T08:00:00+00:00",
+"day": "2022-01-14",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWUhPTENQeDRmQTc2dHFtb25XTkdFWi1CbWFFMGE5NURRU0V0dkZYSXRXWnBQTU1FQWJmdkFBLTVrMThZUVlFd0xJN1NGenAxRXFIelQ5ejBLeWRnUUtUZGw4R3FlTlBWdERxd3BvWlZSb2lKMVl1VEJIUW1oZFhBSFUyTnIxWlVwT2ZDQ2VQWFVoQzB0V2pkcWp6WkZvTk05NUZ2X0NNMlhsWE9TRnBkMTFIZHo4U2xyd2xJLUhUU09uREZWV3VKcWhYcVFhVU0xNXdlQmxWZG11LVFwVXIzM0Nn0gH8AUFVX3lxTE9vempLSFQ5eU9oMGJlSTh0eUx4X2p5eVJMaDJvTFlMMlFqMnZaamtKdGd1eElmdHlqYTFQY0VfNTJtZTRiaXRrdDRFUzROQlpaRGxqYjFWVDNJX0xwbEZ2WkRzcVJCMEZRbHdlSG9jZWt1MWc5cXdUeF9IbDhVa0RJM3dzd2pxNXpzR0NCTkpkSGl5cEhGY1RoM2JWYlkzUkFuOW40UzBlMEFROTBsOGpnb3U3QnNVSVpsNkkxbmRoUXcwTDkxaHFuYTlhYUpGekh0OWRKVmhWaEY4ZEdwM0xSOURKcFE5N2VpaGUyZlBfdHgxU3Izb0QwZURkZQ?oc=5",
 "title": "Condenaron a 26 años de cárcel a tres ex policías federales por ejecución extrajudicial en Edomex",
 "desc": "",
@@ -42,6 +54,18 @@
 "src": "MURAL | Periodismo independiente",
 "lane": "org",
 "st": "reported",
+"x": "",
+"pub": "2022-01-14T08:00:00+00:00",
+"day": "2022-01-14",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLTE5QXhRT3dhNXRTdXROZll5Mm53U3BUX0RGVkRuT2FoQkQyb1FkMVVFTm9ubFhIQjVoby0xV3JKRnVSTzBjWC0wU3VWdmtjaGxuamIydzdKWEpIUFRDS01IeVZiY2RIS2lyci1HaVBVQ0ZRa0Y1c3BnRWE4amZBS3h5VC1takF4NUVuSA?oc=5",
+"title": "Pedro \"N\" acusado de feminicidio fue vinculado a proceso",
+"desc": "",
+"src": "TV Azteca",
+"lane": "local",
+"st": "charged",
 "x": "",
 "pub": "2022-01-14T08:00:00+00:00",
 "day": "2022-01-14",
@@ -156,6 +180,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb1I1QWsyUGJxZ09BMlVPZVlMamlrQ25Bcm5FanV0eGN0cjhJVl9BNnJjamstZXNJaVVpdUNmQ1F2SHVDQzBUUHlIUEc1SjdFODV3aUhJUG52X3JkZUMybHdQbzV2RG5iRmtMNkRtTVYxdnpiejdNV3dfd1Jvc1pxV3NmNGNNdzdvTHF0b19oR3c5VHlKaDJkcG41MlhWQXBCQUNteEd6cW9ZU2VGQjJyd1hnMA?oc=5",
+"title": "Sujeto acusado de asesinar a una mujer en Chimalhuacán fue sentenciado a 93 años de prisión",
+"desc": "",
+"src": "Eje19",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2022-01-14T08:00:00+00:00",
+"day": "2022-01-14",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQU9oWkJrUHJ1QUtFSUlDYjFBdm5VbEE4Tlc4NjFCVmJVaEtwOFQ0Q1E2T05qUE5HS05yanRrSmxiLWVMSXVNTDRwRDcwOHN5TXdaSnlvcDJyTFJ0SjFjWTFGd25MMl9zLTJPYkZtZllMWEdIbTBIYUhYZzJ3WERwMTA2MEZmRHd3WVctQzhxSy1JUWVGMHdyQ3c1Qno4bW9lV1FRQU51RG1CeHhuY1JqamUyOWIxSnNBYjc0a3B6SklRMmlsRW52VA?oc=5",
 "title": "Sentencian a 60 años de prisión a líder de cártel del centro de México",
 "desc": "",
@@ -163,6 +199,18 @@
 "lane": "org",
 "st": "convicted",
 "x": "Other / unspecified cartel",
+"pub": "2022-01-14T08:00:00+00:00",
+"day": "2022-01-14",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc2VjV0tRVzRRMi1xLVpyTkFBTFBUN3ZhQ3BZR3VJZHZiTVNJblhLN0g3ZVZ0WEM3b1JMc3ZVRm5JY3dreWxON2ttOEZKUjhZbFhCZkd6bFBiYmNsUUFuWHZ5bS1ON0x6NTBLMnU5SUZDdWQwNG02bENRQzQ4OUo3S19CZ2FxZnl2UU9DcV9IaXpocDNicUJpNk9pbEd5bVdRV2JQMXg4V08tWUVfN3B2Y3dUQ002WktoRWlzT1RmMVYtX3AyakYzdFZR?oc=5",
+"title": "Caso Sergio Mitre: Una historia de muerte, violencia, tortura... y negligencia",
+"desc": "",
+"src": "Proceso",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2022-01-14T08:00:00+00:00",
 "day": "2022-01-14",
 "bf": 1

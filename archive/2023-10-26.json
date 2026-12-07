@@ -1,5 +1,41 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLVV5Wms1WEdLMGJSMlA2Qm1fbnVWTm5abGRoQnJ3YTB6VkEzUlV2a0ZKaGEyR2JVSGJyVmpmZnlOT0FheGNJVndTRTM4bnRma0V6Vm9paENSZ1FESzVmWmtNZHktYnl4ZU52RG82T1VHOGU2eENkWVZyMFRIRFZRUnFfdlNKazlpWFNxVEhCMGhCdlVaa0Rqelk3RjVTNng1TzJZeHBCM3ByaGRuVTlQaThwTW5ZdWg3c3M3cE5Ba2tHNWNqeURYSjljYlV3Y2dwazBhQU10ZnY?oc=5",
+"title": "Activan protocolo de feminicidio por la muerte de una mujer en el Hospital Español",
+"desc": "",
+"src": "Proceso",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-10-27T07:00:00+00:00",
+"day": "2023-10-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWhaRVY5N0JfR29lMnE1WnRYSC00dm5YQkIwLTYzWGJrdzZ1VGs2TVFyVjZTYXNzUXBHZS1tVVItdE4wNy14alBYM1ptNXd0VG5DZy1fZTlFc0lyUTJibVBXbTdBWDl0Qm4xX2E3dDhDeUhGVmtXLWk3MzhSM2Z1bGctc3FYMGJCX0hlMnFlb0ZLaUVjOENJb0c0MU9tR3hGbFpCRFE5U05xVVE0N1h5RTdRVER4YVoyQXdmS2g0N1NYdEJ0VGRBV2t6QlpyYTMtd0VweFdzLUZYZ9IB4gFBVV95cUxPV1BWUVk3a3RZTHNaN2NOckFES1dLRmt6cFFzLWZhQ0p0WkMyZ3YzZWdMRk1PaDlEaGFoRDlmYVhuYl9KaW9ZMEdKdUQzSGJiR0JBT3JXOTlJblJQM3VzUXVwTG5sbTFkaUNsdWcwRWpYaWh0U2ZxMjV6TmdpSFZiczBPZzU3MHJRVmxmekMxVnpKSHdBZUhrQ3Q4U0t4UVhGelE0bTBMRTZDRElPaW9XNG5zTTFPR0d5bndnb0pJWFh3d3NKWXpVVnpXd3lDQ2RaSzM3UEFFdmtLNlN6REZ3Z3Zn?oc=5",
+"title": "Acusan de feminicidio, violación y privación de libertad a capturado por asesinato de niña en La Campanera",
+"desc": "",
+"src": "Diario El Mundo",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-10-27T07:00:00+00:00",
+"day": "2023-10-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQcEc0dDk2R1RZVVR2NWt3dEY1TXppN0NOWDBubkF1WXZzU3BNUjhDR3o0WFZHTmNQMTFDbE45eWpVZjVoUFJVaUZQeEc1d1JKRFlkMy1NTnhCX1dfaGJ1YTdYdWpHRFNDODJMaTZZMEIxUzNIM0ppaEh1QjkweUpRNVVEV3FRTTJsZ3RJclhHWFRFN2IzUTVwMURIOEg0X0k1NU5jT3pNVDgzbmNYVDF1YWdDQlJ2UXZ5Q2tmS3kwXzBFWWRKeTdVUHlHTjRJbWdzNXE1eVRneEdBdUXSAeABQVVfeXFMTW1nRGVyY0NSR051RzBqdjdtQmVvZGVlOHk5VnFnLVdBVy15Q3lCU3pMNUhqd0lMWGc2SVc4QTFjV2FIS1l1LW1LZU5iUUU5Y3RsY1lZS2x2THB3YkVPek5mMEJVUk9JZlpUaTR0UXN6RmtMSk9KUU9GSTZqanZJUEN1Y0NBZXg0SE45bnJESW94VUNlRVowS2JiMzk2dUV0RFI5Y04xS0h6VExoX3BIVzQzcEhpWDRLcEkwSG5jM1NwcmhFTl9Wb09OSkljVFJnWGtFVFFiX3lfT0tzcS1fQVQ?oc=5",
+"title": "Acusan formalmente a Edwin Alvarado Lazo por el feminicidio de niña en La Campanera - La Prensa Gráfica",
+"desc": "",
+"src": "La Prensa Gráfica",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2023-10-27T07:00:00+00:00",
+"day": "2023-10-26",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOX29aUU9HOC1DNDhLeGZvbkdiYkNoeXBnS3ZBdHlBLTYwRWFUZjRVNEIwNERuRGxFRHBRX3gyckNsUkRwVGVoTlZEUF8xVXZNekJ5WlpqeFJESWJBRmtNVmY4ajR6NVp6TlR2Z2YzeXZHZE8ydHk5bUdpdnlIUElHbFBEZ3pPcFlqZnduMzJNSzdJY21yQTlmelBBZU93c0tjd1JJX214U3BvamJoWDIydDViWXh4VG1vZXp4S0hSUXRZTWFrT0h6SEdSX2hSNUtGN25yNWZEYTU2M1VIWlNNemF4b0wzeGpnOG9YSTZR?oc=5",
 "title": "Narco uruguayo cayó detenido: se dedicaba a pasar droga en la frontera y tenía alerta roja de Interpol",
 "desc": "",
@@ -60,6 +96,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkFjb3V0NHZkZWtTQlE4Rk53TFVYZS0wY3lUUlg3TzN6QldnbG9kNnJCc0xMUHA0MmgzcWlQVUItZ2RtYUo4R3QtdENYOWJTeVdWbW9TQy1Gd2hXMEQ5QjhKdzIwbGszdGdaY0JoQnFEdjJQa1dwdzJ2OWtZYTE3RTI5NXFxekpEYVlNSE95aWZUMVJFazJxZk13c3FaUQ?oc=5",
+"title": "Matan en Salvatierra a chef y exfuncionario",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2023-10-27T07:00:00+00:00",
+"day": "2023-10-26",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQN1RKdTRoV1JnV181YjRSQUhZMVFjSmFKSlBvWkJyWGRZV3RMUjVWa0hIYkM3aXhfVk13ME04ZW0zakJmNU1TSlFPc0ZkNFFUNEkwMFR4VExtdjRFcWN3cjJnOTNHaTVlRUtTNjdpOGlyb1R1VUludE1xbl9DZVc4NmVtRDdHTWFrMDdQRzJsUF9wWmdWdmU4RVp1TnlBRHFya3pj?oc=5",
 "title": "Sector eléctrico, el punto de 'Encuentro' de la corrupción de tres gobiernos",
 "desc": "",
@@ -79,6 +127,18 @@
 "lane": "fed",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2023-10-27T07:00:00+00:00",
+"day": "2023-10-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGMyRTBha3ZpNDREZW5OZGE2azg1T2VMTllGNUZEaVowYU9rUDgweVlMYjJfRTc0S2FjRC1XOUtXNTlhWUE3c2xXRjQyajNUb01rR2FScWY5T3RLWkczWDdaalJvQTk4LTRmUWVuRnFXLVBMdGZvWVB0U1ZjQlhOanh6MUxDQXJEZ3FpS1l5WnhYd3NFRzlJbDVHa2ZycVkwTFhzVF9YRkdPUDBKVGhDZkdCLXhkSmlJQUp0V0M1ekvSAc4BQVVfeXFMUFpndXhVN2FrbUtPRkpDZ2k4VU9mUEtQdzEwVFRlRkJ1Tl81S2xoc3l5YWF0NnVpMFhGOXE0cVVDd3NNd2FDTkxHRVZtMGtiY0lEMlRpVUU5NktDdWU1QWhSS1U5QzJpWW1Gc0NKSkpkek4tMEg1TlhKWEV3RlpINnVERW82WVVjN3RTMzVOTXZENU5YQlpadFN5dUpLMmlTU0JLa1Z3a2gtLTU4bFRmS051MERqMWQ5SjZobWdTS1dvVGhXRzNnZ3lFOGNmMkE?oc=5",
+"title": "Intento de feminicidio en Bogotá: adolescente es señalado de apuñalar a su exnovia",
+"desc": "",
+"src": "Noticias Caracol",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2023-10-27T07:00:00+00:00",
 "day": "2023-10-26",
 "bf": 1

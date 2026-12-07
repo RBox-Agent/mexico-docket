@@ -24,6 +24,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSmk1VEZiWXRrcWhOMkpCczlxa0duNU9fZDU1U0xGRU1pOVRBejlJbjlZMlRrTnFSLUstYjBHQUtyV0pybXJvVDJxOXZpUDhvMkY5OFZxWVhPU2NHZFR1VnY5NjRlS2pwcTU2RWZISmRRLTU5b3ZQTUcwUDhua2RlYlI3U0F0NGk1VXdn?oc=5",
+"title": "Caen 7 por feminicidio de Angie Michelle en Puebla",
+"desc": "",
+"src": "Quadratín México",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2020-07-20T07:00:00+00:00",
+"day": "2020-07-19",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUpVdWFRenhwS3lTdm9rUEJBc2oteEF1OUxZWXJ1bjU2eWJnMHc1cWF5ZWRNanEwYnpTVkRDVWVVeDlxQWt1d041dE84VkpCVXFmczFVcXdkZ2xzc21lWjB1eVdURnNlcVdNOXJyek1xVjFpdWxIdnFLb0lnWlhpNHJyb1FfeFpaYmFLQ2JR0gGOAUFVX3lxTE0xV1F4d2dXRE1qLTNwak81bE85ZTYxcFN6eGotUHhFS1hFQUl5MjdSSlZKcXlDUzNJVWdnVzJmVEVHSUpETzJjQllZcnZ5VXg5UVFXUTBfQTBLdGQyd2FqUGlNdEdtTFA1aExTNnBINmlJMlNSOXYtUExBS2ZlM0FGTzJ2bHJpZ3gzRjd3aHc?oc=5",
 "title": "Ex policía ligado al CJNG es vinculado a proceso en Baja California",
 "desc": "",
@@ -31,6 +43,30 @@
 "lane": "org",
 "st": "charged",
 "x": "CJNG",
+"pub": "2020-07-20T07:00:00+00:00",
+"day": "2020-07-19",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUUZvNmc2eWltY2dYbDdlcy1sYUotb3pEa2M4azRzaG9nMWtUWUFCYVMxQlFCRG52ZXVQbHZWTkpycm03clc5RWNLNmtUc0JqcHVvZ2JENDA2Wl9xNnRhOHN4amlBX2RsX2RmTHNxNWFteWpxRmo0eHYyeVJmRDVHUE1VeUhQZGlwVDhWaVREb2t0bWpWUEJhdw?oc=5",
+"title": "Dos amigos de Angie Michelle son los principales sospechosos del feminicidio en Puebla",
+"desc": "",
+"src": "Yahoo",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2020-07-20T07:00:00+00:00",
+"day": "2020-07-19",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUUNqRUVLQ0RXNUxrSUVRbzBGc2ctVV80UnBEQlBic0VUamNPa3BzSURIN256bFRuQVgyaEo2Qlk3MGxfUHdWZWQ4aVF2QTdDcG9BT2I4OHFjbEhSZEw3dklNSHV4UXE5VU5VbjgwOENid0g1M0M0MHV4LVNqdTI1OW1hbWJ4dGhwbTBZemVxZDlmMFBoZjBtQXBpTzloU3QyLUZoQU5tV3XSAbYBQVVfeXFMTWQ5RlV6ZjdMMThSVkdlQTFaV09wMUwwTkhQWnBWaTAzeXF4UGFRbThKSURuckR4ejZjNWlkd1B6MGMxTDROaWxXbjdDc050UHdrZkJGdTBoRndmR09haDNwY1paZ0VPR0hmajFXZXJJRS1NLWlqcjRhc3dXSFRQRUhKOXh3VUlXa09MaXBZOHlYTWo2VnRtRUMwTHZEVzc3OFBUZkNXbHpEMGxsa2FKV2pEZUZOanc?oc=5",
+"title": "Fiscalía no descarta que docente haya sido víctima de feminicidio en Tobatí",
+"desc": "",
+"src": "Última Hora",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2020-07-20T07:00:00+00:00",
 "day": "2020-07-19",
 "bf": 1
@@ -54,6 +90,18 @@
 "src": "La Nación",
 "lane": "org",
 "st": "charged",
+"x": "",
+"pub": "2020-07-20T07:00:00+00:00",
+"day": "2020-07-19",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNenFodFp3dUV1M1BOZmNwSlJGSTNjQlBhdTdTamwzS1BHQ2RCeTQzOGhkd0dOOU5RZ2EwTUZLOEU5emdZOEZLRGhsaW42OEEzWDNpOWZsb0tOV043TWxoa1R5V0MzNzkxNi1hRG54NnJsR1JULTh0NjZHd1g2MF9wR0V6UFFta2F0cXZaancxODc5cl9FR2MzemJVYlRTRUR2ejBQUmc1QVgxNDRjWkEtbTItMjZNeGhaM3dqZ2wzeGJhaFhEcEE?oc=5",
+"title": "Mujer se desnuda durante protesta en EUA por el asesinato de George Floyd",
+"desc": "",
+"src": "El Siglo de Torreón",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2020-07-20T07:00:00+00:00",
 "day": "2020-07-19",

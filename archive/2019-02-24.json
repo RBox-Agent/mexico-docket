@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcExLWV9adng5NEp3eWJja05TYkN5QWpPUXk5bmZ2LXdOYTFocnhyMWZFeTBFa2VmQWhwbHJIVHNiazRJQklra3JaU0d2VDZ0dnpucVJoOEtqOFJKZzFoaGJlWjFtMTRZQndzWmlRcUpJRkpDZEhPR2x4OEtmcWRWelNPc3FSZw?oc=5",
+"title": "Asesinan a ex comandante | Diario de Queretaro",
+"desc": "",
+"src": "PressReader",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2019-02-24T08:00:00+00:00",
+"day": "2019-02-24",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNlkxUDNqaWVieV9GZGVUT3Z4MWZoNzV1U0d3UFVVZHZ6MXR3bF9IampIb2dUcDI4YWRXbXN4aEtCVGw1NndBTVh3aFVvLTZHeGJRU1Jxa0syZkZPTGk3MHpxdl82VUtBVzg5Ykd6U3VyV2NyVnp2UzI1QUVHZ1R6d2NveUF1Sk1xNjkxZjJjQW5femdLS3N2XzN5MA?oc=5",
 "title": "Atiende Gobierno de Oaxaca observaciones de Auditoría Superior",
 "desc": "",
@@ -17,6 +29,18 @@
 "desc": "",
 "src": "Proceso",
 "lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2019-02-24T08:00:00+00:00",
+"day": "2019-02-24",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHVMYzdMTlNDSXFnajViTkhZSFp3ZUVKcy1RVjF0bFVSSUZjc05TaXF5Wk9rbGYxdEEyOGJ4U2lFWTBtRG93b3FLcWJ6ZXZ3c2duY1otMGZMajZFZVNHM3JYN1JjUU9ybmxhWTUyYm5mU0F3aUpmQVUyZXVrVjBjbFJkd3U2NW1qdEFCZXFLX1BkWE1uTjNYdm9sS085eTBrMmdhaGRONi1XQdIBrwFBVV95cUxNbjFSUmdYWFY1YlFyZXc3aE02Z0NWMGZlQWVhcVl5MDA2T25USjJkMkRUWVlXSlQxd180NFZjWndKMWxETkpWV1JqRFl0RDhHT0tpTmlXM1pEV3JlamZRRi1hQVNDalhGMGpsemI2R2JMRWpKYmloS3hzd1NfV1NHSUpMU3VhclFrQ3dNakY5RU5YYndTYTBwWF82MXU1SXk1d0ZzUjg4SVNGQU1Bd2Zj?oc=5",
+"title": "Hombre es rematado por un sicario dentro de ambulancia",
+"desc": "",
+"src": "Opinión Bolivia",
+"lane": "local",
 "st": "reported",
 "x": "Other / unspecified cartel",
 "pub": "2019-02-24T08:00:00+00:00",

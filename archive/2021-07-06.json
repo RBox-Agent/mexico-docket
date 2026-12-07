@@ -1,11 +1,35 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbFdHb1lpaXBxSzVGUlJPLTItRVFLcDF1c19YRkFmWDMxVlp6b1ptVGhNSTZGZmZhdXpSYkhqZ21LblpVOC0zV28yQ0NrS1czN1lFd1hwRjVZZ0xDZWRpUEtXM3pJNUtVT3JVZXdyOF96MjJZT0lNVDhQMTNWXzJ1TjFRaFhaMXZZNzl0dVRPdTZsRUFUQm9qRHZxQVlkeEltUk9sLU1TTnJkZDRyNlBvUEZ2WHd4czBJX2hMTk9xOG1selFTN1VISnNFcXNRbk12XzJlR1p2SGo?oc=5",
+"title": "\"El Matanovias\" recibe en la cárcel una orden de aprehensión por otro feminicidio",
+"desc": "",
+"src": "Proceso",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2021-07-07T07:00:00+00:00",
+"day": "2021-07-06",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdmxiM1h2WTlRWGE3QXhqakJpOXQ0OWxjYV85dGMxeHlVYUxXZjJmd2lVY3J6V09PejRSMXNFdmVtMWRVcDVvTVFtazJ4VGdqVzh0WnpDNkIyc01PRXY0Ul9Bb2xxa1oyUTZQRW5uV1ExUi1kTmtTNXlRYkNEQ0RJZjNGdlJyWk55R1lWSG1GOVh2V1owM0lPdlZpM3dZSTJSXzdHZ3hwZVdzM1FNTHVFOGFROEdyYk5YX194aFNybG04dWtWcEd4c0F0al9vQUpLaEdKNkh6RzI4Qkk4WnNYeHhTSm12QQ?oc=5",
 "title": "García Cabeza de Vaca critica investigación de la UIF contra su primo; \"ya no saben qué inventar\"",
 "desc": "",
 "src": "Proceso",
 "lane": "fed",
 "st": "investigated",
+"x": "",
+"pub": "2021-07-07T07:00:00+00:00",
+"day": "2021-07-06",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xZ0YwYjBaNWdmdGRuWjN1NjdCUHdYQjNJNEFGYkN4bHhxNy1OVTNuUExRNnJjTnI2NW5pOHpzd3FRZDN5MEJuanJCZzRfU0VpQ05EMFNjcHpBbXVGUHhFQ0lxMU1ZQ1VuQndtb2c2cUc?oc=5",
+"title": "Manuel Buendía: el periodista mexicano que incomoda a 30 años de su asesinato",
+"desc": "",
+"src": "noro.mx",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2021-07-07T07:00:00+00:00",
 "day": "2021-07-06",
@@ -36,6 +60,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeXRJYUFaZlZiU0VRM2tXQjFQVFM4d19UdVFwS0I1VmtBeUltOWE1V3pqR2RRcHF0MGUyTm9sQ0J2d3dpMkx0Y1hna2VZdzVUQVhmYkRhVnljYUFNc01XLW02U2hsaTRJLTg4V2lWNjlXaUlQVkZkTUN5SktxY0gxZlc5QUVaNnRkT1JwX00zTVIxdENVWjdpbmdYZDU1RTRa?oc=5",
+"title": "Embajador de Haití en México condena asesinato “bárbaro” de su presidente (nota de Bertha Becerra en OEM-Informex)",
+"desc": "",
+"src": "julioastillero.com",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2021-07-07T07:00:00+00:00",
+"day": "2021-07-06",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVJTRjZuSlBKdVNWWVFZODVEajBWTWZ1Q3piOXcxcUlJbTQxM2I4VnlnanFNUmk5amNVSm1rSHBLbEw1eVo0VE5aY3VXUkppTU1uZ3I4MlM2RVFKNFo1SEEyb01BT1Q1bkVzdExfcE1qWENCSWtuY2QzRU9BUXFVdWZ4YVJKM1NjdHppRjljckdvWUpVY1Q1ZVNiOGRzSlBnLVl5TXhiY1VtUQ?oc=5",
 "title": "Petro no secuestró y asesinó a los hermanos Zuleika, Yidid y Xious Álvarez",
 "desc": "",
@@ -55,6 +91,18 @@
 "lane": "org",
 "st": "reported",
 "x": "Zetas / Noreste",
+"pub": "2021-07-07T07:00:00+00:00",
+"day": "2021-07-06",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWElFbmRxZWd2MGF5WW1iNTZscDdKZXpMcWlaRW5faXNTUmNuazBCTW05dzUyQ3JjV0ZoY3RVN2g5SzQ2NUxETnNWWFBXVjJmZXNwSjdXTGNna2lBaWkteUt2ZGt1aFRueDBCOV9kLU03MVVHOWR5cHRBbG9sRUNqOVVSVmRJa0JmUjlKcjllTWZMWHNjUEhiUzJFakROTm13TlhEOHlDNjh6cnJiUEtXdHlCU0h4NDhJdVQyQmFRdDdNN0g1eVhMYnR30gHkAUFVX3lxTE9pMTlZN3p6Wnhvb25DWWlzei16RGtTMjhnNlVyekp1WUhkTkNDaXJZYWtpQ21IZ0pVekNsRDIwTHdnejVCZ2dGSm1aR2IwalRwcU5EcWFjQVBwejRqZVU2YXk2M1dUTjhNZUN4V1hvMkN4ZkhzcmJ3cTRtZDN6ZGhkQnpxMm9LLTRNczJtZ3ZEU3ZPdUV5YzV6WEtHR0FXU21peTVEMXZKNi1NWmN1Y3dTOHVPMHl0OEJmTXFEWGNVam5CeXo0MW1vS2RkcWRFVEJRWExxNWxYaUlUUlBsTVQ2WXRReg?oc=5",
+"title": "Masacre en Michoacán: encontraron cuatro cuerpos en carretera Peribán-Buenavista",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2021-07-07T07:00:00+00:00",
 "day": "2021-07-06",
 "bf": 1

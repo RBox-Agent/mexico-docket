@@ -60,6 +60,30 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSmx2OUJTcTJDVzFMQ3h4WEdDdnpVcHRTNmFtb0VIMDQ2UlFVbEZRenNPLXBrdVRGRXAzblFOV2Z4U2hpTmtPUGc4ZGhkQi15eTFmNi1kclc2S003azdNdW1RbkU0UDV6OVoxb3M0dk1DUXNLdXhyZERqSTk1eERyU3ZQajV1RUZodW1nWWFtcWI5NjBKajFfMzMzblJCMWRqMml5WA?oc=5",
+"title": "Policía Nacional realiza investigaciones sobre asesinato de agente en El Paraíso",
+"desc": "",
+"src": "Diario Paradigma",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2023-03-27T07:00:00+00:00",
+"day": "2023-03-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTmd3dWh0MmFqdjk0WGpiMHpoeXhFYzU2OVE2cmdKaTU1ZVA3UkxMUVo2WVo1NlVWRnJOS3BPR3VKNmd1eUJfU0RmbHVWN1ZSUW5NNzlQdnYwdEpUelVzWXhRNVdNOFJPMElOTHN2WVFTR3E5Vk5oTEZFbm9CZG9rZjNnTElpU0RnZjZqYUVpZzJmckVwN1hCS25wTmNUU1NpLVZoRUR3?oc=5",
+"title": "Por el feminicidio de su expareja juez envía a la cárcel a hombre en Bogotá",
+"desc": "",
+"src": "Bogota.gov.co",
+"lane": "board",
+"st": "reported",
+"x": "",
+"pub": "2023-03-27T07:00:00+00:00",
+"day": "2023-03-26",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOW1BcVlfLVRrMWdQTGNJT3VPYXd6bTFULTVRMmdBdEc1T29WemJNUGdxc29pcER5M2t6a1A1QUczbmQ1VUg1dGtXZWFSNUNOTEZDMjRaYk12bUhkSWRkM2NZaXZaSDAwN28zSmNCLVh3LXlNdDM0OUxNb0VPYmhOZnpXUFJLbDY0RUU4bmVmWGZ0VTB6TkhHUTRqRWgtTE1KWXM3WDByMzRRWlBMNTJhME42c9IBzgFBVV95cUxQdDl0c0VQTXRyRXU1aWhkcnlsQURkNlh3NmxaY2tsTHQ5QlFSeVQyeWM3UEpRNWhYcjNnYmdrNTh0MjVRaGhFdGdfLTZZeFlLbG43d2JwS1lySFpvSHpMNUJVTXRQbGFRV2ZHNWxqazlUN0w3QjVsX0gtT1VQOUlzaHhFaEVOaUQ2TFVJZDR3WnFDbTBSRjZmUkF1NVVERGVxaTJwb2dUTlplN003TVpvNUd0cGd1WmRSME9QdzQtNE1CX0dYZnRHeVA3QjdlQQ?oc=5",
 "title": "Vincularon al Cártel de Caborca en asesinato de empresario en Chetumal",
 "desc": "",
@@ -103,6 +127,18 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2023-03-27T07:00:00+00:00",
+"day": "2023-03-26",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPalVkT01xUEt6d29KMGhtSmJiQjluQkgzV2ZhMHpfY3VvVmtGd0VTRDFKVElibEFxazZmbEZGS0VPeDdkNFUzYzBXZHlid2hZVlhpR2Jkb0RlZnlpanlJOXBKbWhnZUN2SEw2ck5IWVZkemhWWFBkcnZCT2VuSndoWTJRMmNlekZ0VS1ZNFJKZ182RkQtQkx3Ulo2VFViSzFOak5fNjN5aHFwQzg1MVBFa29SbGV1SjZtbGtUd3VPMFdZTjTSAd4BQVVfeXFMUDJDZWZ3a1VvRkZ3YVVPTmg5MnAzOWdNcXRnWlVXY0d0SXdVSER1QURldkl5bGFoVm1Ja3RfbFg4ZXhkREhPLUxXNm1SbDY2YktCZktnNklJN1pzaXB1UTdOUkhsdWNMRVEtT1RCOWdrR05DcV9RX2VCd0RWekk5ejhyLS1sYVZ5Rk1QUmxsSmdCR012ZjZ1aFBrOTkxcjF6SjlrS1lnYVZVb2NYb1pwSXNxQVh2cnpDRzUzdEtWZzB3MldwMmctOHhNMWtyZGRlcmhzajVBZEUtOXp4al9B?oc=5",
+"title": "38 años después del caso Camarena, el CJNG intentó asesinar a otro agente de la DEA",
+"desc": "",
+"src": "Infobae",
+"lane": "fed",
+"st": "reported",
+"x": "CJNG",
 "pub": "2023-03-27T07:00:00+00:00",
 "day": "2023-03-26",
 "bf": 1

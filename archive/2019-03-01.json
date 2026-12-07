@@ -12,6 +12,18 @@
 "bf": 1
 },
 {
+"link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQVBVQ1RvbWF4VmhRMC13NjJ1VkhNeUlMZWFfWGpOU1o1bkRpX2Q0MS04RkhpNE1fbzJwMWlkQUMtQks0bW5ZMGF5YU5iMHpMMjFPYXRNM0pJNHhRZUdrTHU2RmpxTG1Gb3Vlb2NFS0lPeEpfRU83QzlvamZ5X1NOV1pvbmx6Y2ZIWGFuQkhydEVkdWdM?oc=5",
+"title": "Matan a funcionaria de Pemex en Tabasco",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "board",
+"st": "reported",
+"x": "",
+"pub": "2019-03-01T08:00:00+00:00",
+"day": "2019-03-01",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdGhEQVBSQll6XzNldkR1ZUV5UnVfd09zZWJGZmdvMmFYYTZ0MlM5eUdGVWwzR3hacHFUUVJxWld4a1Z4dEtKZ2w5MzhsMnF4c2FjcDlkY3QzellxS19kZ3FGSUJFMU04ZGRreEt4NXFkNUNqM2NrV0ZudUhmTjFvREhzRFJGVUpKM0hLeDhIcEZoUW9wWkpmRA?oc=5",
 "title": "Universidad Autónoma del Estado de Hidalgo es investigada por la UIF",
 "desc": "",
@@ -43,6 +55,54 @@
 "lane": "org",
 "st": "charged",
 "x": "Other / unspecified cartel",
+"pub": "2019-03-01T08:00:00+00:00",
+"day": "2019-03-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeC1xMWF1dnJXUmNkVFFvbkszNVkzRmJqYWpKbjkzUDNQNXIzNkJET0VZeTBZQ212T0FMVXZmUmZmY2k0dEhJNktmQzczWjlIN3lZX3NnQXYwRjBRbVU5UHdzU0hBOTVTUEhTeUJFdk5OM0VDS2VPamtkbFdHZUlPZlE0TDZ1cEJEM2dVT3Q4QmpsQ2FxNEh6UGpMNUl6eGExWEEtOUk3Z2hqek1SMHfSAa4BQVVfeXFMT3gtcTFhdXZyV1JjZFRRb25LMzVZM0ZiamFqSm45M1AzUDVyMzZCRE9FWXkwWUNtdk9BTFV2ZlJmZmNpNHRISTZLZkM3M1o5SDd5WV9zZ0F2MEYwUW1VOVB3c1NIQTk1U1BIU3lCRXZOTjNFQ0tlT2prZGxXR2VJT2ZRNEw2dXBCRDNnVU90OEJqbENhcTRIelBqTDVJenhhMVhBLTlJN2doanpNUjB3?oc=5",
+"title": "Fiscalía presentará acusación en caso de Feminicidio de estrato seis en Ibagué",
+"desc": "",
+"src": "Alerta",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2019-03-01T08:00:00+00:00",
+"day": "2019-03-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTEFrS2dsVTF5MW5HWUI4RzlIWE5ObUVNNGZ4eUw0eThwMUdwem1nbHltNkNiY29TUVc4OGRpSjV1Uk9TbVBhWXc4ZFVud05nUkNZdWhnRDc0MzlsRWkyOUxCakJOTG91Z0dYeDhKUVFRRDkwQVFkem14em9saXRsSFU1QXJ1dTZWemhOSzZKa0hfdk1oTkR6a2t0WlFTWVVQUjktWkFpOHMzUFBSaElV0gGvAUFVX3lxTFBvbW8zYW9rNjd4YTM3bzRXeURLa3BLLVFWaXU2SGFLTWJxRDNiaDByczY2bl9OdENZWXBRX0JpeDRTYVNEWkcxeG5qN3ppWGV5ckhFeWlWLTFVRlFvTXBraFBYTTZGUWpic1p2RThLSXZCRTRzbWFRMDgxLXBsWGRvMEJkNnNqcE8ySDN0dWlxQmYyQ3cyRUltRVlmTjlsNFRKaUVnSVFYbGktMUMwenM?oc=5",
+"title": "Fiscalía sigue la pista del posible responsable de feminicidio de Rosmery Castellón",
+"desc": "",
+"src": "Alerta",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2019-03-01T08:00:00+00:00",
+"day": "2019-03-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZF9QaDVfYlRNeE8wUkEtT1BhZzRGb2VWTG93NnBRT2htSHpBaTJCazVPbDBhMXhxMkM0VkdkMjZLdmxTbG5WYVVyVFQ5NDRiVWl6enVxTEVVN2tJRjRVOG82VldGRzFIRUZBaFEtT1B5RzlBT3VlM0dQOF80OFhYQzdiRjVabHdlVkxMMDBBUUJTQl94NGM5azIzR2tfeHdEa3hCUmxvTmI0Zjloc1FXZDJvOFppc1HSAbwBQVVfeXFMUHpOYlRPNDMyb1RyWks2VVgyZnVLcW1udV9fS1VXd2Z2UHZubVVnWlBlWkJzOUpfZ1B3N2ZkcG8xcFpVY29YSDBKaHQ5U3Z6M2pzeEdFcWh0X3h5dGx4MlFsUUpYUy1Kdk1nOU5ncDZxZThDbWhpVjlPTkJXSHhrMzZfUUV3YzNGUl9wVUdsMmRPZEVMZ2ZWbjRKOG9rcFdEZVRwUmM3WWZqbjZWUDZ3RnhNS3FlZXB0V1ZOMXE?oc=5",
+"title": "La serie del histórico asesinato de Luis Donaldo Colosio para Netflix ya tiene primer trailer",
+"desc": "",
+"src": "Xataka México",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2019-03-01T08:00:00+00:00",
+"day": "2019-03-01",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZmZieXpiUkctVXRkNVNSR010WTdHRkhYOGpKNnlqVDQ0TmdDdHllbm9OdDB0TlB1TnZnNHZac3JJWW9NRmhZYWVaT25GeENaUXpORURnN2ZkV2Ryd0E0d0d4b2s1YWNWblBIU1VZcTFOOTdUdndhOGVENUFTdXlsY1VSWXlqbnZ2ZEZfby1oQU4zemtxaGktalRtZ0ZVck1TY0JYU0lNTUJUbzlQa0FuOXRhdDhCNnJRZ2lmVjVvTW3SAcABQVVfeXFMTmZmYnl6YlJHLVV0ZDVTUkdNdFk3R0ZIWDhqSjZ5alQ0NE5nQ3R5ZW5vTnQwdE5QdU52ZzR2WnNySVlvTUZoWWFlWk9uRnhDWlF6TkVEZzdmZFdkcndBNHdHeG9rNWFjVm5QSFNVWXExTjk3VHZ3YThlRDVBU3V5bGNVUll5am52dmRGX28taEFOM3prcWhpLWpUbWdGVXJNU2NCWFNJTU1CVG85UGtBbjl0YXQ4QjZyUWdpZlY1b01t?oc=5",
+"title": "Detienen a un gerente y tres exfuncionarios de Cotas por robo de $us 7,7 millones",
+"desc": "",
+"src": "Opinión Bolivia",
+"lane": "local",
+"st": "charged",
+"x": "",
 "pub": "2019-03-01T08:00:00+00:00",
 "day": "2019-03-01",
 "bf": 1

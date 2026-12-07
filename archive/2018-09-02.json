@@ -1,11 +1,59 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRmpxUkUySjNmRUlJS1JtREtOQ2FsTkJsRUtNN3dKajE5blZCRlVYQ2RYWE5ILTFQcVpnUDdXNlY1YjVMb0lobktzZWd6S3dHa0RGWEttVmFRQjVqZnI0dUJDbHBhRGxULXg1OHI3R3Fnbk9vVkFFallab3ZoVno0aDJlanZ0aFFRRUZRaWlKSWZzNG1JZEdXMHA2WFNxMEJld1lwVFAxYnl0TVA1XzBGam1xU013dGxVMm9OWGFJdC1WeFdjRDBUaUEta1JQNkZteDVweUNaeXJ5NVY3MVdNalFR?oc=5",
+"title": "Comandante asesinado había dado golpes importantes al crimen: alcalde de Guadalajara",
+"desc": "",
+"src": "Proceso",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-09-03T07:00:00+00:00",
+"day": "2018-09-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQTFtU0hhUlljdmg5SldzMUYwMjFQdXIzUW9SNlc3cF9GVDNfOTVOa081VVpsdjVwSHVSczl5Qno0VmRaQnpuajJVbmhfUW1CbjhidzBhTmF4RWhaR0RsVVB5UjBWajBHNTBYeTRpS2Z3UjMzYmfSAXZBVV95cUxOR2F4ZzV3RUhMTTRqN0ZiRG5XbUdna1drXzZzcFloVnVmN1I1NmVzdV9wcE5wRmxsWEJMZzlpUFZSYXhFd0NIdzk2aG9xM2dJVy1EMW5sVUF4NVk0ZnpKbm5PTDVoa3JkSnh5WTNuSk1kUXlDSDZ3?oc=5",
+"title": "Matan a alcalde electo de Nopalucan, Puebla",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2018-09-03T07:00:00+00:00",
+"day": "2018-09-02",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbzFmd1E2aHJLazhkU0lZdEROLWdrbVlESkZjc0Y5Vl9iOTdwd28xUnd0LXRxQ1hQUktVUnhBbm1ibkN2Q3owRGJPLVZDNEZoT0FPTHhUdVBXY0tCSHFtZUN0TG5MU2l0dE03Qm5nX3VKSnVrX25MZ0lPTmZwblpENzBHV2R0V0Z4MWc?oc=5",
 "title": "FGR investigar­á contrataci­ón de pandillero­s en CEPA",
 "desc": "",
 "src": "PressReader",
 "lane": "fed",
 "st": "investigated",
+"x": "",
+"pub": "2018-09-03T07:00:00+00:00",
+"day": "2018-09-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUUdwenl4YkJQTGd0eC1ZckxYS3NzaGxBMXBtRVA2Smo4bVdNMWhDRW90STlrUTdPdUJjempBZEhNbmJqMFlIczI5WjlVRlIyUWY4ajJyb1hIRkpMTUdDa0l4R0JVU1hISGQwbHJGZGlCVnFFVnhiVmZTUzFOdzFYZlNoR2NjT04zbkxUTzh30gGWAUFVX3lxTE80RHhyWWhLbk9Vb2tybDNETEktSDRsRE1ISXNiVFBRS0M4TkZ6YS13dGExSEpIQ1Z6MU9aamp0b2xkbVNXWXhPV0hkaTRZOW9fa0hHcG8zcTBBbU1Ednc3VzlURXhOOENFNDNwX2RiSU9LdTRiQkdLNHA2bWIweXMzN2ktWVdzU3hTT3dyMzVhTkZ2WDhiZw?oc=5",
+"title": "Capturan 97 pandilleros barrio 18 por homicidios",
+"desc": "",
+"src": "Diario El Mundo",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2018-09-03T07:00:00+00:00",
+"day": "2018-09-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdkdWWkVfV1dWdGZZWmpYUWc5Rk9IUk5Tb1ZUNTZKVHFXZ190aHdVRzNyWGlOaVp4ZFY3akc3WEQ0V28wWkNtSlozaTF0YVRjMGtXdTRaMGZxWXRzdk1oNFd1b1djajRTMFZVc3c3amNablRoN0F6UmxmeDRvVnFQekEyWDM2SldiblhxaFo2a0FTWUp1QTdjaUJicjVYbV9l?oc=5",
+"title": "Secuestran y asesinan a Miranda Mendoza, estudiante del CCH Oriente de la UNAM",
+"desc": "",
+"src": "Almomento.mx",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2018-09-03T07:00:00+00:00",
 "day": "2018-09-02",
@@ -19,6 +67,18 @@
 "lane": "org",
 "st": "convicted",
 "x": "Other / unspecified cartel",
+"pub": "2018-09-03T07:00:00+00:00",
+"day": "2018-09-02",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNVVHVDZPajJ3M3Brd04yMmJ3NVJwWEFyRFl1NGFNNmxKWWV2Z2ZTWU5yaHN2eFBRenVxanJsaXZJWWJjeGJjM3BCWF9vWk9FREd2OGpnSlNQSXVmQ2Z5STZMT1ZPWXc5aXFZbDlldjFhcXNJMzB2M20zdFRVOUlXaTY4TjFpWnR0Z0VxbFJaSmZjanFrUVBJaVhBLW1mdUQtNGUyRmxtUThKQQ?oc=5",
+"title": "Asesinan a policías de Guadalajara, Jalisco, en emboscada - El Occidental",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"x": "",
 "pub": "2018-09-03T07:00:00+00:00",
 "day": "2018-09-02",
 "bf": 1

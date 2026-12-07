@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc0hnODNUWGlZNE1xa29uVmdRX0tRZDBsUzA5NGQ3cmRfd3dOV1ZjejkwaHBrUGF1YzBSZEV3VnlxaC1kX2o3cEM1UW9yZ2xscU5JeVkzaVR2S0l0WGRTa0hERzlPUDhFYTBGLWZfdnRnMDBGeE9BT3F4NjlYOG1oM0VSREphWHhKbmxvcjF2Nm5YYUh4UkttbFVER0tQRGtVakFhSFg4eEZ3cmhnTjJ4Q2VtZVZiSU9HTjdWc203SG9lSzk0VHFabi1aWHNaUVk4NkHSAeYBQVVfeXFMT0V5MTdOZmJ1Z014cXBITWFhejBHc0tXRzI3MFZwQVUza25ud2F5cm1zN1kyNHdhX0pNclIta3h5T3oxZTF4Qmh0Si1OREpGUTgwOU9IOFR2WGRkUTEyc3ZmeVFIcktnM0Q4V1BVQVdWbjRiTzFkZHF5ZF9ob2pSZXJtWXJaREdlcXVVQjdLZjNPQUtuZ2dtQ2ZxMEl4NncwVjRKNGJmZjNMWVFZc3hXLWs4UDFvV0VtajRvRUw0RmF3LWFhQ1pJaWRZd2NmUUhtQ2swMFNqWFhOU1JfMkhJeTktUlYwNUE?oc=5",
+"title": "Un juez procesa al jefe de policía de Xoxocotla por el asesinato material de un criminal local",
+"desc": "",
+"src": "EL PAÍS",
+"lane": "board",
+"st": "reported",
+"x": "",
+"pub": "2022-07-05T07:00:00+00:00",
+"day": "2022-07-04",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxON0xNWVZLUEZmN0dha1E4TjNQRGQzZkpTU2hWUVNJZF9pR2Z2SzZtb1ZGRUl1YkxoRUJzaG91YVdQdnlrVHRFTGY0d2U2ZUNNQjJwWlQtZGRheWxESVY5UjRBaEpJVjROX0I3TzE3dFI1LTJVcWZORldVRU5uVHExX0l4UmVfSGNXNV9haTY0LTFXZWgtRTlQazdWUVY1bzZhX0dRaWswZTB0UHdnQ3VwMDBsejFuVDFOemRFWWRxSFdFTV9iclZCR0NDYVFmSkdYZUZYdtIB7wFBVV95cUxNY0kyTno3Z3pBSTFTdEFxTDBuMF90dUE0US1XSHdySUZUbkNWZmpjY1JJNmtRZXhVVEJ0M1dEdmVyMXlFSDEyRVpxeTlWWWtVUjVqUUVSc19UR2twTFFjai1MMV93VWxyTnZ6a1MzQTNnb0ZRTVZwejRCY1h1YXEyd3JnaHFiLUFHeTA4aU1jNnZvZG9GaUFZTFlKcGphaGsyYjFnazlVUGtxRmpZNGdhTERBZ2g4U0hRb0p2WTlIYVhsUU9pQXJ6ZmpHa1EwVGNBaG96cWtLTFFIVTNQNTFZcUlXMlNtZEVoRkhRLTd1TQ?oc=5",
 "title": "Cayó El Viruta, líder de la Maña Chiquita: enfrenta ocho cargos por homicidio y secuestro",
 "desc": "",
@@ -112,6 +124,30 @@
 "title": "Asesinan a disparos al periodista mexicano Antonio de la Cruz en Ciudad Victoria",
 "desc": "",
 "src": "Committee to Protect Journalists",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2022-07-05T07:00:00+00:00",
+"day": "2022-07-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdklGR2lsb3dmb0o5MEtTcmRCWlFPZ1I4bTZWUzlaQ3lRT2RVRHpfMktHSk9ySENFdVlLX1Y5ek5YTFk3SHZ6S1JHdnUtOXMtLTFFanFpdjFfck5BcGtoYjRJeW5JblNZSkFjVFRXVW9WTmpPSWFRRWpxY0pjaUN1WGRVMm5mQng2V2xYSWw4ZG1QbFJwZklXR1JkOF92UzdGamdpRDh3MkRYSVVCNVNVb2dhTlRSX3dKWlZKSW1jSm5rQzdhTlE?oc=5",
+"title": "Familiares de Jessica González acusan a Fiscalía de Morelia por favorecer a presunto feminicida",
+"desc": "",
+"src": "cimacnoticias.com.mx",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2022-07-05T07:00:00+00:00",
+"day": "2022-07-04",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb1JweVVwQ0N0OVlkUE9mSkdQYXRMbnRQc1JrV1dPajl0QXJfSHV6UGtxbzNkeDRjamxWQkNHZnBBY19vNE5HcWdZTmprcW0wTmFiR1RaeWlZSnhOaTdpNkVhWEJ4ZjRpczMxdUFnQ21jaGEyMjcyRkl6VkZ6UjVsc1JIZ09ua3V4M1N1Z3NNZy10VU9uTVM5a3NCTVVBQXY5UTNQQlNEbzE2MnJIeS1CQzllNzRnN2J3VGQxN2UtNURKRFczVHpfeXZB?oc=5",
+"title": "El error del Caníbal de Atizapán que puso al descubierto sus atroces feminicidios",
+"desc": "",
+"src": "El Sol de México",
 "lane": "local",
 "st": "reported",
 "x": "",

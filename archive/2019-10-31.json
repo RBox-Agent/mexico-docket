@@ -1,5 +1,17 @@
 [
 {
+"link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQNENROXc4U0NBYWxrdkswaVhKOWw1VXlLQ2I0SjZHQ2VxZ3Y2d2ZOUU5VOGVkMjVwVy1WTFgwbmZzRE1ySEdVWVZ4Z0NTYXhPVTdWSzA2SQ?oc=5",
+"title": "Los asesinatos de periodistas crecieron un 18% en los últimos cinco años",
+"desc": "",
+"src": "UN News",
+"lane": "local",
+"st": "reported",
+"x": "",
+"pub": "2019-11-01T07:00:00+00:00",
+"day": "2019-10-31",
+"bf": 1
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHlHcGFGa0ExRERqLU0ydHdZcFhHcFhuR2tDd1RZSkFmbUFyYTdYUy1PcXBkdFRCM3prV010YnJ1WFBtREV0djlyV1ZaTmVCRzY1Tm1XU3A0T0RHVlNkbHBZT0JHTFJDRl9UbHlGU1hhS0pFMlByaUNRYkI1TnhyNEk4OUhsMXZjZzNRV19iMkhLRDl1WDQzOV9Uc1loaUhBTWJj?oc=5",
 "title": "Capturado narcoparamilitar encargado de las finanzas de Los Rastrojos",
 "desc": "",
@@ -42,6 +54,18 @@
 "src": "Ministerio Público de Honduras",
 "lane": "org",
 "st": "alleged",
+"x": "",
+"pub": "2019-11-01T07:00:00+00:00",
+"day": "2019-10-31",
+"bf": 1
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYzRnTV9lWWVhUUVOeGk0Mm5CVmw2X2pqM3ZhVnF5d1JqcFhqRjl0bU15dE1iT0ZpdHd1RUM4dVVXZWtCa19ucFd6UkQ5QmE0b0JmN1ZqU0JlZGdrYXZvcTBBRExEWGU3N20wTmpYUGpYMHhpVjhlQ3l6TmZIaHNFb1BkU3NaQ2Z1eXFSRWlnNVhBWnFuSUNWRGRRWC1tRUdETjRIUUZ3d2FPNm43Y3JvbFRxVEtxZU1KdF8wTGNRamdoZw?oc=5",
+"title": "Caso Eva Morera: Joven universitaria de 19 años asesinada en Barva de Heredia por su expareja",
+"desc": "",
+"src": "La Nación Costa Rica",
+"lane": "local",
+"st": "reported",
 "x": "",
 "pub": "2019-11-01T07:00:00+00:00",
 "day": "2019-10-31",
