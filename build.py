@@ -232,6 +232,7 @@ for k, v in LANES.items():
     sl += f'<h2>{v}</h2><ul class="srcs">' + ''.join(f'<li><a href="{E(base(u),quote=True)}" target="_blank" rel="noopener noreferrer">{E(n)}</a></li>' for n, l, u in FEEDS if l == k) + '</ul>'
 files['numbers/index.html'] = __import__('numbers_page').page(head, FOOT)
 files['numbers/sesnsp.json'] = __import__('numbers_page').ses_json()
+files['numbers/sesnsp_old.json'] = __import__('numbers_page').old_json()
 files['sources.html'] = (head('Mexico Docket // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
   '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">"News search" lines are Google News searches (Mexico edition, mostly Spanish) that pick up national and local papers and TV stations. The source name on each file is the outlet that published it.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')

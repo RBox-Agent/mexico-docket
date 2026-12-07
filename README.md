@@ -14,3 +14,4 @@ MIT. Free to use, just credit RickintheBox.
 
 - `data/homicidios_inegi_datamx.csv`: INEGI homicide series (datamx.io mirror, CC0).
 - `data/sesnsp_IDVFC_NM_dic25.csv`: SESNSP victims file (Latin-1), static copy through December 2025, supplied by the site owner. It is not refreshed automatically. To update, replace the file; the build aggregates it into `numbers/sesnsp.json`.
+- `data/sesnsp_old_incidencia_1997_2017.csv`: SESNSP state incidence, old methodology, 1997 to Dec 2017 (incidents, not victims). Copy saved by the Internet Archive on 2018-02-26 of SESNSP's Datos_abiertos_Incidencia_delictiva_Fuero_comun.csv. A separate series from the 2015+ victims file; the terminal keeps them apart (`incidents ...` queries).
