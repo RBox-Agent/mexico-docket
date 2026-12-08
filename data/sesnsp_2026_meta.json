@@ -1,0 +1,11 @@
+{
+ "year": 2026,
+ "resource_id": "fdc28708-1caf-4075-97e2-2946aabd4439",
+ "resource_name": "Incidencia delictiva estatal, víctimas, fuero común (enero a septiembre, 2026)",
+ "dataset": "incidencia_delictiva_2026",
+ "dataset_modified": "2026-11-18T16:53:53.815495",
+ "fetched": "2026-12-07",
+ "rows": 65664,
+ "through_month": 9,
+ "source_url": "https://www.datos.gob.mx/es/dataset/incidencia_delictiva_2026"
+}

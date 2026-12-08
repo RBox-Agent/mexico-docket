@@ -1,0 +1,60 @@
+MEXICO DOCKET: UPDATING THE SESNSP CRIME NUMBERS (BACKUP METHOD)
+==================================================================
+
+You normally do not need this. The Mexico Docket updates itself: on the
+22nd of every month a GitHub job checks datos.gob.mx for new SESNSP data,
+and if there is some it rebuilds the Numbers page. This folder is the backup
+for the days that job is blocked or fails.
+
+How you know it failed: GitHub emails a "sesnsp-update failed" note, or the
+Numbers page still says "2026 is partial, through September" many weeks after
+SESNSP published a newer month. SESNSP usually publishes about 7 weeks after
+a month ends (September data came out on November 18).
+
+WHAT TO DO (about 2 minutes)
+----------------------------
+1. Put these three files in one folder on your PC (for example Documents):
+     Run-SESNSP-update.bat
+     Update-SESNSP.ps1
+     HOW-TO.txt (this file, just for reference)
+2. Double-click Run-SESNSP-update.bat.
+   A black window opens and shows lines like "Downloading 2026 ..." and
+   "65664 rows". It takes about a minute. If Windows shows a blue "Windows
+   protected your PC" box, click "More info", then "Run anyway". The script
+   only downloads public data; it does not change anything else on your PC.
+3. When it says "Done", a folder opens with a file named
+     sesnsp-update-YYYY-MM-DD.zip
+4. Put that zip in your "By Agent" OneDrive folder (or send it on WhatsApp)
+   and tell me "new SESNSP file". I will load it into the site.
+
+IF IT FAILS
+-----------
+- Error "Could not reach datos.gob.mx": your connection or their site is down.
+  Try again later.
+- If the site refuses the automatic download, do it by hand:
+    a. Open https://www.datos.gob.mx/es/dataset/incidencia_delictiva_2026
+    b. Find "Incidencia delictiva estatal, victimas, fuero comun" and click
+       "Descargar" (it is the STATE VICTIMS file, not municipal, not "delitos").
+    c. Open PowerShell in this folder and run:
+         powershell -ExecutionPolicy Bypass -File .\Update-SESNSP.ps1 -FromCsv "C:\path\to\the\file.csv"
+       then continue from step 3.
+  Or skip the script: send me the downloaded CSV directly.
+
+WHAT THE FILES ARE
+------------------
+- Update-SESNSP.ps1: asks datos.gob.mx's public data API for the newest
+  SESNSP state victims file (2026 and any later year), writes it as
+  data\sesnsp_2026_victimas.csv plus a small data\sesnsp_2026_meta.json (the
+  source name, publication date and download date shown on the Numbers page),
+  and zips them.
+- Run-SESNSP-update.bat: a double-click launcher for the script.
+
+NOTES
+-----
+- Not tested on Windows yet. It was written to run on the Windows PowerShell
+  that comes with Windows 10 and 11. If it errors on the first run, send me a
+  photo or copy of the error and I will fix it.
+- The 2015 to 2025 numbers come from a separate file you gave me (December
+  2025). This update only touches 2026 and later.
+- Numbers for recent months can be revised by SESNSP later. The Numbers page
+  says so.

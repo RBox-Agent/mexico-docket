@@ -1,0 +1,40 @@
+name: sesnsp-update
+# Monthly check for new SESNSP victims data on datos.gob.mx, plus a manual "Run workflow" button.
+on:
+  schedule:
+    - cron: '41 15 22 * *'
+  workflow_dispatch:
+concurrency:
+  group: sesnsp-update
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
+        with:
+          python-version: '3.12'
+      - name: Fetch newest SESNSP data (fails loudly if datos.gob.mx blocks this runner)
+        run: python update_sesnsp.py
+      - name: Commit if changed and redeploy the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "RBox-Agent"
+          git config user.email "364709162+RBox-Agent@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No new SESNSP data."
+          else
+            git commit -m "SESNSP data update $(date -u +%F)"
+            git pull --rebase -q origin main
+            git push
+            gh workflow run refresh.yml
+          fi
