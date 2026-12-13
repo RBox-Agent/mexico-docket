@@ -111,7 +111,7 @@ def card(d, day=False):
     if ds.startswith(d['title'][:30]): ds = ''
     return (f'<article class="item st-{d["st"]}" data-src="{E(d["src"])}" data-st="{d["st"]}" data-lane="{d["lane"]}"><div class="meta"><span class="tag s-{d["st"]}">{STL[d["st"]]}</span> <span class="lane">[{LANES[d["lane"]]}]</span> <span>{E(d["src"])}</span> <span>{when}</span></div>'
             f'<h3><a href="{E(d["link"],quote=True)}" target="_blank" rel="noopener noreferrer">{E(d["title"])}</a></h3>' + (f'<p>{E(ds)}</p>' if ds else '') + '</article>')
-NAV = ('<nav class="topnav panel"><a href="https://rbox-agent.github.io/box-docket/">The Box Docket (US)</a><a href="https://rbox-agent.github.io/tijuana-ahorita/">Tijuana Ahorita</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
+NAV = ('<nav class="topnav panel"><a href="https://desastrediario.pages.dev/" data-home="1">Home</a><a href="https://rbox-agent.github.io/box-docket/">The Box Docket (US)</a><a href="https://rbox-agent.github.io/tijuana-ahorita/">Tijuana Ahorita</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
        '<a href="{h}history/">History</a><a href="{h}numbers/">Numbers</a><button id="langbtn" class="button-link" type="button" title="English / Español">ES</button></nav>')
 def head(title, up, extra=''):
     title = title.replace('Mexico Docket //', 'Desastre Diario //')
