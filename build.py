@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Mexico Docket builder: pull public RSS feeds and news searches, tag status by keyword,
+"""Desastre Diario builder: pull public RSS feeds and news searches, tag status by keyword,
 keep a daily archive, build a static site."""
 import os, re, json, html, sys, glob, urllib.request, tempfile, shutil
 from datetime import datetime, timezone, timedelta
@@ -114,6 +114,7 @@ def card(d, day=False):
 NAV = ('<nav class="topnav panel"><a href="https://rbox-agent.github.io/box-docket/">The Box Docket (US)</a><a href="https://rbox-agent.github.io/tijuana-ahorita/">Tijuana Ahorita</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
        '<a href="{h}history/">History</a><a href="{h}numbers/">Numbers</a><button id="langbtn" class="button-link" type="button" title="English / Español">ES</button></nav>')
 def head(title, up, extra=''):
+    title = title.replace('Mexico Docket //', 'Desastre Diario //')
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'self\'; form-action \'none\'; base-uri \'none\'">{extra}<title>{E(title)}</title>'
             f'<link rel="stylesheet" href="{up}assets/style.css"></head><body><div class="scanlines"></div><div class="page-shell">' + NAV.replace('{h}', up))
 stamp = now.astimezone(PST).strftime('%Y-%m-%d %H:%M PST')
@@ -192,8 +193,8 @@ var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$
 })();</script>"""
 APP = APP.replace('__DATA__', DATA).replace('__STATES__', STJ)
 hasgeo = sum(1 for i in recent if i.get('stt'))
-main = (head('The Mexico Docket // Accountability news', '') +
- f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // New Feed Daily</p><h1>THE MEXICO DOCKET</h1><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p></div>'
+main = (head('Desastre Diario // Accountability news', '') +
+ f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // New Feed Daily</p><h1>Desastre Diario</h1><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p></div>'
  f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>OPEN FILES: <span>{len(recent)}</span></p><p>PLACED ON MAP: <span>{hasgeo}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>CLEARANCE: <span class="redact">LEVEL 5</span></p></div></header>'
  f'<div class="term"><div class="bar">detective@mexico-docket:~# ./docket --open all</div><pre id="t"></pre>'
  f'<div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" placeholder="escribe un nombre, ciudad o dependencia / type a name, city or agency. type clear to reset" autocomplete="off"></div></div>'
@@ -214,12 +215,12 @@ days = alldays[:90]
 for day in days:
     its = sorted(byday[day], key=eff, reverse=True); idx = days.index(day)
     nav = ''.join([f'<a href="{days[idx+1]}.html">&larr; {days[idx+1]}</a> ' if idx + 1 < len(days) else '', f'<a href="{days[idx-1]}.html">{days[idx-1]} &rarr;</a>' if idx > 0 else ''])
-    files[f'history/{day}.html'] = (head(f'Mexico Docket // {day}', '../') +
+    files[f'history/{day}.html'] = (head(f'Desastre Diario // {day}', '../') +
       f'<header class="panel"><p class="eyebrow">DOCKET // ARCHIVE</p><h1>{day}</h1><p class="small">{len(its)} files first seen this day (Pacific time). <a href="./">All days</a> &middot; {nav}</p></header>'
       f'<section class="panel"><div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" placeholder="filter this day..." autocomplete="off"></div></section>'
       f'<section class="panel">{"".join(card(d, True) for d in its)}</section>' + FOOT + FILT.replace('chip(".sc",function(v,g){if(g)return st;st=v});chip(".lc",function(v,g){if(g)return ln;ln=v});','') + '</body></html>')
 rows = ''.join(f'<li><a href="{d}.html">{d}</a> <span class="small">{len(byday[d])} files</span></li>' for d in days)
-files['history/index.html'] = (head('Mexico Docket // History', '../') +
+files['history/index.html'] = (head('Desastre Diario // History', '../') +
   f'<header class="panel hero"><div><p class="eyebrow">DOCKET // ARCHIVE</p><h1>HISTORY</h1><p class="tagline">Every file the docket has pulled, kept by day. {len(arch)} items across {len(alldays)} days. Day pages are kept for the latest 90 days; everything older is in the search box below.</p></div></header>'
   f'<section class="panel"><h2>Search everything</h2><div class="prompt"><label for="sq">docket&gt;</label><input id="sq" class="srch" placeholder="search all files (a name, a city, an agency)..." autocomplete="off"></div><p class="small" id="sc"></p><div id="sr"></div></section>'
   f'<section class="panel"><h2>Days</h2><ul class="days">{rows}</ul></section>' + FOOT +
@@ -233,7 +234,7 @@ for k, v in LANES.items():
 files['numbers/index.html'] = __import__('numbers_page').page(head, FOOT)
 files['numbers/sesnsp.json'] = __import__('numbers_page').ses_json()
 files['numbers/sesnsp_old.json'] = __import__('numbers_page').old_json()
-files['sources.html'] = (head('Mexico Docket // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
+files['sources.html'] = (head('Desastre Diario // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
   '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">"News search" lines are Google News searches (Mexico edition, mostly Spanish) that pick up national and local papers and TV stations. The source name on each file is the outlet that published it.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')
 shards = defaultdict(list)
