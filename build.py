@@ -194,7 +194,7 @@ var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$
 APP = APP.replace('__DATA__', DATA).replace('__STATES__', STJ)
 hasgeo = sum(1 for i in recent if i.get('stt'))
 main = (head('Desastre Diario // Accountability news', '') +
- f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // New Feed Daily</p><h1>Desastre Diario</h1><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p></div>'
+ f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // New Feed Daily</p><h1>Desastre Diario</h1><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p><p><a id="dd-youtube" class="button-link" href="https://www.youtube.com/@DesastreDiarioMX" aria-label="Desastre Diario on YouTube">YouTube</a></p></div>'
  f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>OPEN FILES: <span>{len(recent)}</span></p><p>PLACED ON MAP: <span>{hasgeo}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>CLEARANCE: <span class="redact">LEVEL 5</span></p></div></header>'
  f'<div class="term"><div class="bar">detective@mexico-docket:~# ./docket --open all</div><pre id="t"></pre>'
  f'<div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" placeholder="escribe un nombre, ciudad o dependencia / type a name, city or agency. type clear to reset" autocomplete="off"></div></div>'
