@@ -111,7 +111,7 @@ def card(d, day=False):
     if ds.startswith(d['title'][:30]): ds = ''
     return (f'<article class="item st-{d["st"]}" data-src="{E(d["src"])}" data-st="{d["st"]}" data-lane="{d["lane"]}"><div class="meta"><span class="tag s-{d["st"]}">{STL[d["st"]]}</span> <span class="lane">[{LANES[d["lane"]]}]</span> <span>{E(d["src"])}</span> <span>{when}</span></div>'
             f'<h3><a href="{E(d["link"],quote=True)}" target="_blank" rel="noopener noreferrer">{E(d["title"])}</a></h3>' + (f'<p>{E(ds)}</p>' if ds else '') + '</article>')
-NAV = ('<nav class="topnav panel"><a href="https://rbox-agent.github.io/box-docket/">The Box Docket (US)</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
+NAV = ('<nav class="topnav panel"><a href="https://rbox-agent.github.io/box-docket/">The Box Docket (US)</a><a href="https://rbox-agent.github.io/tijuana-ahorita/">Tijuana Ahorita</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
        '<a href="{h}history/">History</a><a href="{h}numbers/">Numbers</a><button id="langbtn" class="button-link" type="button" title="English / Español">ES</button></nav>')
 def head(title, up, extra=''):
     return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'self\'; form-action \'none\'; base-uri \'none\'">{extra}<title>{E(title)}</title>'
@@ -193,7 +193,7 @@ var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$
 APP = APP.replace('__DATA__', DATA).replace('__STATES__', STJ)
 hasgeo = sum(1 for i in recent if i.get('stt'))
 main = (head('The Mexico Docket // Accountability news', '') +
- f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // auto-refreshing</p><h1>THE MEXICO DOCKET</h1><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p></div>'
+ f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // New Feed Daily</p><h1>THE MEXICO DOCKET</h1><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p></div>'
  f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>OPEN FILES: <span>{len(recent)}</span></p><p>PLACED ON MAP: <span>{hasgeo}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>CLEARANCE: <span class="redact">LEVEL 5</span></p></div></header>'
  f'<div class="term"><div class="bar">detective@mexico-docket:~# ./docket --open all</div><pre id="t"></pre>'
  f'<div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" placeholder="escribe un nombre, ciudad o dependencia / type a name, city or agency. type clear to reset" autocomplete="off"></div></div>'
