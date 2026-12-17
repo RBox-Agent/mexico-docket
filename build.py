@@ -51,12 +51,149 @@ def fetch(url):
 COVID = re.compile(r'(?!x)x')
 def norm(t): return re.sub(r'[^a-z0-9]+', ' ', t.lower()).strip()[:70]
 
+# v3: sanitise every publication surface through one projection. No fetched excerpts.
+from urllib.parse import urlsplit, urlunsplit
+from hashlib import sha256
+V3_NOTICE = ('Las etiquetas de color describen temas de las notas, no el estado legal de una persona. '
+             'Una denuncia, detención o vinculación a proceso no equivale a una condena. '
+             'Las fichas son registros de publicaciones, no expedientes judiciales ni constancia de la situación actual.')
+V3_TOPICS = {
+    'Missing persons & fosas': ('Desaparecidos y fosas', 'missing'), 'Madres buscadoras & search collectives': ('Madres buscadoras', 'search'),
+    'Journalists & activists attacked': ('Periodistas y activistas', 'press'), 'Femicide': ('Feminicidio', 'femicide'), 'Homicide': ('Homicidio', 'homicide'),
+    'Extortion & kidnapping': ('Extorsión y secuestro', 'extortion'), 'Fuel theft': ('Huachicol', 'fuel'), 'Migrants': ('Migración', 'migrant'),
+    'Military & police abuse': ('Policía y fuerzas armadas', 'police'), 'US cases: indictments, sanctions, extraditions': ('México–EE. UU.', 'us'), 'Fosas & remains found': ('Fosas y hallazgos', 'missing'),
+    'Official-cartel collusion': ('Gobierno y crimen organizado', 'public'),
+    'Organized crime': ('Crimen organizado', 'cartel'), 'Public affairs': ('Asuntos públicos', 'public'),
+}
+# An automated hold, not an assertion that unflagged text is free of personal data.
+V3_HOLD = re.compile(r'\b(menor(?:es)? de edad|niñ[oa]s?|adolescentes?|beb[eé]s?|child(?:ren)?|teenagers?|testigos? protegidos?|protected witnesses?|violaci[oó]n sexual|abuso sexual|sexual assault|domicilio particular|home address|CURP|n[uú]mero de pasaporte|correo personal|identificaci[oó]n oficial)\b|\b(?:calle|avenida|colonia)\s+[^,.;]{1,35}\s+(?:no\.?\s*)?\d{1,5}\b|\b\d{2,4}[-. ]\d{3,4}[-. ]\d{3,4}\b|[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}', re.I)
+V3_ADVERSE = re.compile(r'\b(acus\w*|imput\w*|conden\w*|culpable|detenid\w*|arrest\w*|indict\w*|convict\w*|presunt\w*|prisi[oó]n|sin sentencia)\b', re.I)
+V3_NAME = re.compile(r'\b[A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,}(?:[ -][A-ZÁÉÍÓÚÑ][a-záéíóúñ]{2,})+\b')
+V3_VULNERABLE = {'Missing persons & fosas','Madres buscadoras & search collectives','Journalists & activists attacked','Femicide','Extortion & kidnapping','Migrants','Fosas & remains found','Homicide'}
+V3_GENERIC = re.compile(r'\b(?:'+'|'.join(re.escape(x) for x in sorted({*geo.STATES.values(),'Ciudad de México','Estados Unidos','América Latina','Tren Maya','Guardia Nacional','Poder Judicial','Corte Suprema','Cámara de Diputados','Ministerio Público','Fiscalía General','Palacio Nacional','Fiscalía Estatal','Crimen Organizado','Cártel de Sinaloa','Cártel Jalisco Nueva Generación','New York','Los Angeles','San Diego','Puerto Vallarta','Ciudad Juárez','San Luis','Playa del Carmen','Nuevo Laredo','Ciudad Victoria','San Felipe','La Paz','Cabo San Lucas','Río Bravo'}, key=lambda y:-len(y)))+r')\b',re.I)
+V3_ED_PATH = 'data/editorial-v3.json' # reviewed public-safe text only, never raw reports or attachments
+V3_ED = json.load(open(V3_ED_PATH, encoding='utf-8')) if os.path.isfile(V3_ED_PATH) else {}
+V3_CASES = V3_ED.get('articles', {})
+V3_OUTCOMES = {'investigation':'Investigación informada','detention':'Detención informada','formal-accusation':'Acusación formal informada','trial-order':'Vinculación a proceso informada','sentence':'Sentencia informada','final-conviction':'Condena firme verificada','acquittal':'Absolución informada','dismissal':'Sobreseimiento informado','archived':'Archivo del caso informado','overturned':'Sentencia revocada informada','correction':'Corrección editorial'}
+
+def v3_id(link):
+    return sha256(link.encode()).hexdigest()[:24]
+
+def v3_url(raw, direct=False):
+    if not isinstance(raw,str) or not raw or any(ord(c)<33 for c in raw): return ''
+    try: u=urlsplit(raw)
+    except ValueError: return ''
+    if u.scheme not in ('https','http') or not u.hostname or u.username or u.password or (direct and u.hostname == 'news.google.com'): return ''
+    return urlunsplit((u.scheme,u.netloc,u.path,u.query,''))
+
+def v3_date(s):
+    if not isinstance(s,str) or not re.fullmatch(r'\d{4}-\d{2}-\d{2}',s): return ''
+    try: datetime.fromisoformat(s)
+    except ValueError: return ''
+    return s
+
+def v3_txt(s,n=240):
+    return re.sub(r'\s+',' ',s).strip()[:n] if isinstance(s,str) else ''
+
+def v3_hold(d, topics=None):
+    if d.get('held'): return True
+    if topics is None: topics=geo.topics(d['title'])
+    title=d['title']; named=V3_NAME.search(V3_GENERIC.sub(' ',title))
+    return bool(V3_HOLD.search(title+' '+(d.get('desc') or '')) or (named and (set(topics)&V3_VULNERABLE or V3_ADVERSE.search(title))))
+
+def v3_seed(d):
+    # Store a nonidentifying marker for new held records. Omit their URLs and source metadata from new archive commits.
+    ts=geo.topics(d['title']); k=v3_id(d['link'])
+    if v3_hold(d,ts):
+        return dict(link='held:'+k,title='Ficha con datos reservados',src='',desc='',lane=d['lane'],st='reported',held=True,
+                    topics=ts,pub=d.get('pub'),seen=d['seen'],day=d['day'])
+    d['desc']=''
+    return d
+
+def v3_project(d):
+    sid=d['link'].removeprefix('held:') if d.get('held') else v3_id(d['link'])
+    rule=V3_CASES.get(sid,{})
+    ts=d.get('topics') if d.get('held') else geo.topics(d['title'])
+    ts=[x for x in (ts or []) if x in V3_TOPICS]
+    if d.get('x') and 'Organized crime' not in ts: ts.append('Organized crime')
+    if not ts: ts=['Public affairs']
+    hold=rule.get('hold', False) or v3_hold(d,ts)
+    heading=v3_txt(rule.get('public_title'))
+    direct=v3_url(rule.get('public_url'),True)
+    # A reviewer may publish a minimal, deliberately written representation, never an automatic unhold.
+    manual=bool(rule.get('approved') is True and heading and v3_date(rule.get('reviewed_on')))
+    expose=(not hold) or manual
+    state=d.get('stt') or '' if expose and not hold else ''
+    place=d.get('place') or '' if expose and not hold else ''
+    group=d.get('x') or '' if expose and not hold else ''
+    result=dict(id=sid,t=(heading if manual else d['title']) if expose else 'Ficha con datos reservados',
+        s=(v3_txt(rule.get('outlet')) or d['src']) if expose else '',l=(direct or (v3_url(d['link']) if not hold else '')) if expose else '',
+        y='|'.join(ts),g=state,p=place,a=d['lane'],x=group,v=int(bool(group)),h=int(not expose),d=d['day'],
+        pub=(d.get('pub') or '')[:10] if expose else '',e=int(eff(d).timestamp()),c=d.get('sc',0),n=d.get('n',0),r=int(bool(d.get('rep',True))))
+    # A formal update must have an explicit editor decision, checked date and supporting source.
+    update=rule.get('update') or {}; cited=v3_url(update.get('url'),True)
+    if manual and cited and v3_date(update.get('date')) and v3_date(update.get('checked')) and update.get('kind') in V3_OUTCOMES:
+        note=v3_txt(update.get('note'),350)
+        if note and (update['kind'] != 'final-conviction' or update.get('finality_confirmed') is True):
+            result['u']={'label':V3_OUTCOMES[update['kind']],'note':note,'date':update['date'],'checked':update['checked'],'url':cited}
+    apa=rule.get('apa') or {}
+    date=v3_date(apa.get('date')); source=v3_url(apa.get('url'),True); title=v3_txt(apa.get('title')); outlet=v3_txt(apa.get('outlet'),90)
+    author=v3_txt(apa.get('author'),110); fmt=apa.get('format')
+    if expose and not hold and manual and apa.get('verified') is True and source and date and title and outlet and fmt in ('newspaper','web'):
+        day=datetime.fromisoformat(date); months=('enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre')
+        result['b']={'author':author,'date':f'{day.year}, {day.day} de {months[day.month-1]}','title':title,'outlet':outlet,'url':source,'format':fmt}
+    return result
+
+V3_STYLE = '''<style>
+.topic-mark{margin-right:.24em;margin-bottom:.18em}.topic-missing{color:#86dcff;border-color:#4d92a8}.topic-search{color:#efabef;border-color:#9b639b}.topic-press{color:#ffe189;border-color:#aa8841}.topic-femicide{color:#ff9eb4;border-color:#a85267}.topic-homicide{color:#ffb089;border-color:#a56443}.topic-extortion{color:#dcb6ff;border-color:#8462ae}.topic-fuel{color:#ffd16f;border-color:#996b20}.topic-migrant{color:#a2edc5;border-color:#4b9175}.topic-police{color:#93bdff;border-color:#5475b0}.topic-us{color:#96ebdc;border-color:#4a9287}.topic-cartel{color:#ffb5ab;border-color:#a36058}.topic-public{color:#bddeb0;border-color:#6c8862}.item .dd-v3-apa,.item .dd-v3-note{margin-top:.6em}.dd-v3-apa a{overflow-wrap:anywhere}.dd-v3-apa summary{cursor:pointer}.dd-v3-notice{line-height:1.5}.item h3 .dd-v3-held{font-weight:normal}.dd-v3-apa,.dd-v3-note{white-space:normal}.dd-v3-policy{max-width:78ch}.dd-v3-version{font-weight:700;white-space:nowrap}.page-shell .strip{grid-template-columns:repeat(4,minmax(0,1fr))}.page-shell .cell{min-width:0}.page-shell .cell span,.page-shell .cell i{overflow-wrap:anywhere}.item h3 a{overflow-wrap:anywhere}@media(max-width:540px){.page-shell .strip{grid-template-columns:repeat(2,minmax(0,1fr))}.page-shell .cell b{font-size:1.45rem}.page-shell .geo label{min-width:min(200px,100%)}}
+</style>'''
+
+def v3_tags(r):
+    return ' '.join(f'<span class="tag topic-mark topic-{V3_TOPICS[k][1]}">{E(V3_TOPICS[k][0])}</span>' for k in r['y'].split('|') if k in V3_TOPICS)
+
+def v3_apa(a):
+    if not a: return ''
+    author, title, outlet, date, url=(E(a[k]) for k in ('author','title','outlet','date','url'))
+    if a['format']=='web': title=f'<i>{title}</i>'
+    else: outlet=f'<i>{outlet}</i>'
+    prefix=f'{author}. ({date}). {title}.' if author else f'{title}. ({date}).'
+    return f'<details class="dd-v3-apa"><summary>Citar en APA 7</summary><p>{prefix} {outlet}. <a href="{url}" rel="noopener noreferrer">{url}</a></p></details>'
+
+def v3_update(u):
+    if not u: return ''
+    return (f'<p class="dd-v3-note"><strong>{E(u["label"])}</strong> · {E(u["date"])} · {E(u["note"])} '
+            f'(<a href="{E(u["url"])}" rel="noopener noreferrer">Fuente de la actualización</a> · revisión: {E(u["checked"])})</p>')
+
+def v3_static_card(r):
+    title=E(r['t']); link=E(r['l'],quote=True)
+    title=(f'<a href="{link}" target="_blank" rel="noopener noreferrer">{title}</a>' if link else f'<span class="dd-v3-held">{title}</span>')
+    when=(f'{E(r["pub"])} · publicación indicada' if r['pub'] else f'{E(r["d"])} · fecha de archivo')
+    return (f'<article class="item" id="nota-{r["id"]}" data-lane="{E(r["a"])}"><div class="meta">{v3_tags(r)} '
+            f'<span>{E(r["s"])}</span> <span>{when}</span></div><h3>{title}</h3>{v3_update(r.get("u"))}{v3_apa(r.get("b"))}</article>')
+
+V3_POLICY = '''<main class="panel dd-v3-policy" lang="es-MX"><p class="eyebrow">DESASTRE DIARIO · 3.0</p>
+<h1>Correcciones, réplica y privacidad</h1><p>Una ficha describe lo publicado por una fuente en una fecha. No acreditamos culpabilidad ni mostramos un estado judicial actual inferido por palabras clave. Una denuncia, detención o vinculación a proceso no equivale a una condena.</p>
+<h2>Correcciones y actualizaciones</h2><p>Cuando publiquemos una actualización verificada, la mostraremos junto a la ficha anterior con fecha y fuente. Una absolución, un sobreseimiento, el archivo de una investigación y una sentencia revocada son distintos. Esta web no es un registro judicial y la falta de una actualización no confirma que una situación siga vigente.</p>
+<p><strong>Registro editorial · 17 de diciembre de 2026:</strong> retiramos las etiquetas automáticas de situación penal. Al revisar el archivo encontramos que una etiqueta de condena no concordaba con el titular atribuido a su fuente. Esta corrección es sobre nuestro etiquetado; no establece el resultado de ningún caso.</p><h2>Derecho de réplica</h2><p>Si una publicación de Desastre Diario contiene información inexacta o falsa sobre ti que te causa un agravio, la legislación mexicana contempla el derecho de réplica en los casos que correspondan. Esta página no recibe solicitudes: Desastre Diario todavía no ha habilitado aquí un canal propio de atención. No envíes identificaciones por redes sociales ni publiques datos sensibles. Para un error en una nota enlazada, consulta el mecanismo de corrección o réplica del medio que la publicó. Eso no sustituye los derechos que te correspondan con respecto a lo que publicamos en Desastre Diario.</p>
+<h2>Qué muestra este archivo</h2><p>El sitio conserva fecha, medio, enlace y titular o descripción mínima según la ficha. No muestra extractos automáticos de las notas. Algunas fichas se reservan en la edición pública debido a posibles riesgos para personas identificables. Desastre Diario no recibe documentos por este sitio. Esta nota editorial no sustituye un aviso de privacidad de un futuro canal de atención.</p>
+<p>Referencias: <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LRArt6_MDR.pdf">Ley en materia del Derecho de Réplica</a> · <a href="https://www.diputados.gob.mx/LeyesBiblio/pdf/LFPDPPP.pdf">Ley federal de datos personales en posesión de particulares</a>.</p></main>'''
+
+V3_CITE = '''<main class="panel dd-v3-policy" lang="es-MX"><p class="eyebrow">DESASTRE DIARIO · 3.0</p><h1>Citar fuentes en APA 7</h1>
+<p>Cita la nota original que consultaste, no la fecha en que Desastre Diario la archivó. Si no ves una cita en la ficha, verifica el autor, la fecha y el enlace en el medio original.</p>
+<p>Periódico digital: Apellido, N. (Año, día de mes). Título de la nota. <i>Nombre del periódico</i>. URL directa.</p>
+<p>Ejemplo ficticio: Pérez, A. (2026, 17 de diciembre). El tribunal publica una nueva resolución. <i>Diario de Ejemplo</i>. [URL directa]</p>
+<p>En texto: (Pérez, 2026). Si no hay autor acreditado, empieza por el título. Si el medio acredita una institución, usa ese nombre. Para sitios de noticias sin periódico asociado, se escribe en cursiva el título de la nota; para periódicos, el nombre del periódico.</p>
+<h2>Cifras</h2><p>Fuente institucional, consulta del catálogo: Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública. (s. f.). <i>Incidencia delictiva</i> [Conjunto de datos]. <a href="https://www.datos.gob.mx/dataset/incidencia_delictiva">datos.gob.mx</a>. Verifica la fecha y versión del archivo antes de citar una descarga concreta.</p><p>Para un conjunto de datos identifica la institución, fecha o versión, título, tipo de recurso y enlace de la serie que realmente usaste. La <a href="numbers/">página de Cifras</a> separa las fuentes de INEGI y SESNSP y distingue víctimas de incidentes.</p>
+<p><a href="https://apastyle.apa.org/style-grammar-guidelines/references/examples/newspaper-article-references">APA Style: artículos de periódicos</a> · <a href="https://apastyle.apa.org/style-grammar-guidelines/references/examples/webpage-website-references">APA Style: sitios de noticias</a>.</p></main>'''
+
+
 os.makedirs('archive', exist_ok=True)
 arch = {}; seen_titles = set()
 for f in sorted(glob.glob('archive/*.json')):
     for it in json.load(open(f)): arch[it['link']] = it; seen_titles.add(norm(it['title']))
 new = 0; fstatus = []
-for name, lane, url in FEEDS:
+offline=os.environ.get("DESASTRE_OFFLINE")=="1"
+for name, lane, url in ([] if offline else FEEDS):
     raw = fetch(url)
     if not raw: fstatus.append((name, 0)); continue
     tmp = tempfile.mktemp(); open(tmp, 'wb').write(raw)
@@ -70,7 +207,7 @@ for name, lane, url in FEEDS:
             if ' - ' in title: title, src = title.rsplit(' - ', 1)
             desc = ''
         blob = title + ' ' + desc[:200]
-        if not re.match(r'https?://', d['link']) or d['link'] in arch: continue
+        if not re.match(r'https?://', d['link']) or d['link'] in arch or 'held:'+v3_id(d['link']) in arch: continue
         cx = geo.cartel(blob); tpc = geo.admit_topics(blob); cv = bool(cx)
         if NOISE.search(blob) or (FOREIGN.search(blob) and not MXREQ.search(blob)) or BADSRC.search(src) or (src in MXREQ_SRC and not MXREQ.search(blob)) or not (ACC.search(blob) or tpc) or not (GOV.search(blob) or cv or tpc): continue
         if d.get('dt') and now - d['dt'] > timedelta(days=14): continue
@@ -81,12 +218,14 @@ for name, lane, url in FEEDS:
         if qs: lane = infer_lane(blob)
         arch[d['link']] = dict(link=d['link'], title=title, desc=desc, src=src, lane=lane, st=status(blob), **({'qs': qs} if qs else {}),
             x=cx, pub=d['dt'].isoformat() if d.get('dt') else None, seen=now.isoformat(), day=today)
+        clean=v3_seed(arch.pop(d['link'])); arch[clean['link']]=clean
         new += 1
 print('new items', new, 'feeds', fstatus)
 byday = defaultdict(list)
 for it in arch.values(): byday[it['day']].append(it)
 for day, its in byday.items():
-    its.sort(key=lambda x: x['link']); json.dump(its, open(f'archive/{day}.json', 'w'), indent=0, ensure_ascii=False)
+    its.sort(key=lambda x: x['link'])
+    if not offline: json.dump(its, open(f'archive/{day}.json', 'w'), indent=0, ensure_ascii=False)
 failed = [n for n, c in fstatus if c == 0]
 
 def eff(it):
@@ -99,23 +238,18 @@ def ago(it):
 allitems = sorted(arch.values(), key=eff, reverse=True)
 recent = [i for i in allitems if now - eff(i) < timedelta(days=10)]
 for it in allitems:
-    it['stt'], it['place'] = geo.locate(it)
-alltime = {k: sum(1 for i in allitems if i['st'] == k) for k in STL}
-geo.score_all(recent, now, eff)
-shown = recent[:90]
-counts = {k: sum(1 for i in recent if i['st'] == k) for k in STL}
-def card(d, day=False):
-    when = d['day'] if day else ago(d)
-    ds = d.get('desc') or ''
-    ds = ds[:170].rsplit(' ', 1)[0] + '...' if len(ds) > 170 else ds
-    if ds.startswith(d['title'][:30]): ds = ''
-    return (f'<article class="item st-{d["st"]}" data-src="{E(d["src"])}" data-st="{d["st"]}" data-lane="{d["lane"]}"><div class="meta"><span class="tag s-{d["st"]}">{STL[d["st"]]}</span> <span class="lane">[{LANES[d["lane"]]}]</span> <span>{E(d["src"])}</span> <span>{when}</span></div>'
-            f'<h3><a href="{E(d["link"],quote=True)}" target="_blank" rel="noopener noreferrer">{E(d["title"])}</a></h3>' + (f'<p>{E(ds)}</p>' if ds else '') + '</article>')
+    it['stt'], it['place'] = geo.locate(it) if not it.get('held') else ('','')
+# Clustering and placement are convenience signals, never evidence about the same case.
+# Neutral score uses only published-safe titles and outlets; it does not use the old inferred status.
+for it in recent:
+    r=v3_project(it); it['rep']=True; it['n']=0
+    it['sc']=(0 if r['h'] else (1 if geo.MAJOR_OUT.search(r['s']) else 0) + (1 if geo.OFFICE.search(r['t']) else 0)) + 2*max(0,1-(now-eff(it)).total_seconds()/86400)
+public={i['link']:v3_project(i) for i in allitems}
 NAV = ('<nav class="topnav panel"><a href="https://desastrediario.pages.dev/" data-home="1">Home</a><a href="https://rbox-agent.github.io/box-docket/">The Box Docket (US)</a><a href="https://rbox-agent.github.io/tijuana-ahorita/">Tijuana Ahorita</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>'
-       '<a href="{h}history/">History</a><a href="{h}numbers/">Numbers</a><button id="langbtn" class="button-link" type="button" title="English / Español">ES</button></nav>')
+       '<a href="{h}history/">History</a><a href="{h}numbers/">Numbers</a><a href="{h}correcciones.html">Correcciones</a><a href="{h}citar.html">APA 7</a><button id="langbtn" class="button-link" type="button" title="English / Español">ES</button></nav>')
 def head(title, up, extra=''):
     title = title.replace('Mexico Docket //', 'Desastre Diario //')
-    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'self\'; form-action \'none\'; base-uri \'none\'">{extra}<title>{E(title)}</title>'
+    return (f'<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src \'self\'; img-src \'self\' data:; style-src \'self\' \'unsafe-inline\'; script-src \'unsafe-inline\'; connect-src \'self\'; form-action \'none\'; base-uri \'none\'">{extra}{V3_STYLE}<title>{E(title)}</title>'
             f'<link rel="stylesheet" href="{up}assets/style.css"></head><body><div class="scanlines"></div><div class="page-shell">' + NAV.replace('{h}', up))
 # Keep the local guides menu exclusive to the homepage.
 HOME_CITIES = '<details id="dd-cities" class="dd-cities"><summary>Ciudades</summary><ul aria-label="Guías locales"><li><a href="https://rbox-agent.github.io/tijuana-ahorita/">Tijuana Ahorita</a></li><li><a href="https://cdmx-ahorita.pages.dev/">CDMX Ahorita</a></li><li><a href="https://la-paz-ahorita.pages.dev/">La Paz Ahorita</a></li><li><a href="https://mazatlan-ahorita.pages.dev/">Mazatlán Ahorita</a></li><li><a href="https://san-felipe-ahorita.pages.dev/">San Felipe Ahorita</a></li></ul></details>'
@@ -126,53 +260,65 @@ def home_head():
         '<a href="https://rbox-agent.github.io/tijuana-ahorita/">Tijuana Ahorita</a><a href="https://rbox-agent.github.io/RBox.Agent/">The Box Brief</a>', HOME_CITIES + '<a href="https://desastrediario.pages.dev/mexico-eeuu/" id="dd-relaciones">México–EE. UU.</a>', 1) + HOME_CITIES_SCRIPT
 stamp = now.astimezone(PST).strftime('%Y-%m-%d %H:%M PST')
 LANGJS = '<script>' + open('lang.js', encoding='utf-8').read() + '</script>'
-FOOT = ('<footer class="panel small">Charged is not guilty. Investigated is not charged. In Mexico an arrest or a "vinculación a proceso" is not a conviction either. Headlines are shown in the language the outlet published them in (mostly Spanish). Status tags are set automatically from headline keywords and can be wrong, so open the source before you believe a tag. '
-        'Headlines belong to their sources. This site links out and keeps only the headline and a short excerpt. Rebuilt automatically by a scheduled job. Backfilled older files come from news searches and the US DOJ archive and are not a complete record.</footer></div>' + LANGJS)
-FILT = '''<script>(function(){var q=document.getElementById("q"),st=null,ln=null;function f(){var v=(q.value||"").toLowerCase();document.querySelectorAll(".item").forEach(function(a){var ok=(!st||a.dataset.st===st)&&(!ln||a.dataset.lane===ln)&&(!v||a.textContent.toLowerCase().indexOf(v)>-1);a.style.display=ok?"":"none"})}
-function chip(sel,set){document.querySelectorAll(sel).forEach(function(b){b.addEventListener("click",function(){var cur=set(null,true);var nv=(cur===b.dataset.v)?null:b.dataset.v;set(nv);document.querySelectorAll(sel).forEach(function(x){x.classList.toggle("on",x.dataset.v===nv)});f()})})}
-chip(".sc",function(v,g){if(g)return st;st=v});chip(".lc",function(v,g){if(g)return ln;ln=v});
-q.addEventListener("input",f);var m={charged:1,convicted:1,investigated:1,cleared:1,alleged:1,federal:"fed",state:"state",local:"local",boards:"board",orgs:"org"};
-q.addEventListener("keydown",function(e){if(e.key!=="Enter")return;var v=q.value.trim().toLowerCase();if(v==="clear"||v==="reset"){q.value="";st=ln=null;document.querySelectorAll(".chips button").forEach(function(x){x.classList.remove("on")});f()}})})();</script>'''
-def strip():
-    return '<div class="strip">' + ''.join(f'<div class="cell s-{k}"><b>{counts[k]}</b><span>{STL[k]}</span></div>' for k in ('investigated','charged','convicted','cleared')) + '</div>'
-def chips():
-    s = ''.join(f'<button class="sc" data-v="{k}">{STL[k]} {counts[k]}</button>' for k in ('charged','convicted','investigated','cleared','alleged'))
-    l = ''.join(f'<button class="lc" data-v="{k}">{v}</button>' for k, v in LANES.items())
-    return f'<div class="chips">{s}</div><div class="chips">{l}</div>'
+def v3_foot(up):
+    return (f'<footer class="panel small dd-v3-notice"><p lang="es-MX">{V3_NOTICE}</p>'
+            f'<p><a href="{up}correcciones.html">Correcciones, réplica y privacidad</a> · '
+            f'<a href="{up}citar.html">Citar en APA 7</a> · Desastre Diario <span class="dd-v3-version">v3.0</span></p></footer></div>'+LANGJS)
+FOOT=v3_foot('')
+FILT=r'''<script>(function(){var q=document.getElementById("q");q.addEventListener("input",function(){var x=q.value.toLowerCase().trim();document.querySelectorAll("article.item").forEach(function(a){a.hidden=!a.textContent.toLowerCase().includes(x)})});q.addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset|limpiar|reiniciar)$/i.test(q.value.trim())){q.value="";q.dispatchEvent(new Event("input"))}})})();</script>'''
 warn = f'<p class="small">Feeds with no results on this run: {E(", ".join(failed))}</p>' if failed else ''
-boot = (f'> opening docket... {len(FEEDS)} sources wired\\n> {len(recent)} open files on the desk\\n> charged: {counts["charged"]}  investigated: {counts["investigated"]}  convicted: {counts["convicted"]}  cleared: {counts["cleared"]}\\n> reminder: an allegation is not a verdict\\n> ')
-DATA = json.dumps([dict(t=i['title'], l=i['link'], s=i['src'], k=i['st'], a=i['lane'], e=int(eff(i).timestamp()), c=i['sc'], n=i['n'], r=1 if i['rep'] else 0, g=i.get('stt') or '', p=i.get('place') or '', v=1 if i.get('x') else 0, x=i.get('x') or '', y='|'.join(geo.topics(i['title']))) for i in recent], ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+boot = f'> opening docket... {len(FEEDS)} sources wired\\\\n> {len(recent)} recent press records\\\\n> temas de notas, no estados judiciales\\\\n> '
+DATA=json.dumps([public[i['link']] for i in recent],ensure_ascii=False,separators=(',',':')).replace('</','<\\\\/')
+V3_TAG_JSON=json.dumps(V3_TOPICS,ensure_ascii=False,separators=(',',':'))
+V3_JS = r"""var V3T=__V3_TAGS__;
+function v3e(t,c,s){var n=document.createElement(t);if(c)n.className=c;if(s!=null)n.textContent=s;return n}
+function v3norm(s){return s.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+function v3labels(i){return i.y.split('|').map(q=>V3T[q]?.[0]||'').join(' ')}
+function v3link(text,url,external=true){var a=v3e('a','',text);a.href=url;if(external){a.target='_blank';a.rel='noopener noreferrer'}return a}
+function v3card(i,big,archive,fromHistory){
+  var a=v3e('article','item'+(big?' major':'')),m=v3e('div','meta'),h=v3e('h3');
+  i.y.split('|').forEach(q=>{var x=V3T[q];if(x)m.appendChild(v3e('span','tag topic-mark topic-'+x[1],window.docketEs||fromHistory?x[0]:q))});
+  var es=window.docketEs||fromHistory; var when=i.pub?i.pub+(es?' · publicación indicada':' · recorded publication'):i.d+(es?' · fecha de archivo':' · archive date');
+  if(i.s)m.appendChild(v3e('span','',' '+i.s+' · '));m.appendChild(v3e('span','',when));
+  if(i.g)m.appendChild(v3e('span','',' · '+(i.p?i.p+', ':'')+i.g));
+  h.appendChild(i.l?v3link(i.t,i.l):v3e('span','dd-v3-held',es?'Ficha con datos reservados':'Record withheld for privacy'));
+  a.append(m,h);if(archive){var p=v3e('p','small');var age=new Date(i.d+'T23:59:59Z').getTime();if(Date.now()-age<89*86400000)p.append(v3link(es?'Abrir ficha archivada':'Open archived record',(fromHistory?'':'history/')+i.d+'.html#nota-'+i.id,false));if(p.firstChild)a.append(p)}
+  if(i.u){var u=i.u,d=v3e('p','dd-v3-note');d.append(v3e('strong','',u.label),document.createTextNode(' · '+u.date+' · '+u.note+' ('),v3link('Fuente de la actualización',u.url),document.createTextNode(' · revisión: '+u.checked+')'));a.append(d)}
+  if(i.b){var b=i.b,d=v3e('details','dd-v3-apa'),p=v3e('p');d.append(v3e('summary','','Citar en APA 7'));
+    if(b.author)p.append(document.createTextNode(b.author+'. ('+b.date+'). '));
+    p.append(v3e(b.format==='web'?'i':'span','',b.title));p.append(document.createTextNode(b.author?'. ':'. ('+b.date+'). '));
+    p.append(v3e(b.format==='newspaper'?'i':'span','',b.outlet),document.createTextNode('. '),v3link(b.url,b.url));d.append(p);a.append(d)}
+  return a;
+}"""
 STJ = json.dumps(geo.STATES, separators=(',', ':'))
 APP = r"""<script>(function(){
-var D=__DATA__,S=__STATES__,LN={fed:"Federal",state:"State",local:"Municipal",board:"Courts & bodies",org:"Cartels & business"},KN={charged:"CHARGED",convicted:"CONVICTED",investigated:"INVESTIGATED",cleared:"CLEARED",alleged:"ALLEGED",reported:"REPORTED"};
-var st="",pl="",kd="",ln="",cv=0,cx="",tf="",q="",lim=60,now=Date.now()/1000;
+var D=__DATA__,S=__STATES__; __V3_CARDS_JS__
+var st="",pl="",ln="",cv=0,cx="",tf="",q="",lim=60,now=Date.now()/1000;
 var $=function(i){return document.getElementById(i)};
 function ago(e){var s=now-e;return s<3600?Math.max(1,Math.floor(s/60))+"m ago":s<86400?Math.floor(s/3600)+"h ago":Math.floor(s/86400)+"d ago"}
 function el(t,c,x){var n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n}
 var nz=function(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")};
-function base(){return D.filter(function(i){return (!tf||(i.y||"").indexOf(tf)>-1)&&(!cx||i.x===cx)&&(!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!cv||i.v)&&(!q||nz(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).indexOf(q)>-1)})}
+function base(){return D.filter(function(i){return (!tf||(i.y||"").indexOf(tf)>-1)&&(!cx||i.x===cx)&&(!st||i.g===st)&&(!pl||i.p===pl)&&(!ln||i.a===ln)&&(!cv||i.v)&&(!q||nz(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")+" "+v3labels(i)).indexOf(q)>-1)})}
 function fillStates(){var c={};D.forEach(function(i){if(i.g)c[i.g]=(c[i.g]||0)+1});var s=$("st");var keep=st;s.innerHTML="";var o=el("option","","All states ("+D.length+" files)");o.value="";s.appendChild(o);Object.keys(S).sort(function(a,b){return S[a]<S[b]?-1:1}).forEach(function(a){if(!c[a])return;var x=el("option","",S[a]+" ("+c[a]+")");x.value=a;s.appendChild(x)});s.value=keep}
 function fillPlaces(){var s=$("pl"),c={},mx={};D.forEach(function(i){if(i.g===st&&i.p){c[i.p]=(c[i.p]||0)+1;mx[i.p]=Math.max(mx[i.p]||0,i.c)}});s.innerHTML="";var o=el("option","",st?"Whole state / any city":"Pick a state first");o.value="";s.appendChild(o);s.disabled=!st;Object.keys(c).sort(function(a,b){return mx[b]-mx[a]}).forEach(function(p){var x=el("option","",p+" ("+c[p]+")");x.value=p;s.appendChild(x)});s.value=pl}
 function render(){
- var all=base(),cnt={charged:0,convicted:0,investigated:0,cleared:0,alleged:0,reported:0};all.forEach(function(i){cnt[i.k]++});
- ["investigated","charged","convicted","cleared"].forEach(function(k){$("r-"+k).textContent="last 10 days "+cnt[k]});
- document.querySelectorAll(".sc").forEach(function(b){b.firstChild.textContent=KN[b.dataset.v]+" "+cnt[b.dataset.v]+"";b.classList.toggle("on",b.dataset.v===kd)});
+ var all=base();
+ [["stories",null],["missing","Missing persons & fosas"],["femicide","Femicide"],["homicide","Homicide"]].forEach(function(pair){var n=all.filter(function(i){return !pair[1]||i.y.split("|").includes(pair[1])}).length;$("r-"+pair[0]).textContent="last 10 days "+n});
  document.querySelectorAll(".lc").forEach(function(b){b.classList.toggle("on",b.dataset.v===ln)});$("cvb").classList.toggle("on",!!cv);var CH=[["mbb","Madres buscadoras & search collectives","MADRES BUSCADORAS","MADRES BUSCADORAS"],["fem","Femicide","FEMICIDES","FEMINICIDIOS"],["mis","Missing persons & fosas","MISSING PERSONS","DESAPARECIDOS"],["hom","Homicide","HOMICIDES","HOMICIDIOS"]];CH.forEach(function(c){$(c[0]).textContent=(window.docketEs?c[3]:c[2])+" "+D.filter(function(i){return i.r&&(i.y||"").indexOf(c[1])>-1&&(!st||i.g===st)&&(!pl||i.p===pl)}).length;$(c[0]).classList.toggle("on",tf===c[1])});$("tf").value=tf;$("cvb").textContent="CARTEL TAG "+D.filter(function(i){return i.v&&i.r&&(!st||i.g===st)&&(!pl||i.p===pl)}).length;
- var f=all.filter(function(i){return i.r&&(!kd||i.k===kd)});
- var maj=f.slice().sort(function(a,b){return b.c-a.c}).slice(0,st||pl?6:8);
- var ids={};maj.forEach(function(i){ids[i.l]=1});
- var rest=f.filter(function(i){return !ids[i.l]}).sort(function(a,b){return b.e-a.e});
+ var f=all.filter(function(i){return i.r});
+ var maj=f.filter(function(x){return !x.h}).sort(function(a,b){return b.c-a.c}).slice(0,st||pl?6:8);
+ var ids={};maj.forEach(function(i){ids[i.id]=1});
+ var rest=f.filter(function(i){return !ids[i.id]}).sort(function(a,b){return b.e-a.e});
  var where=pl?pl+", "+S[st]:st?S[st]:"the whole country";
- $("where").textContent="Showing "+f.length+" files for "+where+(kd?" ("+KN[kd].toLowerCase()+" only)":"");
+ $("where").textContent="Showing "+f.length+" files for "+where;
  var m=$("major"),r=$("rest");m.innerHTML="";r.innerHTML="";
  maj.forEach(function(i){m.appendChild(card(i,true))});
  $("majp").style.display=(maj.length&&q.length<2)?"":"none";
  rest.slice(0,lim).forEach(function(i){r.appendChild(card(i,false))});
  $("more").style.display=rest.length>lim?"":"none";
- if(!f.length){r.appendChild(el("p","small","No files match. Try a wider area, or the whole state. A place only shows up when a headline names it."))}
+ if(!f.length){r.appendChild(el("p","small","No published records match. Try a wider area or topic."))}
 }
-function card(i,big){var a=el("article","item st-"+i.k+(big?" major":""));var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "));m.appendChild(el("span","lane","["+LN[i.a]+"]"));if(i.v){m.appendChild(document.createTextNode(" "));m.appendChild(el("span","tag s-covid",i.x||"CARTEL"))}if(i.y){i.y.split("|").forEach(function(y){m.appendChild(document.createTextNode(" "));m.appendChild(el("span","tag s-topic",y))})}m.appendChild(document.createTextNode(" "+i.s+" "+ago(i.e)));if(i.g){m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g))}if(i.n>1){m.appendChild(document.createTextNode(" \u00b7 "));m.appendChild(el("span","multi","+"+(i.n-1)+" more outlet"+(i.n>2?"s":"")))}
- a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
+function card(i,big){return v3card(i,big,false)}
 function fillTopics(){var c={};D.forEach(function(i){if(i.y)i.y.split("|").forEach(function(y){c[y]=(c[y]||0)+1})});var s=$("tf");s.innerHTML="";var o=el("option","","Any topic");o.value="";s.appendChild(o);Object.keys(c).sort(function(a,b){return c[b]-c[a]}).forEach(function(k){var x=el("option","",k+" ("+c[k]+")");x.value=k;s.appendChild(x)})}
 $("tf").addEventListener("change",function(){tf=this.value;lim=60;render()});
 function fillCartels(){var c={};D.forEach(function(i){if(i.x)c[i.x]=(c[i.x]||0)+1});var s=$("cx");s.innerHTML="";var o=el("option","","Any / all cartels");o.value="";s.appendChild(o);Object.keys(c).sort(function(a,b){return c[b]-c[a]}).forEach(function(k){var x=el("option","",k+" ("+c[k]+")");x.value=k;s.appendChild(x)})}
@@ -182,37 +328,37 @@ $("pl").addEventListener("change",function(){pl=this.value;lim=60;render()});
 var SJ=null,SL=0,slim=60,lastq="";
 function lev(a,b){var m=a.length,n=b.length,p=[],i,j;for(j=0;j<=n;j++)p[j]=j;for(i=1;i<=m;i++){var c=[i];for(j=1;j<=n;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));p=c}return p[n]}
 function hit(qt,ws){for(var k=0;k<ws.length;k++){var w=ws[k];if(w.indexOf(qt)===0)return 1;if(qt.length>=5&&w.length>=4){var d=qt.length>=8?2:1;if(lev(qt,w)<=d||lev(qt,w.slice(0,qt.length))<=d)return 1}}return 0}
-function sfind(v){v=nz(v);var qts=v.split(/\s+/).filter(function(x){return x.length>=2});if(!qts.length)return[];return SJ.filter(function(i){var ws=nz(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")).match(/[a-z0-9']+/g)||[];for(var k=0;k<qts.length;k++){if(!hit(qts[k],ws))return 0}return 1}).sort(function(a,b){return b.d<a.d?-1:b.d>a.d?1:0})}
-function scard(i){var a=el("article","item st-"+i.k);var m=el("div","meta");m.appendChild(el("span","tag s-"+i.k,KN[i.k]));m.appendChild(document.createTextNode(" "+i.s+" \u00b7 "+i.d));if(i.g)m.appendChild(document.createTextNode(" \u00b7 "+(i.p?i.p+", ":"")+i.g));a.appendChild(m);var h=el("h3");var l=el("a","",i.t);l.href=i.l;l.target="_blank";l.rel="noopener noreferrer";h.appendChild(l);a.appendChild(h);return a}
+function sfind(v){v=nz(v);var qts=v.split(/\s+/).filter(function(x){return x.length>=2});if(!qts.length)return[];return SJ.filter(function(i){var ws=nz(i.t+" "+i.s+" "+i.p+" "+(S[i.g]||"")+" "+v3labels(i)).match(/[a-z0-9']+/g)||[];for(var k=0;k<qts.length;k++){if(!hit(qts[k],ws))return 0}return 1}).sort(function(a,b){return b.d<a.d?-1:b.d>a.d?1:0})}
+function scard(i){return v3card(i,false,true)}
 function runSearch(){var on=q.length>=2;$("sres").style.display=on?"":"none";$("majp").style.display=on?"none":$("majp").style.display;$("latp").style.display=on?"none":"";if(!on){render();return}
- function go(){var r=sfind(q);$("scount").textContent="("+r.length+" match"+(r.length==1?"":"es")+" across "+SJ.length+" files)";var b=$("sbody");b.innerHTML="";r.slice(0,slim).forEach(function(i){b.appendChild(scard(i))});$("smore").style.display=r.length>slim?"":"none";if(!r.length)b.appendChild(el("p","small","Nothing in the archive matches that. Try fewer letters of the name."))}
+ function go(){var r=sfind(q);$("scount").textContent="("+r.length+" match"+(r.length==1?"":"es")+" across "+SJ.length+" files)";var b=$("sbody");b.innerHTML="";r.slice(0,slim).forEach(function(i){b.appendChild(scard(i))});$("smore").style.display=r.length>slim?"":"none";if(!r.length)b.appendChild(el("p","small","No published archive records match. Try a shorter topic, place or source."))}
  if(SL===2)return go();if(SL===1){go();return}SL=1;SJ=[];$("scount").textContent="(loading archive...)";fetch("history/search/index.json").then(function(x){return x.json()}).then(function(ix){var k=0;(function nx(){if(k>=ix.length){SL=2;go();return}fetch("history/search/"+ix[k].m+".json").then(function(x){return x.json()}).then(function(j){SJ=SJ.concat(j);k++;go();nx()})})()})}
 $("smore").addEventListener("click",function(){slim+=60;runSearch()});
 $("q").addEventListener("input",function(){q=nz(this.value).trim();lim=60;slim=60;if(q.length>=2)runSearch();else{$("sres").style.display="none";$("latp").style.display="";render()}});
-$("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset|limpiar|reiniciar)$/i.test(this.value.trim())){this.value="";q=st=pl=kd=ln=cx=tf="";cv=0;$("st").value="";$("cx").value="";$("tf").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
+$("q").addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset|limpiar|reiniciar)$/i.test(this.value.trim())){this.value="";q=st=pl=ln=cx=tf="";cv=0;$("st").value="";$("cx").value="";$("tf").value="";fillPlaces();$("sres").style.display="none";$("latp").style.display="";render()}});
 $("more").addEventListener("click",function(){lim+=60;render()});
-document.querySelectorAll(".sc").forEach(function(b){b.addEventListener("click",function(){kd=kd===b.dataset.v?"":b.dataset.v;render()})});
 [["mbb","Madres buscadoras & search collectives"],["fem","Femicide"],["mis","Missing persons & fosas"],["hom","Homicide"]].forEach(function(c){$(c[0]).addEventListener("click",function(){tf=tf===c[1]?"":c[1];render()})});
 $("cvb").addEventListener("click",function(){cv=cv?0:1;render()});
 document.querySelectorAll(".lc").forEach(function(b){b.addEventListener("click",function(){ln=ln===b.dataset.v?"":b.dataset.v;render()})});
 fillStates();fillPlaces();fillCartels();fillTopics();render();document.addEventListener("langchange",function(){render()});
 var hm=location.hash.match(/^#q=(.+)$/);if(hm){var v=decodeURIComponent(hm[1]);$("q").value=v;q=nz(v).trim();if(q.length>=2)runSearch()}
 })();</script>"""
-APP = APP.replace('__DATA__', DATA).replace('__STATES__', STJ)
-hasgeo = sum(1 for i in recent if i.get('stt'))
+APP = APP.replace('__DATA__', DATA).replace('__STATES__', STJ).replace('__V3_CARDS_JS__',V3_JS.replace('__V3_TAGS__',V3_TAG_JSON))
+hasgeo=sum(1 for i in recent if public[i['link']]['g'])
+board=[('stories','NOTAS','public',len(allitems))]+[(k,label,k,sum(topic in r['y'].split('|') for r in public.values())) for k,label,topic in [('missing','DESAPARECIDOS Y FOSAS','Missing persons & fosas'),('femicide','FEMINICIDIOS','Femicide'),('homicide','HOMICIDIOS','Homicide')]]
+board_html=''.join(f'<div class="cell topic-{color}"><b>{n}</b><span>{label}</span><i id="r-{k}">last 10 days 0</i></div>' for k,label,color,n in board)
 main = (home_head() +
- f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // New Feed Daily</p><h1>Desastre Diario</h1><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p><p><a id="dd-youtube" class="button-link" href="https://www.youtube.com/@DesastreDiarioMX" aria-label="Desastre Diario on YouTube">YouTube</a></p></div>'
- f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>OPEN FILES: <span>{len(recent)}</span></p><p>PLACED ON MAP: <span>{hasgeo}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>CLEARANCE: <span class="redact">LEVEL 5</span></p></div></header>'
+ f'<div class="tape"></div><header class="panel hero"><div><p class="eyebrow">CASE FILE // New Feed Daily</p><h1>Desastre Diario</h1><p class="dd-v3-version">VERSIÓN 3.0</p><p class="tagline">Accountability news from Mexico. Arrests, investigations, officials and cartels, and the offices behind them. Follow the file.</p><p><a id="dd-youtube" class="button-link" href="https://www.youtube.com/@DesastreDiarioMX" aria-label="Desastre Diario on YouTube">YouTube</a></p></div>'
+ f'<div class="status-card"><p>PULLED: <span>{stamp}</span></p><p>PRESS RECORDS: <span>{len(recent)}</span></p><p>PLACED ON MAP: <span>{hasgeo}</span></p><p>IN THE ARCHIVE: <span>{len(arch)}</span></p><p>MODE: <span class="redact">ARCHIVO</span></p></div></header>'
  f'<div class="term"><div class="bar">detective@mexico-docket:~# ./docket --open all</div><pre id="t"></pre>'
- f'<div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" placeholder="escribe un nombre, ciudad o dependencia / type a name, city or agency. type clear to reset" autocomplete="off"></div></div>'
+ f'<div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" data-nolang placeholder="search published records by topic, place or source" autocomplete="off"></div></div>'
  f'<section class="panel"><p class="stamp">EVIDENCE BOARD</p><p class="small" id="where"></p>'
- f'<div class="strip"><div class="cell s-investigated"><b id="n-investigated">{alltime["investigated"]}</b><span>INVESTIGATED</span><i id="r-investigated">last 10 days 0</i></div><div class="cell s-charged"><b id="n-charged">{alltime["charged"]}</b><span>CHARGED</span><i id="r-charged">last 10 days 0</i></div><div class="cell s-convicted"><b id="n-convicted">{alltime["convicted"]}</b><span>CONVICTED</span><i id="r-convicted">last 10 days 0</i></div><div class="cell s-cleared"><b id="n-cleared">{alltime["cleared"]}</b><span>CLEARED</span><i id="r-cleared">last 10 days 0</i></div></div>'
+ f'<div class="strip">{board_html}</div><p class="small dd-v3-notice" lang="es-MX">{V3_NOTICE} Los contadores suman notas, no personas ni causas.</p><p class="small" lang="en">Topic tags and counts describe published stories, not people or court cases. A report, arrest or order to stand trial is not a conviction.</p>'
  f'<div class="geo"><label>ESTADO <select id="st"></select></label><label>CITY / MUNICIPIO <select id="pl"></select></label><label>CARTEL <select id="cx"></select></label><label>TOPIC <select id="tf"></select></label></div>'
- f'<div class="chips">' + ''.join(f'<button class="sc" data-v="{k}"><span>{STL[k]}</span></button>' for k in ('charged','convicted','investigated','cleared','alleged')) + '</div>'
  f'<div class="chips">' + ''.join(f'<button class="lc" data-v="{k}">{v}</button>' for k, v in LANES.items()) + '<button id="cvb" class="cvb">CARTEL TAG</button><button id="mbb" class="cvb mbb">MADRES BUSCADORAS</button><button id="fem" class="cvb mbb">FEMICIDES</button><button id="mis" class="cvb mbb">MISSING PERSONS</button><button id="hom" class="cvb mbb">HOMICIDES</button></div>'
- f'<p class="small"><span class="tag s-charged">CHARGED</span> arrested or indicted. <span class="tag s-convicted">CONVICTED</span> guilty verdict, plea or sentence. <span class="tag s-investigated">INVESTIGATED</span> probe, audit or subpoena. <span class="tag s-cleared">CLEARED</span> dropped, dismissed or acquitted. <span class="tag s-alleged">ALLEGED</span> accused, no formal action seen. Tags and places come from headline keywords, so some are wrong or missing: a place only appears when the headline names it. Topic tags (missing persons and fosas, buscadoras, attacks on journalists and activists, femicide, extortion and kidnapping, fuel theft, migrants, military and police abuse, US cases, official-cartel collusion) come from headline keywords too. The CARTEL tag marks any story that names a cartel or organized crime, and the dropdown picks one group. Older files: <a href="history/">History</a>.</p>{warn}</section>'
+ f'<p class="small" lang="es-MX">Los temas y lugares son orientativos. Ver “Crimen organizado” en una nota no significa que la persona mencionada forme parte de un grupo. <a href="history/">Historial</a> · <a href="correcciones.html">Correcciones y réplica</a> · <a href="citar.html">APA 7</a>.</p>{warn}</section>'
  f'<section class="panel" id="sres" style="display:none"><h2>Search results <span class="small" id="scount"></span></h2><p class="small">Searches every file in the archive, not just the current view. Close misspellings still match.</p><div class="cols" id="sbody"></div><p><button id="smore" class="button-link">Show more</button></p></section>'
- f'<section class="panel" id="majp"><h2>Major files <span class="small">(ranked: how serious the status, how senior the office, how many outlets cover it, how fresh)</span></h2><div class="cols" id="major"></div></section>'
+ f'<section class="panel" id="majp"><h2>Major files <span class="small">(by recency and news context)</span></h2><div class="cols" id="major"></div></section>'
  f'<section class="panel" id="latp"><h2>Latest filings</h2><div class="cols" id="rest"></div><p><button id="more" class="button-link">Show more</button></p><noscript><p class="small">This page needs JavaScript to list files. The History page works without it.</p></noscript></section>'
  f'<section class="panel"><p class="small"><a href="sources.html">Where the files come from</a></p></section>' + FOOT +
  f'<script>(function(){{var s="{boot}";var el=document.getElementById("t"),i=0;(function n(){{el.textContent=s.slice(0,i)+(i%2?"_":"");if(i<s.length){{i++;setTimeout(n,16)}}else el.innerHTML=el.textContent.replace(/_$/,"")+\'<span class="cursor">_</span>\'}})()}})();</script>' + APP + '</body></html>')
@@ -226,30 +372,33 @@ for day in days:
     files[f'history/{day}.html'] = (head(f'Desastre Diario // {day}', '../') +
       f'<header class="panel"><p class="eyebrow">DOCKET // ARCHIVE</p><h1>{day}</h1><p class="small">{len(its)} files first seen this day (Pacific time). <a href="./">All days</a> &middot; {nav}</p></header>'
       f'<section class="panel"><div class="prompt"><label for="q">docket&gt;</label><input id="q" class="srch" placeholder="filter this day..." autocomplete="off"></div></section>'
-      f'<section class="panel">{"".join(card(d, True) for d in its)}</section>' + FOOT + FILT.replace('chip(".sc",function(v,g){if(g)return st;st=v});chip(".lc",function(v,g){if(g)return ln;ln=v});','') + '</body></html>')
+      f'<section class="panel">{"".join(v3_static_card(public[d["link"]]) for d in its)}</section>' + v3_foot('../') + FILT + '</body></html>')
 rows = ''.join(f'<li><a href="{d}.html">{d}</a> <span class="small">{len(byday[d])} files</span></li>' for d in days)
 files['history/index.html'] = (head('Desastre Diario // History', '../') +
   f'<header class="panel hero"><div><p class="eyebrow">DOCKET // ARCHIVE</p><h1>HISTORY</h1><p class="tagline">Every file the docket has pulled, kept by day. {len(arch)} items across {len(alldays)} days. Day pages are kept for the latest 90 days; everything older is in the search box below.</p></div></header>'
-  f'<section class="panel"><h2>Search everything</h2><div class="prompt"><label for="sq">docket&gt;</label><input id="sq" class="srch" placeholder="search all files (a name, a city, an agency)..." autocomplete="off"></div><p class="small" id="sc"></p><div id="sr"></div></section>'
-  f'<section class="panel"><h2>Days</h2><ul class="days">{rows}</ul></section>' + FOOT +
-  '''<script>(function(){var D=null,q=document.getElementById("sq"),r=document.getElementById("sr"),c=document.getElementById("sc");function esc(s){return s.replace(/[&<>"]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]})}
-function run(){var v=q.value.toLowerCase().trim();if(v.length<2){r.innerHTML="";c.textContent="";return}var out=D.filter(function(i){return(i.t+" "+i.s).toLowerCase().indexOf(v)>-1});c.textContent=out.length+" match"+(out.length==1?"":"es")+(out.length>150?" (showing 150)":"");r.innerHTML=out.slice(0,150).map(function(i){return '<article class="item"><div class="meta"><span class="tag s-'+i.k+'">'+i.k.toUpperCase()+'</span> <span>'+esc(i.s)+'</span> <a href="'+i.d+'.html">'+i.d+'</a></div><h3><a href="'+esc(i.l)+'" target="_blank" rel="noopener noreferrer">'+esc(i.t)+'</a></h3></article>'}).join("")}
-var ld=0;q.addEventListener("input",function(){if(ld===2)return run();if(ld===1){return}ld=1;D=[];c.textContent="loading archive...";fetch("search/index.json").then(function(x){return x.json()}).then(function(ix){var k=0;(function nx(){if(k>=ix.length){ld=2;run();return}fetch("search/"+ix[k].m+".json").then(function(x){return x.json()}).then(function(j){D=D.concat(j);k++;run();nx()})})()})})})();</script></body></html>''')
+  f'<section class="panel"><h2>Search everything</h2><div class="prompt"><label for="sq">docket&gt;</label><input id="sq" class="srch" data-nolang placeholder="search published records (topic, place or source)" autocomplete="off"></div><p class="small" id="sc"></p><div id="sr"></div></section>'
+  f'<section class="panel"><h2>Days</h2><ul class="days">{rows}</ul></section>' + v3_foot('../') + '<script>(function(){' + V3_JS.replace('__V3_TAGS__',V3_TAG_JSON) + r'''var D=[],q=document.getElementById("sq"),r=document.getElementById("sr"),c=document.getElementById("sc"),load=0;
+function run(){var v=v3norm(q.value);r.replaceChildren();if(v.length<2){c.textContent="";return;}var out=D.filter(x=>v3norm(x.t+" "+x.s+" "+x.p+" "+x.y.replaceAll("|"," ")+" "+v3labels(x)).includes(v));c.textContent=out.length+" notas"+(load===1?" · cargando archivo":"");out.slice(0,150).forEach(x=>r.appendChild(v3card(x,false,true,true)));}
+q.addEventListener("input",async function(){if(load||q.value.trim().length<2){run();return;}load=1;try{var ix=await(await fetch("search/index.json")).json();for(var m of ix){var res=await fetch("search/"+m.m+".json");if(!res.ok)throw Error("shard");D.push(...await res.json());run();}load=2;run();}catch(e){load=3;run();c.textContent+=" · archivo parcial";}});})();</script></body></html>''')
 def base(u): return re.match(r'https?://[^/]+', u).group(0)
 sl = ''
 for k, v in LANES.items():
     sl += f'<h2>{v}</h2><ul class="srcs">' + ''.join(f'<li><a href="{E(base(u),quote=True)}" target="_blank" rel="noopener noreferrer">{E(n)}</a></li>' for n, l, u in FEEDS if l == k) + '</ul>'
-files['numbers/index.html'] = __import__('numbers_page').page(head, FOOT)
+files['numbers/index.html'] = __import__('numbers_page').page(head, v3_foot('../'))
 files['numbers/sesnsp.json'] = __import__('numbers_page').ses_json()
 files['numbers/sesnsp_old.json'] = __import__('numbers_page').old_json()
 files['sources.html'] = (head('Desastre Diario // Sources', '', '<meta name="robots" content="noindex,nofollow">') +
   '<header class="panel"><p class="eyebrow">DOCKET // INTERNAL</p><h1>SOURCES</h1><p class="small">"News search" lines are Google News searches (Mexico edition, mostly Spanish) that pick up national and local papers and TV stations. The source name on each file is the outlet that published it.</p></header>'
   f'<section class="panel">{sl}</section>' + FOOT + '</body></html>')
 shards = defaultdict(list)
-for i in allitems: shards[i['day'][:7]].append(dict(t=i['title'], s=i['src'], l=i['link'], d=i['day'], k=i['st'], g=i.get('stt') or '', p=i.get('place') or '', a=i['lane'], x=i.get('x') or '', y='|'.join(geo.topics(i['title']))))
+for i in allitems: shards[i['day'][:7]].append(public[i['link']])
 months = sorted(shards, reverse=True)
 for m in months: files[f'history/search/{m}.json'] = json.dumps(shards[m], ensure_ascii=False, separators=(',', ':'))
 files['history/search/index.json'] = json.dumps([dict(m=m, n=len(shards[m])) for m in months], separators=(',', ':'))
+files['correcciones.html']=head('Desastre Diario // Correcciones', '')+V3_POLICY+v3_foot('')+'</body></html>'
+files['mexico-eeuu/index.html']=files['mexico-eeuu/index.html'].replace('</body>', '<footer style="max-width:1040px;margin:2rem auto;padding:0 1rem"><a href="../correcciones.html">Correcciones, réplica y privacidad</a> · <a href="../citar.html">APA 7</a></footer></body>',1)
+files['citar.html']=head('Desastre Diario // APA 7', '')+V3_CITE+v3_foot('')+'</body></html>'
+files['numbers/index.html']=files['numbers/index.html'].replace('<footer class=', '<section class="panel"><p lang="es-MX"><a href="../citar.html">Cómo citar las series en APA 7</a></p></section><footer class=',1)
 out = sys.argv[1] if len(sys.argv) > 1 else 'site'
 os.makedirs(os.path.join(out, 'assets'), exist_ok=True); shutil.copy('assets/style.css', os.path.join(out, 'assets/style.css'))
 for p, c in files.items():
