@@ -30,6 +30,19 @@
 "day": "2026-12-19"
 },
 {
+"link": "held:1e5defe511d4b32db96cbbd7",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T10:00:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "held:1ee4ef1f57e906a95bfcb474",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -42,6 +55,19 @@
 ],
 "pub": "2026-12-18T23:31:26+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "held:1fa57d89eeaede38b02970a6",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T07:28:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 },
 {
@@ -100,6 +126,32 @@
 ],
 "pub": "2026-12-19T02:19:30+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "held:5ec33d9eb214e0d180a024c8",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T03:30:57+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "held:667e02f1a5a204e2271bd37b",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 },
 {
@@ -217,6 +269,19 @@
 "day": "2026-12-19"
 },
 {
+"link": "held:b6216e83b7556e0cb7bace3c",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "held:bbb7e153a8db3ab3fa4cfbc5",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -271,6 +336,21 @@
 "day": "2026-12-19"
 },
 {
+"link": "held:e509d76e9bbe66b31147beb5",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Madres buscadoras & search collectives"
+],
+"pub": "2026-12-19T10:58:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "held:f66a1cd76feae55acd4bd403",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -293,6 +373,18 @@
 "x": "",
 "pub": "2026-12-19T06:15:20+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQkpkY1BQOEhBbFhhdFNYM25NUVJVSmxrOGRHMmk1YlBBa0ZnVEsyb3JSQjJKd3hhaTh0SWphczJYcUlrb05wZjFHTnd3cjhRSVdpYXlLRU5zRlZYTzlHNW91N0JId3ZWNG9TRmVzcVlyeVVfVHJPOU1DOG9BVDJhcXB3Y3JzZGxXMGQteDJmZUZrbXpRbHZBTFE3NTU2QS00MHM2Mm56UDFscGpwMldNaFhmZTZXa2RXdV9SQ2RqZnNJa2JoVUFjWHpsclViTUh6MXJmSXVRQXFFRXd3RU9RVFNwQ3VudjE5aVJleUYtQmJ1V0hsWlZ1TzZmWQ?oc=5",
+"title": "Formalización del caso sindicato Fadechi será este miércoles: Se investiga desde tráfico de armas a un homicidio frustrado",
+"desc": "",
+"src": "Chilevisión",
+"lane": "org",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-16T01:30:12+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 },
 {
@@ -322,6 +414,44 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNGJEemxkdElvNHJjZ1VTX1F3eHFnaXN2aGF5YVZMVkpvTWFEMlBUWTdWY1NoTThRck1UV04xZHJpaExxbmhaa3ZxM2ZMNUw3QkpNdFk1ZmNaWk8wM19SUmZrTUkwdkRvYTFpY29idUJKcHVJZmo0UVFPTkwxQThrdzlLVWJ5RVdhQnZ0WUwxR09wTGRpajZVU3A0NFZTQmRJM3hXUU9LdkFXaFNuT1FwSEhiZkVBSTZfdGpnbF9LWWp3amZJMEZSaHFwLUtvcU0xNVJyaQ?oc=5",
+"title": "FGR Detiene a 3 Funcionarios por Desaparición de una Familia de Turistas del Edomex en Mazatlán",
+"desc": "",
+"src": "N+",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T01:16:55+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYjIxcHNKR1ZaaFNxcUlvQ241OFVROFREQi1vUG5uZ2VsMjBWaWpCRlJTWjFMQmpCNjhsNVZVUjhJMWE4S0tzZXBzR3RWejZoc3ZfNW9uYXBNN0FPQ0NuZndwSXhMalJCa1JJRHRpSUhkckIwR1NXNUs5SnNPdFpUVW1ycTZ2R2Nkc3VYM1hJQzV6a2FkNkoxbTlZWHdsUlMyTVNHdHdQODhQSHloakE2ck5hYUY3WWtZemE0bUhfTHprQXpLSmlGRDdqcDJDNktQVFZLQmM0bw?oc=5",
+"title": "Exigen justicia por el feminicidio de Surisadai N., exestudiante de la UATx, frente a la FGJE",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "reported",
+"qs": "TLAX",
+"x": "",
+"pub": "2026-12-17T18:30:42+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWnVmUk83cm9JY2tZaWR6MGhxT1JMVjRIZW9SX21xZDBTMktjVjVpak5RRnhVLXpzYmNmZWNTbloxSUFDQlhhZ0FTUFhhSFpWOUJIbFlEc2FlaFVZWHZJNmxuSXpKdElvU3ZaX2l6NV9qMzBoTjRLRkVucEpLdEI5cE1nRjdjOVZvd1hMelVWWHJ1RWpub3A4M21hM2FuNGxlQjlndGVVZjVBd3U5aVVmMjlyWnpUQUxMeUVtU3dxRGNpbmNIX2c5WlZTWUZ5d3VLQ25WVHpNaDFkZw?oc=5",
+"title": "Hay cuatro detenidos tras muerte de dos policías en Tepehuacán; revelan el móvil del ataque",
+"desc": "",
+"src": "Criterio Hidalgo",
+"lane": "local",
+"st": "charged",
+"qs": "GRO",
+"x": "",
+"pub": "2026-12-19T07:37:46+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT29ycWxVR2hIeUtHNEZGTHZsSzJGX0Fna3FTRUg0bHNBNGgzZW4wSWROSWotOE1NVXNweGFvU0Y3cDdrbmRkNzJDVGNoV0xfR04yUmluMWRXYWFydkRCenlQV1JPTE8tWmFDRkk5SEQ2MTRXdEVLUTk2ZEUwNlVEMUpLa1NuWWJqMFVrRjJUbU5kVl9DT2ZtdlRQTW9LUnlySVJ4US05OU5FanZwcjNiaDhJVWx2bExPbWtyUFBXRzhNRXpHZm1udEdpcmd4bHZ2UW1zcGVxYUdmRXJuY3hwdQ?oc=5",
 "title": "ULTIMA HORA | Detienen a Carlos Aguirre Morales, ex secretario de finanzas de Javier Duarte",
 "desc": "",
@@ -332,6 +462,18 @@
 "x": "",
 "pub": "2026-12-19T01:46:51+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbWE0RkFqR1lFY0JuQ3J5dlBkeFdoZEVVU1JzZzJ5N093bU81SHlWczJKbXllTnkxaEg3MnpObnFGbHpKNHJ6cnpoVXI1LWhReVhMYWtlaXgzeHNtb0dOME81UWFDNE1vSmZ2cUhxRzRRaE5vWUNJS21oWllBTnVlQl9ndHFqdmtvS29XV2JtdHI0b3F1bHJKVUF5ZWpfYU9hT09udFNTYW9CVUFmQTh6ejdrVThhenNGZ1VReGRWcjRRVndHYlpOUjBIeUk0RDAyWVU4UnU5eHBnWkpXUThhZVZ3?oc=5",
+"title": "Gafas, el sindicado capo narco detenido en un country, fue procesado por instigar dos homicidios en Recoleta y Pilar",
+"desc": "",
+"src": "La Nación",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-19T11:00:00+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 },
 {
@@ -409,6 +551,18 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04dmNvY01HejhUTjhzWllvMDVXRy1tWWF2WVJVY3U2XzVrUjhrSDhLQTI0b0NINmowekt5ZW44Slh2S3kzUVpCS3BNam5wSHRyamRZekItelM5MnRvRzA2b2JJMU51dw?oc=5",
+"title": "Bloquea la UIF $1,800 millones de cuentas ligadas a Samuel García",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:00:00+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNQk16UzJuTDBsY21wMHdQNUhENkoyN1pMNHhhN3U2TTFaOTJOODlZbTVtZ0NWS3pBaTBCYmFOckdEaExocDE5cjlPaDZoTFYySHhHUkE3bm54QTNlenBsZ19LUXhQdThFcWx6SG5ZMkpwV2k3MVZwWEsyTHpSQm5BWFNyeTNxMzlHSGFFYkRNTWt2QmJqSUJEcmFKeHVsZ0J6dmgyblZIN3pNRWhIcFhXY01RME1UbDBWbHN0eklVLS15amViMkE4dUZqQkJ5Qmt5cXhmTXZsMlpjRm5GSFREY0lldVEzYVl5ekMzMDJkdzBnNzUwcWZoS1BsaTE?oc=5",
 "title": "Justicia de San Martín: investigaban a una banda narco y descubrieron que un funcionario del propio juzgado era parte de la organización",
 "desc": "",
@@ -471,6 +625,43 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcTVOOTFaVFRCMWFBdkttcGJJc3lkWVU4MklOX29lWFBOa3ZwWjRZNkJNN2VuQlhiU3ZCUW9weWU4M3FWN0g2amRpN002SV9WYnBZSEZOSlZFQTQxUHVHZ3VHQmlOMzhlcElkSFNhUWdSMUhvQWRtMXp0alk2Zk9wRUdRNkFsSnlzWWxBY3R1MURZVjVGU3fSAZsBQVVfeXFMT0hqU1d4ZmJWWHZTYTNxaTJqaW5KR0pBUDBlSlJ0dDJROWN5MVJ4SDRrM3RVNXpIRjM3VTJWb1o2NnBUbmx1NmpPZWJYV3JmT0N0YjRBX2gwZlJoa18tN0VVSEtNcFZuWTc0b3J0MF9UVGdpdU9EenRfY1MxYTUzOXprbG9GOTI2bFROSHdCcmdxTVMtOFBNQkliVkU?oc=5",
+"title": "Por qué la Policía tapa la cara de unos detenidos y otros no",
+"desc": "",
+"src": "Remolacha",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-12-18T12:19:12+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0prTmdpNmk5MUxBbTNZYjZpYjFzbHhWVmEtWEx1UTlLTWxDc19pTUVxWkFFQjU1Uno4dHZkZ3lRR0szS2RWUExDdTNMR0xLSkR4blZPQ25kV01ZRXhhTlRkWFg0UmYzQXNtUmpDSU9UODF1WEpUbDVRTTNORUEwVHBFYmt1Vko4UC1rdExwYnliNWNXSm1B0gGXAUFVX3lxTFA4NlFuOFFDZEtxQkd4TkNoN2tBQlljdjluZUhkRFhrOVNwLXB0ckhYOG5lU0RrYk51NkgxYlRrY0h3c0dSc192U0tyWFZDOTlMZ2pZNkxMOHVZVE5UXy1pN2ZvR1A4XzYzVkc2eVBIZEtnNUkwbWFVRTRxd2wzcDFURXhVanN5X1FmLVl4Wnl3ZzZXNXo1RGs?oc=5",
+"title": "Capturan a Jesús 'N', 'El Ruso', operador del Cártel Jalisco",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "charged",
+"qs": "JAL",
+"x": "CJNG",
+"pub": "2026-12-17T14:56:09+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWXp4NEN0YjRPSEc5eVZaM0dUZDdwVTZWWTNLSGU5TWtoVWNCb0F1dGdDN0tqQ1ZMS2dmNlc2bktmZ0NXZzFwUGJiQnN6LVhERDh3Y29iampEQ2RGbWFYRkQtWEExR1BzVVZJbG5DVWstZTVYRTNEdnBCV2lsWHpiWTJLTGZPX1U4REtJX3JKTWFvdWRvT0hsdw?oc=5",
+"title": "La FGR detiene a la alcaldesa de Donato Guerra, Estado de México, por peculado; la ASF observó 181 millones de pesos",
+"desc": "",
+"src": "Pagina3",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:03:38+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPS3U1bHppZHdFdmpta1FZU18wQThHd3dyZElJblZDNVpEZW0yOUd2YlFvU1ZwU25yb1I2QkVVazFnRG94bHZxaVp1LWZoaDNMRV81Sm5aLUQtbk9vbzZEdEsxOGhkUTRlalRPdHVGd091QVFYYkVRVEZQT0VXeGVBOHpqZk93dGNBeWYzd2dfTmVPVDFiTHF4eUg4VGdVZw?oc=5",
 "title": "Piden prisión preventiva de alcalde ecuatoriano acusado de corrupción",
 "desc": "",
@@ -480,6 +671,19 @@
 "x": "",
 "pub": "2026-12-19T04:56:00+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOb21oT0J3djJ3dEloTFhKTWNvUzdnaC1TYmZpLTRZaTZtUHJKQlJPaVBBWVJsa2tmcm5VN0lvZDBqSXVzNm9mRi1VMk5ScWNGWG1QNEhCYXh1WXpIaWFmdVc3MmpUOVlhcU9KbHllOXFmZHlMNFM4MTJHdy1zV3V2VnFpSHpmNDJ6NmhjVHVsYWt4a3B1MjFKYW5VdDhROVk?oc=5",
+"title": "Prestaban dinero y cobraban con amenazas de secuestro en Iguala",
+"desc": "",
+"src": "Quadratín Guerrero",
+"lane": "local",
+"st": "reported",
+"qs": "GRO",
+"x": "",
+"pub": "2026-12-12T21:27:00+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 },
 {
@@ -505,6 +709,31 @@
 "x": "",
 "pub": "2026-12-19T05:00:40+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2tJZE5NZHhjWG9uQ1RBMnhidGZybHQ0bjNJdkVuRjZmRU1kc0NMQ0ZHcDlCRXBtbTZESS16elJDTTdpbGRLX2RTYmstSWtuNXZYeVhyd2twTnUxSHlUTjRXUS05Q0o3VmpIVGI0SmxyOTUtWHVjMDhCMVczcGM4WFFZM2x4R3VsMGtfOWtQZzJTVEg5d1dLNEpMNHFhQ0lxMW9Z0gGjAUFVX3lxTE53ZzRaOW10QmQ0cnVnT3pZNGJDQlBELUZkeFdWak1kUmpBNTBsOWZReGIyREdsVXQwNGVja3d6dWY3WmE3Nm9vby13d2xJMmhoRWV3X0pRUTVPb0Y2cFNleGpoY0hSOVJoaE9Eb3JLOUFMU0F2bGdNNThoUVNFM29NYmZzbGxZTVFGbkV2OTNRM2pocldWVXNEMHpsZG4wcXpFSGs?oc=5",
+"title": "Caso Majo: Fiscalía de Guanajuato investiga hospital de Acámbaro",
+"desc": "",
+"src": "MILENIO",
+"lane": "local",
+"st": "investigated",
+"qs": "CAM",
+"x": "",
+"pub": "2026-12-19T11:58:45+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNW9TN0tKMkw3bGZ1RlJINUdBVzJodlVyekJjb2hIdHl5OUtzelB4OEFkYUNnUFJLUGFUU0FnTWFjaFlrazdwZ2VIVnhYbXpiVDAxUllOZWE2dUt1TU4xUUt6WHJRMXdVZmFraGc4cjlPRzRZejlHR0t2U0RlR1R0RjhVNkJpaTlkZXNLUEtnWno2NjBmYTA0LUxLelhLWmJTNm1j?oc=5",
+"title": "Jefe de Bomberos denuncia corrupción y reta a careo al gobernador de Puno",
+"desc": "",
+"src": "Pachamama Radio",
+"lane": "state",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:45:15+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 },
 {
@@ -557,6 +786,31 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnBoNWNvNWVvYThRc0FkRnowcEh5VWdWRHFkNXAwZzJKSjdXUDVlcFFfM2E5anc1VWxHaGQ2UWxkMkp3RnJmcFZqZVBpaWxWb2FvTVBZSWJ3bGZHV1hSd0k4RmVJVWx1eGpDSVRzYU5nVC14MDVXOGZkdFJWalhra3drOG4zc2phYm5CSC1jaDNrRHhSc2w5UmlEWTl1V05YeTVHM2130gGmAUFVX3lxTE5nZmNzbVExWlBENmUzZ2JKSzRFaVZwVXE4S3l3OU9EakFhZWp6NEt5UkRabVdRNHdzd1JfZEl0b1VJakRrM3ctekRLenhzMFo4X09ZMVkyTFhENnlORXVXejBheFliRXdwY0ZWdTU1V3U2cXEzN0dsTkhJNGpPQ1hYWTh6S1g3N09NTXlYQU05Y1R6Uk4ycHNKNThuTUdpSzRHTndUOVE?oc=5",
+"title": "Enerey rechaza señalamientos por presunto contrabando de combustibles y lavado de dinero",
+"desc": "",
+"src": "MILENIO",
+"lane": "org",
+"st": "alleged",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-19T08:10:00+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYWpiOTlnVnVjS2ZxX09jdlA2UWptRmhyOTVvNVBvSFIxNDBSLWdfb0NZTWVkRWF6aVZMZGg4emI1aGRXeGplZlk1dlMxTWlUSjViMUFSejJXNThDeGxvSkswcF9DcG1jb1Y2Y0h0dXgtNTBZcGhTUjZ1azZPSHBIUGJJTFlhYXFuTGhJeXhBWnh4RjFyWElwNDFKYjZvOTJBNnNjd2tfbC1xd9IBrwFBVV95cUxQcmxnR0Zuek8xUHdsUkN2dDZFOWhCWHAybTYzdVZ1X3ktaGtKaHJtUTZXd3lqMkVjTV9pTHpFWUJfWGhjZGhUNVU1QkJsM1NKaVRoWnM4VkI3TG45dEZORHJkNmFaZ3RKZmtaQmFlSkY3XzhZMHV6RHdLVmhiVWZBLXJhSlQ5SlQ2bWttT25HVVVmNHZsZXE0UUZrZ2gzVktVTTRsdElORXQ3SVNQQ253?oc=5",
+"title": "Blumenkron ordena reforzar el combate a la corrupción en la Fiscalía de Morelos",
+"desc": "",
+"src": "Diario de Morelos",
+"lane": "local",
+"st": "alleged",
+"qs": "MOR",
+"x": "",
+"pub": "2026-12-19T11:10:00+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRlN2NDBhMFdtS2ZTeDBZUloyN05VMHpid19nNlFLejBTWGlwV1Jsa0FnMHNMTWN4RHpqc0VMYUxSOG05Z2ZXeGJTMXVJcUJ5WHRMR1VTMkprajh0cnVsNW8xcE4yVngyck9ROHhQempmc3VIa2NLUnRWY09JdmRfNGNRSkszRkQ3MWQ5dWxRY1pvV1ZHNElUOUVjeHdqNlpadGowSzJTLW1lUQ?oc=5",
 "title": "Detienen a Hilario Ramírez Villanueva, 'Layín', el Exalcalde Que Robó Poquito",
 "desc": "",
@@ -580,6 +834,19 @@
 "x": "",
 "pub": "2026-12-19T04:51:20+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYjRtOGdHRi1PZzkyVkpTVWkyTkZVTXFxNk9PQXB5dVltN0tLZ2g0WnZaWmE3SVFSYl9YRTg4Z25NWGhGaXZJQ3hMeC12TUw5VVRTWkxTa0djV2pET24yQlVINkozdmY0N18yOHd1bWY0YzNQVmdyR29PbENTc1cyMmV0cTZYV1hoUVdSV2ZpVFY2NXJzM0R1TUE2Y0FrWnNIREhjbXBia0J4NmJSZjBSbmxtN1Q?oc=5",
+"title": "FGR apelará la sentencia impuesta a Mario Marín por tortura de Lydia Cacho",
+"desc": "",
+"src": "Urbano Puebla",
+"lane": "fed",
+"st": "convicted",
+"qs": "TLAX",
+"x": "",
+"pub": "2026-12-16T21:58:17+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 },
 {
@@ -633,6 +900,55 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUUJIS3RTekJKZERmS2w3RTI2dTVnRjlydW15LVpsbGl6Z05WZ0NXdUtERjNZazQwa1NqS1BwVTFDUzBJN0pDQVFkU3ItZ3J5ck5wcndjenprVzBhcWRTUEFqQmk5MmxibW5uU0hBc3FCNlZHaU9SWjZNVmxXUHMtVk9GenRCZWxhRkRkZWtGVnlxSnQtZ2hUY1NoMk1lZVRNY192ZW5mLUR2dVJXQ2ZmQnhMQVZselI4WWFSMHc5a3U?oc=5",
+"title": "UIF bloquea más de mil 800 mdp de cuentas relacionadas con Samuel García",
+"desc": "",
+"src": "El Sol de México",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T02:45:46+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMC10cm15ODItRHluOXRqbmc2b2VudHZ4T0lrbmhQY2VCbmpYSGdSemJmdmpkVFNKbGxQUWNqYzRtYm9YeW5oVEJJQ3NsOU5lZTV5Rk9jZDF2dDRlc0ZEbWgwZDE5dUJVd0FGODUtb2VvbTBlNE1ncDE5ZmQtWks5czlZX0RYSXVDc2I2RXhYRnlic01ieWwwSmxuS1VaaWVqTXVPUEl3bXJVcTdoUk5BeFRiSTNSeWlXOUpiNW5jU1JCdw?oc=5",
+"title": "Frente a jefes policiales investigados el poder político se mantiene en silencio",
+"desc": "",
+"src": "Perfil",
+"lane": "local",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T11:06:58+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa2FNY3IwYXB4LTBHZ2U0TU0zQ3FQTDV4WHRTSTJUREdtR3p2YXN5XzA3UEE5TGZZTXFzSEZtNkc5TlF0Y015ekRBWnBiMUNXSU1VV2hVUkJkckhrZW1IYXJRYW40aXk2S1VWLVh2bXVkcUs0eE1HcVZ2dDRLMVFMRjdjaXBOTzlKWVROdFFDZlVEZDh6VTFPYkhkc3I1Y3Y1amtHMzA5ajU0M01YX1ZDOWRPMDMyNGlGZ0RrekdjTHJWdw?oc=5",
+"title": "Operativo por el robo de una moto: un detenido, secuestro de autopartes y algo más",
+"desc": "",
+"src": "El Litoral",
+"lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2026-12-19T12:15:56+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeGpfVWZSRkFMNzFxenF2aW9tbVU1VjRQRHJoOHlPbGdEVUVKZjRIcDF3Y2ZLSFl0eEszZ2EtNUxMSE5wcjUzelJkaE5jaHZ0ZWhHRVkzekVUOTlmZTVLUF9vQ09kOEZRYTBpMG5HNTl2djVqNTl2TVhhMmxkZ3gzcTl1NFlKSTRyM08xVHFRVTk4LXhPRlUtcmlRT3FvcE9mTi11SzhiSy1pWjZXQVp1RnhiZmZWU3ZSSFU5SlY0Q0FUWUx4OUt4Smg1V3nSAdoBQVVfeXFMTm9YckVlQWVpd29PSmdWaWxXWTJUTkNfQzd3WllrY0gyQk1oYnBONUxJT3ZQNjZONE14SEpPNFp3SHFBOFdneDg4WDVMOTB2SW9HYVRxWElPT0VlMGhfR25zTmppY0JNbm5Odkt1LUxVZWJFYW1xRUhDdWNVSG5FVWdqMzNRMTU0UkV0b3hPaGtvWWxBYVFwYWhDTWc2Q3Y5V0c1ZFdQcGsxVEJiT3YyYlpqZHE5WEtyVkFPWlY3UVJNUXdfc2IyV1lYRmhqa3RjaFlpMWViRlRqMkE?oc=5",
+"title": "Judicializadas 5 personas por redes que ocultaban fortunas del narcotráfico y paramilitarismo",
+"desc": "",
+"src": "Blu Radio",
+"lane": "local",
+"st": "reported",
+"qs": "DGO",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-14T13:34:02+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZjlBV0xGQjAxcnlVa2dJLXZMTU5La3gwU2Jka21xWE5ZVFBqQmZoM3c1X3FKYUtVUXhBNDMwaFlLUXRXdXR1QTBEcjVRNklSODdfNy1PN0lWTGZ1ZjhuZ25DT1RwREQtWVQtTF9IR2swZGhuZE94YlotQi1idEQzUGMybXdLM1FyekpPdU1qVmxsbDdzMWNrSFJFNzJlalFzcDE2aXZaQ3FPajlKUnIyUmZBZGJpLWlXa2wyZVAxaWZIRl9YT1FjNkJGYWhUQQ?oc=5",
 "title": "Respuesta de La Familia Michoacana tras la captura que inició la guerra por la caída de “La Minsa” en 2009",
 "desc": "",
@@ -643,6 +959,234 @@
 "x": "Familia Michoacana",
 "pub": "2026-12-18T19:52:40+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.infobae.com/mexico/2026/12/19/madres-buscadoras-ezln-y-cnte-marcharan-en-cdmx-para-exigir-justicia-y-localizar-a-desaparecidos/",
+"title": "Madres buscadoras, EZLN y CNTE marcharán en CDMX para exigir justicia y localizar a desaparecidos",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T10:45:45+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.infobae.com/mexico/2026/12/19/tribunal-electoral-de-jalisco-absuelve-a-periodista-jorge-garcia-orozco-diputada-de-morena-lo-denuncio-por-exhibir-cuatro-casas-una-de-cero-pesos/",
+"title": "Tribunal Electoral de Jalisco absuelve a periodista Jorge García Orozco: diputada de Morena lo denunció por exhibir cuatro casas, una de cero pesos",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "cleared",
+"x": "",
+"pub": "2026-12-19T10:09:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/estados/023n2est?partner=rss",
+"title": "Detienen a tres elementos de seguridad federales por la desaparición de una familia en Mazatlán",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/mundo/020n1mun?partner=rss",
+"title": "Familia de víctima de los GAL exige a Francia que investigue su homicidio",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/mundo/020n3mun?partner=rss",
+"title": "Puigdemont deja escaño para impulsar separatismo catalán",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/004n2pol?partner=rss",
+"title": "Acusa que soltaron a los demonios en su contra",
+"desc": "",
+"src": "La Jornada: política",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T10:58:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/004n3pol?partner=rss",
+"title": "Negocios involucrados tienen relación directa con el gobernador",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/005n1pol?partner=rss",
+"title": "Suspensión no liberó las cuentas de García, sólo le dio derecho de audiencia",
+"desc": "",
+"src": "La Jornada: política",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:58:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/005n3pol?partner=rss",
+"title": "Existen cinco carpetas de investigación iniciadas contra el mandatario neoleonés",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/006n3pol?partner=rss",
+"title": "Cae edil de Donato Guerra por corrupción",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/006n4pol?partner=rss",
+"title": "IP demanda esclarecer las presuntas anomalías",
+"desc": "",
+"src": "La Jornada: política",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:58:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/007n1pol?partner=rss",
+"title": "Abrazan zapatistas a familiares de migrantes desaparecidos en México",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/007n2pol?partner=rss",
+"title": "Extraditarán a EU al ex vocero de La Luz del Mundo",
+"desc": "",
+"src": "La Jornada: política",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-12-19T10:58:33+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/010n1pol?partner=rss",
+"title": "Suma INE 174 bajas tras salida de Taddei",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/011e1pol?partner=rss",
+"title": "Con Estados Unidos, diálogo siempre fundado en el respeto a la soberanía",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.jornada.com.mx/2026/12/19/politica/012a1pol?partner=rss",
+"title": "Hugo Aboites*: Contra viento y marea: estudiantes UAM",
+"desc": "",
+"src": "La Jornada",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T10:58:34+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.reforma.com/ampara-a-samuel-juez-emecista/ar3335983",
+"title": "'Ampara' a Samuel Juez... ¡emecista!",
+"desc": "",
+"src": "Reforma",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T11:01:09+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.reforma.com/bloquea-uif-mas-de-1-mil-800-millones/ar3335994",
+"title": "Bloquea UIF más de $1 mil 800 millones",
+"desc": "",
+"src": "Reforma",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T11:01:09+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.reforma.com/detienen-a-layin-12-anos-despues-de-robar-poquito/ar3336002",
+"title": "Detienen a 'Layín', ¡12 años después de 'robar poquito'!",
+"desc": "",
+"src": "Reforma",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-12-19T11:01:10+00:00",
+"seen": "2026-12-19T12:52:36.651102+00:00",
 "day": "2026-12-19"
 }
 ]
