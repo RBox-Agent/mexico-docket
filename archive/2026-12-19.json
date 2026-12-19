@@ -1,5 +1,18 @@
 [
 {
+"link": "held:02a486b5f693cae2ef583056",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T07:00:46+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "held:0879f6b91bc56fac73cfbfcf",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -12,6 +25,35 @@
 ],
 "pub": "2026-12-18T22:34:02+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "held:0c6acb6f7bec94dcb6553ae9",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Femicide",
+"Homicide"
+],
+"pub": "2026-12-19T14:25:58+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "held:0cec0f4869aeeb9d17533004",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T13:32:51+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -83,6 +125,21 @@
 ],
 "pub": "2026-12-19T06:19:31+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "held:3a6e1f2ed5c677c5f9a531f4",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Fosas & remains found"
+],
+"pub": "2026-12-16T18:51:42+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -213,6 +270,21 @@
 "day": "2026-12-19"
 },
 {
+"link": "held:8a0703dd1a490ab52da57b99",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Homicide"
+],
+"pub": "2026-12-19T14:02:36+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "held:91ccc36267ece6b59952d1db",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -223,6 +295,19 @@
 "topics": [],
 "pub": "2026-12-19T03:28:00+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "held:91dbc7f4b6bbfb21aa8f4a5c",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-18T13:04:19+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -426,6 +511,18 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOGlUU1BDdEdWaHZMS1RvZGlwYXlKOHJTQXZBYVozOEdBTlVtREJ5UjNFdFBac1doc3lwb2tEOXRWeUIyV3VJUTBGOXMyUlplbzAyYWx5R1hCSEJlLU9wa0U1d2otZnlzVU10NXVvYWI4NWpUczg1VlpwcGFuOEExQ3ByYUxqTEl3QWtITy1QQ01xaHVyQXNOYlBxU2drRWV6UjVKSHRybEs0WG5IWjV1R0JLYk9JUXBaR2ZDdkJPYldsS1V1emotNTc0UXE0VnNEODc1eQ?oc=5",
+"title": "Por cada cuerpo localizado en fosas clandestinas habría 70 más sin encontrar, según la FMCC",
+"desc": "",
+"src": "El Sol de México",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T11:18:58+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOYjIxcHNKR1ZaaFNxcUlvQ241OFVROFREQi1vUG5uZ2VsMjBWaWpCRlJTWjFMQmpCNjhsNVZVUjhJMWE4S0tzZXBzR3RWejZoc3ZfNW9uYXBNN0FPQ0NuZndwSXhMalJCa1JJRHRpSUhkckIwR1NXNUs5SnNPdFpUVW1ycTZ2R2Nkc3VYM1hJQzV6a2FkNkoxbTlZWHdsUlMyTVNHdHdQODhQSHloakE2ck5hYUY3WWtZemE0bUhfTHprQXpLSmlGRDdqcDJDNktQVFZLQmM0bw?oc=5",
 "title": "Exigen justicia por el feminicidio de Surisadai N., exestudiante de la UATx, frente a la FGJE",
 "desc": "",
@@ -514,6 +611,18 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbmRyNk5DNW5PWC14Z3B4dnlpUVVVY2lnbWZ3azZoY0xXbDJMVVgzZF9ZQWZ1bDUwUTNZY2FDZEF3R0FhX2YzRURLUDVJNTkzQ2lRYWJLTEdXYXJFYjV1Y1owenp0VzZPTUJMeS1jOURqUTNMUllpUUMxYVF6R2hJcGNlV2hhT0FKWGczWG1QMmc3OUUzeGZ4MTBZWTFyMy1YUzZIRkJ5QWtjcWRnMWhtOXNadjZvWUg3S2xlUVRwZHNXVkNPYU9xc0FNSjdUd1NneUl1VlQ1eWI0ZGZkcGZoLWxjRXBEd3J5ZUxFdU9SaWpRZw?oc=5",
+"title": "Entre abrazo zapatista y exigencia de justicia: familias buscadoras de Puebla, Chiapas y Ciudad Juárez tejen redes",
+"desc": "",
+"src": "El Sol de México",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T01:07:26+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcXFPa3FUMWk5dUhTc1VRd2lxaGdPZkpaalJKbjhaM0h3R21ORWhkdHBoT2d0el82WUlGeXN1c0lGTXZKTmdxWWFGaHFOeHBoVnlfOXNnQ01ZMndMazU3WHUwMV9fLWR3WUNPMEVyU2IwRjJqQjhMalM1clJFeHAxWUxTVWI2Yk54VzRsY2RHMHFnYlFzbElXaWFVYWxJQVJrckExVW0zNGxnMHM1ektDVFAtWVpaR2dITUM0RmRZMkJKazV2VlJheG9hcnQwMnRzdjNDXzJwMWRnRlV3dUVMdmYzXzFjRHhBRGtOTVk1RG9TWGM?oc=5",
 "title": "Buscan a dos estudiantes desaparecidos en Tlalnepantla",
 "desc": "",
@@ -523,6 +632,18 @@
 "x": "",
 "pub": "2026-12-18T17:00:43+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQc2l3enZLbHpCckF4c2ZmT0w1MVkwdmxQZGdoUllMNnNLREEwcUhLMUd1dnVnRVcwUXhlSEMwelY1MjBqYXF3U29lQlczX1hkYXdTYWlVTzlpajRUeE1qOXV5Zm5JUmV0X2VkY2Y1cS1Valh6bUJlbkJ1Wm11NlQtMURWU1Vnb1ZPZkk3cG5TVUFzdzc3cGpqak5JNTJCOURkM3ZQcGJMZGNldHdJMEN4blZIWVRQUWdHS04xcFJQQ2EtcG1tNmQ1eUs2RUU0em13MjNHTFNkbDl4dVA1YS1kM3ZYSlFISVNPMHZsbnpQbUxXQnhC?oc=5",
+"title": "Detenido un conductor de un furgón que transportaba 117 garrafas de gasolina destinadas al narcotráfico en Huelva",
+"desc": "",
+"src": "Europa Press",
+"lane": "org",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-19T13:10:56+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -551,6 +672,18 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1QaDFudkZGLS1rQXd1ekw3WDEtQmtuenY4LVdHZUlyaHl3Vy1kR19Vcy1IZ3lBTVptNFBhaWQtaEhnTlVfcnRvM3NHcTVpNm93b2ljNXB3?oc=5",
+"title": "Protection Payments May Protect You From the Cartels — But Not DoJ",
+"desc": "",
+"src": "Export Law Blog",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-15T23:19:54+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04dmNvY01HejhUTjhzWllvMDVXRy1tWWF2WVJVY3U2XzVrUjhrSDhLQTI0b0NINmowekt5ZW44Slh2S3kzUVpCS3BNam5wSHRyamRZekItelM5MnRvRzA2b2JJMU51dw?oc=5",
 "title": "Bloquea la UIF $1,800 millones de cuentas ligadas a Samuel García",
 "desc": "",
@@ -572,6 +705,18 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-18T13:19:49+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GNEJ5dUduR0hUd0ZIbVZ5VmI4R1pyVm53QkRLbk84YmYwUnBtM091Qmo4MmdudzUtLUtuZS1IZDRyQmpidXp2U0xJeno4RGI0WlM1V3A0LVVJemFqWk9fUmRoVG0yN2F3SVdTbXVmLXo?oc=5",
+"title": "Encienden una vela por desaparecidos",
+"desc": "",
+"src": "Periódico Zócalo",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T10:06:19+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -597,6 +742,30 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-19T04:27:36+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQmEyZUN4MTN2VUpGQWpCRTZGSjZpV2RrVjRUbzJxdmVmQ1VIQ1NyT1JUeTlsNXJKUGIxeV83OHZfYlRKdTlXS3dzbl8wYzZxNFdzUjNUSjNLeWdTVkFiYi14RDFWU2xUOEhUcGdSQ3FqelRZMVl6WThvY1M1RTNxRy1INjlSQQ?oc=5",
+"title": "FGR detiene ahora a presidenta municipal de Donato Guerra",
+"desc": "",
+"src": "La Hoguera Mx",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T07:22:16+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNUDhidEpEWHdUb3lNMTlqZWpDRDl1WVNvbVpwYTViVEd4MGh3LVE2S3pLNlpLM3pvUlpQbTl3Z3NEVWMzRHY4YWRlcmpyZlBOcldSN0puRXFfaDlzLXBMeWZtS2tLUUhZVlcyeDVxVzdrVy1nVENCOXo4NHc4di1YbjBfd2pTSW5lZTBr0gGLAUFVX3lxTE1CeE5HS1FCZlFMMEFiQ0JwTGpnZ3EtZmRUeVZEekhYTmJ6c0tJWGMtVUtTX1pkLVQ5a0hRNm03QWVYUW9nc0toS0MxN1E2SWhnN2xINDFITWxFN1hGTVR0ZE1zYTNQSUY2bWlCaHV6d0hMQTlvSVUtcTNnaW9mMmpzYm95UGt2UURIUzg?oc=5",
+"title": "UIF congela 1,800 mdp en NL... y Samuel ve “envidia cabrona”",
+"desc": "",
+"src": "MILENIO",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-19T11:51:00+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -647,6 +816,19 @@
 "x": "CJNG",
 "pub": "2026-12-17T14:56:09+00:00",
 "seen": "2026-12-19T12:52:36.651102+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc1hicU95czdGMGNSVE1UeWZUWFM5MDZRQS1qRXlOZ3lQdEZ5NVhyVnlHcVRlRll4OEV6d0xBdWdQRlE5T3pHdHEwNnJwdVBpVFZlc19zM3pWSkxwVDU2Y1E4Q0tVUjBNaUhWaFpqT1dZVW56T0xVRFkwdEdkaEpJSDkwckRzTVh4cmNSbEZQczZzeW1xOTlGcg?oc=5",
+"title": "Confirmaron muerte de Olín, estudiante de la UNAM desaparecido",
+"desc": "",
+"src": "Tiempo La Noticia Digital",
+"lane": "local",
+"st": "reported",
+"qs": "CDMX",
+"x": "",
+"pub": "2026-12-19T14:23:46+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -737,6 +919,19 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRm41eHJ2bUN3ZnZ4emFWbnBxYzdoMWVQWVpTaHdCLVFXUXRabmFPWEJyZ1FqUHVsQlFQV0lzRVBNTzJMV0x1cHB1M0c1dzB4Z1V6c01XTHNoWG1aMXdZTlRaa2daS1VRWTQ5NUVEdnhVcGZkUnJ6WkpQOGFBM0dmQXRMOXk4UmJlY3pjNmJkTWxSaG9MWjdsQU1KTlpFUFczRmhF?oc=5",
+"title": "Separan de su cargo a administrativo de la DSPM de Ensenada tras ser detenido",
+"desc": "",
+"src": "Síntesis Tv",
+"lane": "local",
+"st": "charged",
+"qs": "BC",
+"x": "",
+"pub": "2026-12-13T20:28:15+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHh5UFFUTU5Ra09WUnVIcVlfRHdjai1aSW9kSWN5ai1vbnpUS0pTZENsb1N3Nlo5TURuU0JRakktU0FFQWxkWFJqRlVtQ3dCR0RwaEdxLTJKTjVRX29FVlhBLThoV09oMkhobjU2NjNCRWZMMGQ5c24ySUJnX0R3ZDhjMjJYYkpGcDM0TmVVcGVxVTdiNkNoQ19jMzdPNC1QbVow0gGoAUFVX3lxTE5iTm5BSXZzYlJ2S3N4RGE2WWtFWG9fUlZqNXQ4dUE2NTByWlZqeGdNdlFYaU9KQXZMZ0o4ejNDLWNnOUlNUlBrM3NaQzhBSmQzRnhpbGF4aEViLUU4SE5pRWlNUzdJOFBnRS1rMUlOeEZGZENRczRoeWt0NkdGZmdzSXpmNlVVdTJkQnlMOWktYlh6RV9GajZjcnBwQmxncFVPYTU0M25nWg?oc=5",
 "title": "Pemex localiza toma clandestina en ducto de Frontera",
 "desc": "",
@@ -746,6 +941,18 @@
 "x": "",
 "pub": "2026-12-19T02:27:00+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdks1d0YwcmRDQ1ZXZ2NSaHhPMkVQelpxeXhnSjlvQ2drbU9CMWotMEQ1VWNKRzJra2dseVRhdUcyT05oRDJVT01ydm02TEZTR1drVUlZNFFCdkZOVFlnUm14eUM3anhNNXlMNmZwVEhCaEdZVmFvQUhSVThZZ3A0ZXdpa09JMlU3cVlMYnBiMzNGOGVjeDB5V1ozbkhON19ySFdn?oc=5",
+"title": "[Video] Operativo por el robo de una moto: un detenido, secuestro de autopartes y algo más",
+"desc": "",
+"src": "El Litoral",
+"lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2026-12-19T12:15:22+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -759,6 +966,18 @@
 "x": "",
 "pub": "2026-12-13T17:58:00+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUcyWl9hbEhVbEVHZ2l0by1fRDJaUDVJd0sxM216VFJIWk9KUDRReG5MbERSVkgwRGpzTTZkcTBjVUtSYmJvd19Ra3pyajJIRWhvLWZ3VDc2ZWtuOVBLeUU4RUluZTFaYjhsd2lfODVnbWkzZ1M1dnNHQ2NnelpWWlJ1UUtXTkE1SnRfRWNqVzBxRTRNMkNwZWQ4UjJzblhnaFBVY0F3?oc=5",
+"title": "“Exigimos nuestros derechos como mujeres buscadoras”.",
+"desc": "",
+"src": "Amnesty International",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T14:05:00+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -862,6 +1081,19 @@
 "day": "2026-12-19"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZURVemFSU085Y1RmS2FZNG1keTl4Y3pxNGxNQ2RUbXl0TlctenpvTUlzM1d3SGJad2VESlpZcEpJaWJvb292OXVOLWZuYVdibHExSHB6V2d1OWVDYXdyLWdXaVdFZEs1alZtclV3U05odkVzUlo5YTlpcTl5Tm9VQUhSLWQxM2hXVnQ0MHg1ejY0QlJRcUtLTzJvZFZpdUZYOTlOd1FPeDR0TWlMME9PSUdhTW84Z9IBuwFBVV95cUxQMUo4OEdCaHhuX09vMTNJUGY1ZU9lLVdkUlRyVnZmMzlaOTlYN2pDTWptZWNkRGRXVWRzUy1kOE8zcVliOWZxejMyVEhxM3lvVDRVVUtWQk90S2RZUG5NSVNsMkRtQldxLUUtM2psUU1PLTNwUUMzUkxnX0Jmdk1WczM1N2ZtblhGN1RxcjljekIxX2RLQlhJZzMwaElmNGkzbThsR3NBclhuNEFTcW84VWtKZWx2blVoamFn?oc=5",
+"title": "Detienen a María del Carmen \"N\", alcaldesa de Villa Donato Guerra",
+"desc": "",
+"src": "CódigoQro",
+"lane": "local",
+"st": "charged",
+"qs": "MEX",
+"x": "",
+"pub": "2026-12-18T19:23:00+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQejhHdklCb3F6QWdWN3RKQllvOGZ4dUtoZWViNnQ1cjQwQUJta19uNmt1dVl6ZHI3WUlheFVwZDZ4NzQtLXk0OVVGZExCYlF4bVVMQjBCQUtlN09yMElUUDJNV1dRYVhDQ0F4UEFSQzQ2Qmk5RTY0NzdFUXB1TWRtdlh4SWdSc1U0dGNfYTFJbTFoTFNOZjNuUzVfUzhuQTQ2dk9RbmN3T09NbW9QU1RCcXNsMEFhS0Vs?oc=5",
 "title": "Alejandro Moreno exige investigar a AMLO tras carta de “El Grande”",
 "desc": "",
@@ -897,6 +1129,32 @@
 "x": "",
 "pub": "2026-12-19T06:05:00+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLXBYblh4RnM5SENfLXRUNGlVbDhhWHpjTF9ERGUtRlFNSTlwZ1djOG1QQ25FZkg3dTdHUzFvcXA0c0t3ckgxcW5mMDRLb3REVmc0VEZuN3NKd2F0TnFTZmVSNmo5Vy1uWE1xaUpFejJCTkVuclg2UDBCYVo1bk16Qzg3dXNkNkxCaG5IMUhUTV9YenFlZE9ZR0lxWXNGMmhUcU9nU3VvTVZLQWdwU1BLV2s0MlBzbEJ4SHAwam9TTQ?oc=5",
+"title": "Operación Gusano Blanco en Aguascalientes: detienen a dos integrantes de un cártel de Colima",
+"desc": "",
+"src": "BI Noticias",
+"lane": "local",
+"st": "charged",
+"qs": "AGS",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-19T11:58:00+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMHlzOFFZdWk3UldNa2hHYzlzcFFPRmp6QlBoZUJJdXBUanFJZXA1Zm5pTWVUWm13amtvX2QzVlR4V1llYjFNdkZFMHIzUV9YLTVmOXd6MzdnaXVQcUF6MmRXVHVOQ3RhblBJM0lGaUxqOWpnRGFJWk9lNHBsRjR2UXo4SmRrUUdkdkhvX2JKMC1zOUt5MXRXTlhXOVRiaE83VVY2VUNQaXZrTGMzQndEeVl3dHNKeDBKZ05WZkoxNA?oc=5",
+"title": "Carolina Viggiano exige investigar ataque armado contra casa de alcalde de Tepehuacán",
+"desc": "",
+"src": "Criterio Hidalgo",
+"lane": "local",
+"st": "investigated",
+"qs": "GRO",
+"x": "",
+"pub": "2026-12-19T01:39:47+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
@@ -959,6 +1217,18 @@
 "x": "Familia Michoacana",
 "pub": "2026-12-18T19:52:40+00:00",
 "seen": "2026-12-19T08:46:53.076928+00:00",
+"day": "2026-12-19"
+},
+{
+"link": "https://www.infobae.com/mexico/2026/12/19/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-sabado-19-de-diciembre/",
+"title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy sábado 19 de diciembre",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-19T13:53:40+00:00",
+"seen": "2026-12-19T14:27:15.150561+00:00",
 "day": "2026-12-19"
 },
 {
