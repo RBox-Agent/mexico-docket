@@ -267,7 +267,7 @@ def v3_foot(up):
 FOOT=v3_foot('')
 FILT=r'''<script>(function(){var q=document.getElementById("q");q.addEventListener("input",function(){var x=q.value.toLowerCase().trim();document.querySelectorAll("article.item").forEach(function(a){a.hidden=!a.textContent.toLowerCase().includes(x)})});q.addEventListener("keydown",function(e){if(e.key==="Enter"&&/^(clear|reset|limpiar|reiniciar)$/i.test(q.value.trim())){q.value="";q.dispatchEvent(new Event("input"))}})})();</script>'''
 warn = f'<p class="small">Feeds with no results on this run: {E(", ".join(failed))}</p>' if failed else ''
-boot = f'> opening docket... {len(FEEDS)} sources wired\\\\n> {len(recent)} recent press records\\\\n> temas de notas, no estados judiciales\\\\n> '
+boot = f'> opening docket... {len(FEEDS)} sources wired\\n> {len(recent)} recent press records\\n> temas de notas, no estados judiciales\\n> '
 DATA=json.dumps([public[i['link']] for i in recent],ensure_ascii=False,separators=(',',':')).replace('</','<\\\\/')
 V3_TAG_JSON=json.dumps(V3_TOPICS,ensure_ascii=False,separators=(',',':'))
 V3_JS = r"""var V3T=__V3_TAGS__;
