@@ -28,6 +28,35 @@
 "day": "2026-12-20"
 },
 {
+"link": "held:0f46774b855472ba030cb939",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-16T19:56:00+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "held:37134672196bac2fda66791b",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Journalists & activists attacked",
+"Homicide"
+],
+"pub": "2026-12-18T04:30:01+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
+"day": "2026-12-20"
+},
+{
 "link": "held:4a1c08b172590fd324207a2e",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -38,6 +67,19 @@
 "topics": [],
 "pub": "2026-12-18T19:02:53+00:00",
 "seen": "2026-12-20T08:49:50.810258+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "held:586735c7dd232eff44e38f77",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "state",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-20T14:11:49+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
 "day": "2026-12-20"
 },
 {
@@ -175,6 +217,30 @@
 "x": "",
 "pub": "2026-12-14T12:26:22+00:00",
 "seen": "2026-12-20T08:49:50.810258+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOV3pOblFQWVdqZlNoV3MzaGFWUG5ENTYtT2lWNTUyMXZ0d1Y3Zi1DSl8tMWN6VVJpWWFtYmVfc1VPT0loOTZYZ2w4M1ZJQjVVNGp5Q09MYVRLVkZhMmxZeFFKMWN5N3J1YmZGcS1IQVpaSkFnRUg4S24yWkt1YlJrVjI4VEtFem04b3F0eGw1VWNGZjFjbHRRTVl6LVBNaDlzVFZGRnhpWEtZSjJOUFZxUlJEekpGNWVuR2tESWZibTFQUmNxTmlzcUtoOXFGSGdvUVJybW9zb0VOaDhkazlHS9IB5gFBVV95cUxQQ211SERYNkR3enNpTVloQllKOTh2WEJoTTFnT3o3blJyM3BwNlJDOW1qNk4tbzNod1RIZlhuYVB6cnVkOF9XTUcyNjhfU3YtcXRFTG80OTFpRzVSSnkyTkg0SjUzSlFRU2ppT1BiQ3hpaDBFUHVxVlhQNndldTZGNUV2QnVsVE9CbTN3WmJQdjdXazJwZXdubXNsbnFvMGU4V0JYV3B0SVBsSmN4dTJVTFNfX0RwZzhZaC1lSWJUR3NtTHNCeHhDcEdGRTY0Uk51eWpTME4zMllyVThhLWJLVXZGOWJ2QQ?oc=5",
+"title": "Árbol de la Esperanza en Xalapa, cuelgan esferas con rostros de personas desaparecidas | VIDEOS",
+"desc": "",
+"src": "Imagen del Golfo",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T16:59:38+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVTdfdFA2b0s0aTJBVEpmY053T29jNVRkNkFybHV6V2R2MUxnYXktT0VxU0p2b3N5dFRUZ1VHWlYyS3VjM2pWWDV2bGFiaFNuQTRpZU40MDhIdWxSNm0wNXNvcEhacWstSF9EWEtwcWg3eGpySGVBNm5kNFoyUVFjOERsUmlMand6amY4VUJOLW5mQjJXMGI4NC0tVGE1TWtiRm5uX0VEM0xBRlVrU29OY0k5RmxPaVJHWnBvM3Z5NmYxWHFFWDBwN25JNS1FTG5aVGVxNmtvMEM1RjRiNjV4d9IB5gFBVV95cUxPdHFNSEh2cVpEQ0ppOXRYZ2wyXzVuaTVZTnJuMEJRUE9jY1BwWDFMTkFlZVFnbWRkVnNKSkxFODBYS1RUTlBTV2xuUFlPWTFrVkVJSmcyZ1VraDNIOERPSGx3ZFJpdmRwQjFvRE04R2tHQUdsNzVvaW44d1l5WkZHUFdwRnhsc2VnUFNQVjFmSnVIVHJncTZrdzlFR0QxQmprMzVoUV9hWExyOG5zalVQRXcwbGZ5MGk2Ri1KR25sMS1Dd0FkQkdVdDNmX3B3alNfUjJ1TDlOUnkybnUxZmRBMXpVdjUxZw?oc=5",
+"title": "Terror en México: hallan 16 cuerpos en descomposición en un nuevo descubrimiento de fosas clandestinas",
+"desc": "",
+"src": "Diario Las Américas",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-19T19:32:00+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
 "day": "2026-12-20"
 },
 {
@@ -414,6 +480,19 @@
 "day": "2026-12-20"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY3dWQlJRTG1jYkdsT0hubEhjT3BfR1NXdEVqbDdoNkxKTlRtRFVBWW9Wd2VEa3hZcC1jNFhCU1g1WjJQREZjWURVQmZZZHd6NV91NjNaaHJCQU5GclIxVTgtcFRhRU15WFczY05ta2hqUmktTkV6N3NkTlMtLTZPb1F4ZnJiNEdLbzg1Vlp6TEllRGN5X2ttR3BB?oc=5",
+"title": "Condena de cuatro años por extorsión en el Teúl",
+"desc": "",
+"src": "Express Zacatecas",
+"lane": "local",
+"st": "convicted",
+"qs": "ZAC",
+"x": "",
+"pub": "2026-12-17T21:47:48+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
+"day": "2026-12-20"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1dEOElVUjZreUhyQS1IejZuaXY1WU1xc21oUjhBSzFlNWFzeHBRU1hOSTRwZXdWa2JFZXdEWlVvVjc4bkw0ZmFDX0pILW1PY3BhS0RnSTRtRFM1Z3c1REVSOUhMbjJRX1BYc0c5RWJ6SXdfSEdpT2pfVll4V2ZRYl94TGhwRmRaSE1sYzhWamYxeDdXZWVrMmRUc9IBmwFBVV95cUxNYWVfV1JBYjNRQVNlY3BUM2RQcTBaTnlJWS1EblVNaUJxYUZXb3RlalJzanc1NUVNb2V1TjE2UzVIUDQ3T2JYLWlKbWFvLVBfVEUzclhNVWF3LS05MXA2MFhMQ0I1czdBY0tDVDJRZkhhZGhxQ0ZWSmw5TFYwVzBQSnYwcER2S1FqUXdSS2dkNkE3S0pfelpEbXQ4Zw?oc=5",
 "title": "Madres buscadoras de Chiapas marchan por más de mil 300 desaparecidos",
 "desc": "",
@@ -448,6 +527,19 @@
 "x": "",
 "pub": "2026-12-20T07:03:56+00:00",
 "seen": "2026-12-20T08:49:50.810258+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYVFwbUl2UndFUHQta1R2TXJjR01SQ1ZyWlBwM1RyU1FKbnN0OUJtZGFlV01kR1Zkem1FTXUtdDlheVJNQ0ZfS2tyWmd2WW1Hd3lSWkkyWFotUFY3U3d4azZIU1JjMTZBUmJYNmpic1FNS3MwdGk3WXI3RXBoWkIzTUU0MDU2ZFVoYnNHelJJSnd3bHUtYWFLdEdMdHZ0QQ?oc=5",
+"title": "El narco ofrece empleo vía internet, escribe Raúl Rodríguez Cortés",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "reported",
+"qs": "MEX",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-20T13:51:57+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
 "day": "2026-12-20"
 },
 {
@@ -595,6 +687,18 @@
 "x": "",
 "pub": "2026-12-20T03:06:00+00:00",
 "seen": "2026-12-20T08:49:50.810258+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "https://www.infobae.com/mexico/2026/12/20/el-abrazo-zapatista-a-las-familias-buscadoras-ya-es-un-acto-politico-activista-europeo-acompana-a-las-familias-buscadoras-en-mexico/",
+"title": "\"El abrazo zapatista a las familias buscadoras ya es un acto político\": activista europeo acompaña a las familias buscadoras en México",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-12-20T13:34:49+00:00",
+"seen": "2026-12-20T14:23:54.330525+00:00",
 "day": "2026-12-20"
 },
 {
