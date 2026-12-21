@@ -112,6 +112,19 @@
 "day": "2026-12-20"
 },
 {
+"link": "held:2f179b7185de872b30daf481",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-19T21:07:12+00:00",
+"seen": "2026-12-21T05:04:36.633090+00:00",
+"day": "2026-12-20"
+},
+{
 "link": "held:33ca652ad4652ea7d2daeb65",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -656,6 +669,21 @@
 "day": "2026-12-20"
 },
 {
+"link": "held:9e30131859d257c7a1682adb",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Military & police abuse"
+],
+"pub": "2026-12-19T20:26:00+00:00",
+"seen": "2026-12-21T05:04:36.633090+00:00",
+"day": "2026-12-20"
+},
+{
 "link": "held:a058e54df2358923c91057aa",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -1090,6 +1118,19 @@
 "x": "",
 "pub": "2026-12-21T03:56:15+00:00",
 "seen": "2026-12-21T04:33:31.581716+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNbC00UkVtRW9XZTFPejJJQm9kaHA3RG1WUXczeVRtbXdHYTk1TWxuRXRhVWdRXzVackJZSkFfZ0ZybFhBaVdsdnBXT2tZdTlmTE9PNXBhSERBNjlZWHc0dUZWSXIyVlR4X3FweFdFc2tlWExzbVk1bGtRY3BhbVdqYVRxam41aF9abkxxSnl0cnNueTJYNmdrb1BVN0k2aEpUV2pYMUdMbExfaVJfWlZLaHhzWURPblFqTGJLREZodHFMSEdXV21aNDYtc3FhTWZ1?oc=5",
+"title": "Cefereso de Chiapas reporta «suicidio» de interno que denunció tortura",
+"desc": "",
+"src": "Los Ángeles Press",
+"lane": "local",
+"st": "reported",
+"qs": "CHP",
+"x": "",
+"pub": "2026-12-20T09:13:32+00:00",
+"seen": "2026-12-21T05:04:36.633090+00:00",
 "day": "2026-12-20"
 },
 {
@@ -1811,6 +1852,18 @@
 "x": "",
 "pub": "2026-12-20T11:17:18+00:00",
 "seen": "2026-12-20T12:56:01.042048+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSVdGbzNZdjJ2X0pEOUxPX2lHeWVmZVZNVXRVdXVxXzluM3luX2k3aTFuUDAxZjRBeTR2ZE9MVnJVY0NSdHFTa0E2NThUUDN5YnlMY0RBQko3cWNCVHozOV85aTRELW10a1d0QXBHSjVoaXBhd0ZmQXhfdDhIWVhFXw?oc=5",
+"title": "EZLN y madres buscadoras marchan en Puebla; exigen verdad, justicia y localización de desaparecidos",
+"desc": "",
+"src": "UnoTV",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-21T03:44:00+00:00",
+"seen": "2026-12-21T05:04:36.633090+00:00",
 "day": "2026-12-20"
 },
 {
@@ -3008,6 +3061,18 @@
 "day": "2026-12-20"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUUzU3RiREZIb25xSXNFYTJKZGxwc0I3QVJEWUh1UDJ6d3BReEx6MnRYYjItbUZjYlBvVmY2UUYzV241SC1YTjBCNVRxTkx4d05wTGxZemxodzlhVXpaZnhiSms1NXhYLTZ2TkFGcGRhV1NVcW95eWVhUGlUQ1J0MnFDYW9MM3JycXFYekc5Y0FpVXBSYVJuSHFyMXp3bEFwdVRVRHpjX1RwRjd1OWp1TjNZWWVaOXdj?oc=5",
+"title": "Cae otra alcaldesa de Morena tras denuncia de ASF por peculado; ahora de Donato Guerra",
+"desc": "",
+"src": "Periódico AM",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-12-18T19:12:02+00:00",
+"seen": "2026-12-21T05:04:36.633090+00:00",
+"day": "2026-12-20"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUU9OcEhMX0VaejdoVTQxSjQwQ1BFRU55N3JZWG1XSHBBeno5ZUtPY1Y2Nkstcldva0NZYVhjV0N0cXZhN3Fkczlod3RQa2xxQ3VnSE9aajRobWN1c1d6c2dEQXYyc3NrdFgxUjRhVFd1bm1od2hEdklwWDBDRnBNdTFTNVFQMnM5UEktcWRqd1hvODN3LXo0Z2xDU3BWZ1pzMVB3aEpBckdfMFN4RkhRMFB1NjBxOTFy?oc=5",
 "title": "Detienen a \"Rodolfito\", operador financiero de \"Los Aquiles\", afín al Cártel del Pacífico",
 "desc": "",
@@ -3805,6 +3870,18 @@
 "x": "",
 "pub": "2026-12-20T10:18:58+00:00",
 "seen": "2026-12-20T12:56:01.042048+00:00",
+"day": "2026-12-20"
+},
+{
+"link": "https://www.reforma.com/dice-roemer-que-enfrentara-la-justicia-pero-no-en-mexico/ar3336609",
+"title": "Dice Roemer que enfrentará la justicia... pero no en México",
+"desc": "",
+"src": "Reforma",
+"lane": "fed",
+"st": "charged",
+"x": "",
+"pub": "2026-12-21T04:42:51+00:00",
+"seen": "2026-12-21T05:04:36.633090+00:00",
 "day": "2026-12-20"
 },
 {
