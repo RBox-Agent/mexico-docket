@@ -86,6 +86,19 @@
 "day": "2026-12-26"
 },
 {
+"link": "held:7f9f9bc758fec57ec4c734f2",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-26T14:26:00+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "held:961947b4ff393c9cb5947fc6",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -143,6 +156,19 @@
 ],
 "pub": "2026-12-23T15:15:08+00:00",
 "seen": "2026-12-26T08:49:45.079120+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "held:aa99b7e1c4bb14a207a6af33",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-26T14:07:04+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
 "day": "2026-12-26"
 },
 {
@@ -215,6 +241,21 @@
 "day": "2026-12-26"
 },
 {
+"link": "held:bb304f519468094e20551cc1",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2026-12-23T22:44:16+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "held:d12e0611b8fbb5a931a0d9be",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -270,6 +311,21 @@
 ],
 "pub": "2026-12-24T08:00:36+00:00",
 "seen": "2026-12-26T08:49:45.079120+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "held:d66b2dcfe19b9fe7760ceba9",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas"
+],
+"pub": "2026-12-26T14:08:02+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
 "day": "2026-12-26"
 },
 {
@@ -335,6 +391,18 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbHFGa0pQdFEySlpfTTRzMjE0ZDVSbV9aYnYwbjl1MmExUkJhNVBpb2MydnBfQjlsZUc5bGVrRFN2YWo1MGxOSXNkU0xMSkFMVkV5V2JmanQtMWlvZVBmalF1MUd0OFlWblhyaGpSUkozOFNHNjk5bklYa1F6RTJRWVpmX3F4YW81a1ltM2d5c0ZyeVAxTDRDQVFVRzVhQ3lQQ1dIRm9hZ0VzaXcyOXJlZWJOc2lMUHRnYUdwdDJocTI2WnFtWkRpQy1RVFFUbm5maWxIM9IB4wFBVV95cUxNaVhEaUIySzMzOWdycTNVZUNYVEN4UEVTUzM4Tkh5TV9DTExoT2Z3MVlmTGk0X0RzRE9iTk0wN2dpbjVIWEEya19xM282dENTb01kLVZCRktnODhWWm1mTkdTT2U1VnEwMVdyNUJseENZeU9CY3oxV2ZxRTdwQkJZVjc1NVByMk9PbHhvTjhDWXhUdGZZUFZmN25zWEFKdktnVHk1cDlGNndfWC1ZS2wyUlIyZ3FPRWRNM3YxVW9md3QyNUhiREtnWDl5aExRQmdlR3lQcUltNTNaQkNkbDV4czdQbw?oc=5",
+"title": "Detuvieron al jefe de Los Menores, la banda narco que desplazó a Los Monos",
+"desc": "",
+"src": "Primera Página",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-20T00:00:00+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOE1fWVNLODN5ZnplY2xvRmEtX2NPNXdkU21yb3lXR2VYZWpwQllSYk8yaWRQdXAxOU1NQWpIcTdUR1Z5Z2FlQ0NFb3MwQW5vWjUwWUlGcUVTQzZrOE95U3FPUFdkMVlNR2pFRWVKUXV1ZUhvT0xUMkpsZUdiajM5VlFWZElOZXBJYWlMTTZzQi1yUGRCcjcyLUY5dWZDUDRiQ2hQLVdKQ3gtMHpCdHplMW1HZjFiNVlrd0xBSGJJVm5TYVZlTHFiR2pXcklaZ3pUNWZCMWUwaEfSAfMBQVVfeXFMTW9IZE9zMFFRNTZhQnh4aGUwOU15SjhnaGh5NEU0dThSYVRnN3FIc2ZmbmpSRTBLRU5odlJLSGIzVllPYXdaWm9EdW5FRy1oSk1OdzZFSmdDVFZURHc0aW0tcnN2YzdrbGl0WUFsQW9pSnNwTEQtdUJuWGczeHVQeW9Zand2djB5VEFEX2FhYnoxdFJYU1ZSZVNhcUc5d1lnT0owWnJXVjE3LThVLUxabkFEM0w3cnk1Umtoc0xXV2VKNlNfVlVId1BIbmU5SWUtdlBuMVhXQzNuWTg1b3FocXNUTHl0Q3pNaFZGM3VvRWczSFV3?oc=5",
 "title": "Centroamérica y el Caribe: puertos, cocaína y lavado de dinero de las mafias italianas",
 "desc": "",
@@ -344,6 +412,18 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-20T00:53:00+00:00",
 "seen": "2026-12-26T08:49:45.079120+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQeDZVYnNGcGh4US1OeGt2ZFdJRU00am8yaW5YRW5LemJGSWk5V2pUekc0MFdyNHBXWGZ6QTNzTUxETmZXSzdGRGdCRnltMXA4cnIyTVRkeFlOTkx5bUZQWFd5b3dvMFQxa1VpdFI3SXBRTG1YTHN6RHNRdXdrQzRLX0xoUEoyOVkwU2ZXOHJ0WGtkQTBsd1BDQUNYd3ZFMER3NlN6ZmMwczZiTTZUNHktU2FEam05NWV2WnloTWdWUEVpNkFIVGdmWTBzYnZiRzl2UHpWUkFrV0w?oc=5",
+"title": "De la alegría a la silla vacía: así pasan la Navidad las familias de desaparecidos La Laguna",
+"desc": "",
+"src": "El Sol de México",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-24T17:51:26+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
 "day": "2026-12-26"
 },
 {
@@ -459,6 +539,30 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPS2VmekhWei0xd2ZpTEZOMjV2ZWNpU2JSVUZ2UlFzbGRSeUp6Vm02X1V5XzkxTnZwZTBRY0RoZXhDM1U1LWdHcHlaQ2U5aFdwenJLX0FObmNGeUNEZTd2VzdsUGZ2dndMcDk5eENxbjgwcFFiOGVKVm9mMm82SFVlUUFLSkJDTGM3S2lGd0c0azk5UVl4bzVWanU3empyQVpKTU52OFQ5UUlIS0pRdXpPdTBxUVNjQ2tza3ZDQWZ4cFBqZUR5UENxcG9iUW1Ld1VQVnBlTEhaVUVRTlpaQTNXeVplcURyVkpLdlU5QnBiSlY?oc=5",
+"title": "Detenido un conductor de un furgón que transportaba 117 garrafas con 3.000 litros de gasolina destinadas al narcotráfico",
+"desc": "",
+"src": "1 Minuto Huelva",
+"lane": "org",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-21T08:43:29+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQSURUOFBpR0dNT193Rnh4MW1DcnlRWl9kZUx3elpCMnNuYXRrQ2dlTnZfUE5DUm56b21CMmRwckgzTzFITFhUWkFMZkFvc20xblp6TnVYVHdtTTRLaE5ONlUyYVdrSjYwdmJBVWFQcXJMMW1UejhYZjhGM2w2bGxPOGFaSVRxYlV3WW9QRXBnRlJMV2RpNzlkeEtLSi1KNFJuczhqZjZ0dThzMW03cm5TNjRUbXhZdVZHS1JMS2o4ZXZ6VFhMSjJCc0cwV2hBZkNjQmVDR0pCeG9tVG83YVFUZHFEVDB0c0FHYkRXWWFzOWjSAfYBQVVfeXFMTzh2TTdxbVUwaFBld0Z0Y3gwNWZ6eUhZQzNMYzFVOHlZY09uZFptOEs3a0diUFlSN1RnNzU3eWI2ZDZvbVY4X0prRG1adVRQLW94YWMyQUpaanNtMktCUHE0Y0pXalFvTkRpSjRTR1FyWERadVREYnNLcFFTaV9hNkJNQy1mRTRpWEhpSkpHNXNuZjQtall0eXgzYU4tOWF5SjBJUF82a3RReTRhM1VTLWhXSDVNbUZ5RG1Hcmx1OEo1Vmx3R0JpVjBXYUtVWnRUcWpuWlplWnlqa1k5SDZLZ0xFcFA0d0NnWWdRcGxHWnFqZ0NHcW5R?oc=5",
+"title": "La Universidad de Sevilla alerta sobre un nuevo fraude con correos de tasas pendientes",
+"desc": "",
+"src": "Diario en Positivo",
+"lane": "board",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-26T12:22:39+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQNVktTDFySkVQU3c1MlM1RVhfYTJ6SVVMbW5hWTJ0eTdISjlsSnJndTdkWWtzckpLaU5JUm8xUm1YU0JMaXd3UVB0eUZ0NjRLMHd5bDdzQXRfaG9JNXZVQXFxLTAtUjRCdDFlWWd3VXNWWjNfTk9QeFdWLV8tcFdUQXM4T0RMZUg1Zk5PdlZaOUJ5SktMWXNjTlA0NzBNaHhYdnpzc3UtR1h5RHhGUC1IMDJhQkpLMGRWeFZwc0t6NFc1MVZsNTdjS3luQ000eWI0dnlGTGF2Y1d2Ym80RV9FcGxhNldyWUY3MnRPUmhNRnVuQlnSAY8CQVVfeXFMTW0yNU9GQzk3R0VMMzdaZ2FaZkdvZE9wa25BMlo5UG1oNENNV2JadXBhVVJRNEMwdUZORHNmTUNEWFBKSUljd192WTEtZGMxRS1XdGQ5TGt2aHJsTUJ2SDhfRzRzQVM5Q3E5X2dMcGJ0c0k2Q0pFVTA1WldIOGFCRlpvRHVTellYU1JoV3JBbTdwN3pVQjgtMVVDaGI5R1U1cUhWOU1XWGZ5US1JeW1sanpwR2FCWG5zM3VNR181dVNSVnF6YmtXU0NfdDQ4aVl4QTlHS2Zvb29WNUtmNWFOUlRsVHN1QTVBN0tGWENsMUxjaXFwcFBSY3JCT0pESTY5ZHJueklXdjUwMldmVnctOA?oc=5",
 "title": "Alternativa Enxebre pide la renuncia del alcalde de Fisterra y del arquitecto interino",
 "desc": "",
@@ -521,6 +625,19 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qMkV5LXZMbU9WRF9XXzdjTHoxN2tseFpNVkZ1MkhqMUpxcHptZlNmMjZiUGtJZ0cxY0ZzbHM2Q3FTZ1Y4aFEtM0dhN0pjaHg5MkFSOG9kSUZ1MktSNkh1REE1M2RHdmE5Rmdwdk90UGx0NWJmcGZpVVVOR0xDWVk?oc=5",
+"title": "Detienen a menor por lesionar a policía",
+"desc": "",
+"src": "Noticieros GREM",
+"lane": "local",
+"st": "charged",
+"qs": "DGO",
+"x": "",
+"pub": "2026-12-24T19:32:33+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsdFJGTHBZU2pWVlJPbmFJOVM0dVNfNU1CQ216cEhLZ1ozMDlLM2pGbV91UjZzOUY0YzJZRk85enpxd1pITnFKNGVBcnFRSHVwYlZhendZNDVTRHRHZ0FwclVQekc3UWpOanpoRm1RNUVfN09LVTkzUWx2MEVhQQ?oc=5",
 "title": "Detienen a hombre por presunto narcomenudeo en la Huasteca",
 "desc": "",
@@ -547,6 +664,18 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPS01MTVZTRkh5LWlMcGtDd29LNlYzMEJJNU5KUm1wNHc5VGVld0plYnh4ZURyQkFrZzdrcldRQzJ3cDFjdWhSSmFIdExVaWxFdHNxa2ZmdHFmSDlXazJueVdMcFZSbTVuRTRwZmlHU2JNYmhNLWVmeWRKa2RReElKU2dkRncwQQ?oc=5",
+"title": "Vinculan por tercera vez a proceso a Michelle \"N\", ahora por lavado de dinero -",
+"desc": "",
+"src": "AD Noticias",
+"lane": "fed",
+"st": "alleged",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-24T23:54:05+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSU9HbXVGR00tUjdEaDJVMTY4MllTbGtqSmNVdEtHMklxbmZMOGFsczRTUm5QY1MtekxrM2FrWG9kM0FaUDRCQlExTVVxY0taYnRkb3IwbDJBbVhfUzdEYjV0cjAtVWlwREVYSVlaQldQRGZGRzZlOGFUR0Nfd2xldi1fLVlFX09VV1HSAZcBQVVfeXFMTUZycWJpeFFPN2ZRZVhaWUVMVmZDTjZQalBUWm1tLTFrbjVwb3lQWnZ2UlhabUNGTjAtcVFDalR2RDlXUTRnSUc3VTEzTnBRM0FycjZpRGxoTlVvbEdNbTFwcEMzQm1kRlhCLWRHbWhub2lKcEEzQXBDRFVNNTVOWnBhbWV3SmFQdGpFQjR2X2M2Z2h2QVJzQQ?oc=5",
 "title": "Cinco gobernadores cierran 2026 bajo investigación y tensionan el mapa rumbo a 2027",
 "desc": "",
@@ -557,6 +686,19 @@
 "x": "",
 "pub": "2026-12-23T21:01:00+00:00",
 "seen": "2026-12-26T08:49:45.079120+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUDAtc3NiaTNwMzV4eE9qT1YyZ01BSTVuZDhyRFVPOHVHZ1FPZFJ4OTBSZVdSZ3lmMGlBZjFEZ1M5aGFRUFhIWjRUOGN2dWxibHczbVRxVWdWUXpxVWU2ekozY3AzTWVSYW1XQ3Z1T1pDSGN2UnFsVS1wV1FvYTRnTmswelJTS0I2SUlCeC1CRQ?oc=5",
+"title": "Seis hombres hallados torturados en Guerrero",
+"desc": "",
+"src": "todotexcoco.com",
+"lane": "local",
+"st": "reported",
+"qs": "ZAC",
+"x": "",
+"pub": "2026-12-23T02:32:27+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
 "day": "2026-12-26"
 },
 {
@@ -658,6 +800,31 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbXRta0xCcS1KZmM4dFhvemZMcDdZZHBYOVpsSEduRUhaTHBoNUpXejQ2SGI5MkxiVXYwekNwc195dmdLM2RXQi1lLTkxY0pPTi1MQlN6dzZNdzZXRXZWVkJrelRDdy1pdndmMHVqcG5YUGJqaFBlR2NOWHZaSExGUDUySmNpX0FBVjdCeC0wZE9RYmpzMmw5bjdSUWhWZHEtWjJBTFg0LWs?oc=5",
+"title": "Localizan sin vida a medios hermanos desaparecidos en la zona serrana de Sanalona",
+"desc": "",
+"src": "Cafe Negro Portal",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-26T03:04:36+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWFwUmE3TWpUOGhoZ2dMakh2WHlzbVppWEM1V1V4TmhfLTFUT2NOdXdGazBKSkxuV1hENVFJZl9tUlAxekV6NXh0Y3F5blpNaVV5MFlmS3A0NVpFVzNFZGVfcVBHUXRGT3VSaFlSbHVFYWxKcGZtUmxjdGpSMGxtNnFoQ1laZGJiM3RqYkM5dEJtR0cwYzk4ME1sY3JlMHhDWC1FX2kzVXdwUDFvSy1F?oc=5",
+"title": "Localizan con vida en Xalisco a menor desaparecida desde el 17 de diciembre",
+"desc": "",
+"src": "El Sol de Nayarit",
+"lane": "local",
+"st": "reported",
+"qs": "NAY",
+"x": "",
+"pub": "2026-12-24T14:11:17+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGtHMF9JSmp5OHFPYnRQMmdVQUVKYmRadnFQN2Fxc05LdDVTM3dCbWtjNTJBc0pzQ1htUEFidlY2Ulg5SzRhZ08zbFdjTVhKQkdpNGF2UzdIaFJCZ3lrNy1kT25JaGdmRGJDOS1RaUJ6anZxRW1RRHpsSTgwV1dDeWxacXVLU2N4VmgxcGJVeVlDelM5NUxGMVpIQXhweV92dlh1U0wtY2F4SmJkUDhJ?oc=5",
 "title": "Policía Cibernética alerta sobre fraudes durante la temporada de aguinaldos",
 "desc": "",
@@ -680,6 +847,31 @@
 "x": "",
 "pub": "2026-12-21T15:38:05+00:00",
 "seen": "2026-12-26T08:49:45.079120+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR3g1UVY0TTFjSmh6aVB3NVh3dGxjV0RkMTVSZjJyMmxXYnRkeFBmbXVhVVB6Nnc5UXd2NnN5X2piVkhPWkFXVmxlNG1aNzQ0VWc4dFFSU3FDaF9yRUc2YnZlMTM3R0JjVEtKZnA3OFJ3dE1oRHNsbkxCOUUyOFEzYW1LVFE3S0Mxd0VaYVhjb3pOMGdraTd5bkR0SFdPMmRPemdTRG1PNkFxZDAxVHR6WUFB?oc=5",
+"title": "LLEVA FGR A PROCESO A TRES PERSONAS POR LA COMISIÓN DE DELITOS FEDERALES",
+"desc": "",
+"src": "Nayarit Noticias",
+"lane": "fed",
+"st": "reported",
+"qs": "NAY",
+"x": "",
+"pub": "2026-12-22T23:29:52+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2xWVk9fNUdnNnk1QnJsWklORWR2bVN2VnowVm1laDFIUGd0bFB2amxmX21NOG14SDFzSW93NFI5b0tNdnJ1VHJFYXkyUy1qSUZiUHlyZm96VWRETVZ3RTJ1LVllYi1DSnB1VVZaaE1Bck1ibXhUNy1heFJXcXcybUZ0ZGZ6S2hNNkFFamlwZkJaMjRjbHBBc2lXNU1KVjNXY1U0Q0ZGUzB2YkRTRTd0Y0NWOA?oc=5",
+"title": "Emiten alerta de búsqueda por dos jóvenes desaparecidos en Sinaloa",
+"desc": "",
+"src": "Mercurio Sinaloa",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-26T03:15:15+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
 "day": "2026-12-26"
 },
 {
@@ -794,6 +986,30 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRW9ROFEwMEwzSWhER24zR0lMMzR4bnVoUVBGS2s2X3BJaktxSnlBR1pSRXpyTjFrQTZhUHJqZzJwX1NiM2ZVSEk3bG0yVFNGdzVWaUlGTDZ5VTRvSmV1Y0oxTC1YQW5BNExBN0lTU0VSWFY3WnlVdFJsYVo5MFRwNlU4X2tmaFdrS1ZaZ3dya0pvdGw2ZC1WSzZNZnBvMUJTekFiWm04N3pRR0llY3JadHlfZjY3cWJjSDdVbkJHeFdsUzhqbUpTeNIByAFBVV95cUxPdHFoNk45LXYzd0FNOEtLZDV3dkNZSDNHVkM1RV9QYlJFcjI4WHRLdlF1ZDkxdFkxd05vUEhqYWQyRWdYdTFSQ1dOTVdHNTVDRWRmYnU0X3I3QVV5QXpQRGpYX2s5RG40T1lqMkZRemFTMXBfcnk1eE10S1Eyd1FPMFY3b3RTUkhObXZVbHdEeTl1S0FVOTB6b1kzRS1zSlVoZEtzay0xb3hmQWRZUkpJaEtyRGp0VFlSRXVJc0NJdlVZX09rUUttYg?oc=5",
+"title": "Fiscalía pide cárcel para el alcalde de Sincelejo, Yahir Acuña, por caso de corrupción",
+"desc": "",
+"src": "Noticias RCN",
+"lane": "local",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-23T19:04:16+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOYlVIc2ttWjhTRGdZLUFubEh1WHdkelNOYXhNaEVqck5abWRwS3FFTTYwYnZpbWx0Y3Y0UTh2MUE2Sk9ZQmFkNml0SDdIUGQwSnVBaF9xR04tZ3BMTHpWNVNDeVFaTG10Nmt2amppVWE1TElHTS16YXhCM2RwbS1LNlcxYlVsTGR5bnBPWE5vWUF2UmxUNllnN3hPTmluU1JIWUk5cmpwRExDQnNNU21Ndm13QU5MU014VXdOOUJuYjhxV1FJZ0hOcw?oc=5",
+"title": "Nochebuena sin tregua, ataques armados, homicidios y restos humanos en dos municipios, en Sinaloa….",
+"desc": "",
+"src": "Unomásuno",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-25T18:08:04+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRWZEb1pkTE0tV1dVLVRfbHdhbFZNQk5mUVlWdC1RbE1EbFdqN1ZPclk3N2ctQ1Bsbnh3Qm1BOVBYRzdPZG13VmIwamtJaUZZOGQ1Z0lQT2xQX3luMF9YQjVDWTFFOWh6dmotdDhocDNiXzBKMHY5YjBfUkllcUhLdUJiUkh1YTR2RERuVE50VEFWOGhDQ25iU0x0dXdvc1hpLVV4ZWpmRjkzei12MUN4RUsyWWNROE9JZExmbjQzbzdVTmNQWVRsNNIB3AFBVV95cUxPS1h0U0ZmUHl3R2hwNE5KUGxmUW5vVlptMGZOUUc4ekJmb0hReEEzWnFObDl0MUhTWnc4T3paUm9SQmh1dnpMRWdNRUJMRWZEUFVQa21ibjM4bGZTdnc5WW51bXNFQ0FLRXpYU1dPT3FCaGRqeC01R3RtRjRqdnd1X1RhR1FWampvLWpiX2pwaVlGYWJOTEJkdXFweFZRb1lrNWNLQkRWaW9qQUJ0WVJzbUR5NGlnekNwb1RDN2haWFI1cjEyREtheTRjbGFya1JKM2V1VVFDckJPenRh?oc=5",
 "title": "Dos años sin sus voces: hablan las familias de los 83 migrantes desaparecidos en Chiapas",
 "desc": "",
@@ -818,6 +1034,18 @@
 "day": "2026-12-26"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUGk4S195NVlPY0Z6WG5XajV4TFZ1NGtYTUFRbHJJOUhkSEVfNXhDbHprRkFaV3Fvb3J0UEtWc3hQcHhOcl9wWjlkMnkxR01qeEdPSm9ublZLWnZqcDVIMGJYSnRncG5vWVhtNUczM0JFcFJPRTZDV0hIODVRQmFjNHZIbXZYTjNtNXk1NFhINFVoazZUUlFnbHdJSlVYMGI5VXFmZkgtUUxFb2N4RGotMzZ4UXBYLVhialFBYXV5bkVNSkxpaVRhc0Rn?oc=5",
+"title": "Universidad de Arquitectura de Ciudad Ho Chi Minh: Vinculando la investigación y la innovación con el desarrollo urbano sostenible.",
+"desc": "",
+"src": "Vietnam.vn",
+"lane": "board",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-26T13:19:58+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUWlMRF9WNWFUTzE1Y1dhTmkyV0JEMldsRFFBR1REanhuNWtic2NFbjBoZDc1SXNrTXRhRmhOUkNuY01zTHAxYTRJQ0U0SVk0S2oyZXBCU1JKYm5SQnJ2UlRWaG96TGc0bXc2SnJlU19LclZ5OFRJcVdGUExkX1ZOZ0JqZ3VCN0R1Q0tXTkVtTGZXVFR0bjRHMmw0TU9ienBWZHRId3R0SW1IQ3J2cW1sWFpFQlR6WWYzaWlBSmw3Umw1V1BFWUotaFR3?oc=5",
 "title": "Buscadoras por la Paz mantendrán guardias 24/7 durante las fiestas decembrinas - El Sol de Hermosillo",
 "desc": "",
@@ -827,6 +1055,19 @@
 "x": "",
 "pub": "2026-12-25T05:54:51+00:00",
 "seen": "2026-12-26T12:54:19.863635+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdlVlQ3pGa1JDWjlIcnZUZkZyaG9ZMi1RQW0wRmlqX1pOSUtneXdGMGY4MTdGRVVlZE1PNE5FNWxVM21vOWZzaGxGVDVVaVRobG5qQUtoZWtjNGg1SXhqeXhxQ2xkd19tX295NUItN1lNb1lTT1ZZc0JaTERNWndjS1dRVDhOODNhaWVfaVNTSnVIYk1LbDRTQ2VSYjZveXZERmZWS1FYUXJPNU52U3VQazdGTmVINTMyWFFBUEhwdGxmemxqc283Mk5n?oc=5",
+"title": "Alista Sheinbaum iniciativa de extinción de dominio en funcionarios corruptos",
+"desc": "",
+"src": "vanguardia.com.mx",
+"lane": "fed",
+"st": "alleged",
+"qs": "NAY",
+"x": "",
+"pub": "2026-12-21T20:07:28+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
 "day": "2026-12-26"
 },
 {
@@ -865,6 +1106,30 @@
 "x": "",
 "pub": "2026-12-22T07:51:58+00:00",
 "seen": "2026-12-26T08:49:45.079120+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.infobae.com/mexico/2026/12/26/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-26-diciembre-marina-asegura-12-toneladas-de-cocaina-en-chiapas-en-plena-navidad/",
+"title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 26 diciembre: Marina asegura 1.2 toneladas de cocaína en Chiapas en plena Navidad",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-26T12:59:03+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
+"day": "2026-12-26"
+},
+{
+"link": "https://www.infobae.com/mexico/2026/12/26/marina-asegura-12-toneladas-de-presunta-cocaina-frente-a-las-costas-de-chiapas-durante-navidad/",
+"title": "Marina asegura 1.2 toneladas de presunta cocaína frente a las costas de Chiapas durante Navidad",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-26T12:53:52+00:00",
+"seen": "2026-12-26T14:33:00.660205+00:00",
 "day": "2026-12-26"
 },
 {
