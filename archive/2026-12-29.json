@@ -28,6 +28,19 @@
 "day": "2026-12-29"
 },
 {
+"link": "held:328c8bb8eeb390fa95f2a47a",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-28T20:47:00+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "held:34f71712258e4a6fd8debcaf",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -40,6 +53,21 @@
 ],
 "pub": "2026-12-29T11:18:06+00:00",
 "seen": "2026-12-29T13:02:01.454178+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "held:376feeb1e3e1c4c9837cc8ad",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Journalists & activists attacked"
+],
+"pub": "2026-12-29T13:17:19+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
 "day": "2026-12-29"
 },
 {
@@ -147,6 +175,21 @@
 "day": "2026-12-29"
 },
 {
+"link": "held:ceaebadc9490c42726176202",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Femicide"
+],
+"pub": "2026-12-22T20:48:55+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "held:d2dc4e8430d67b9b5af1f19e",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -174,6 +217,37 @@
 ],
 "pub": "2026-12-29T09:40:05+00:00",
 "seen": "2026-12-29T13:02:01.454178+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "held:e8eb99b036e26dd6bcc35686",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas",
+"Fosas & remains found"
+],
+"pub": "2026-12-29T13:18:32+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "held:ff64324c5a0f8e805ed0c23d",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2026-12-29T13:14:03+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
 "day": "2026-12-29"
 },
 {
@@ -237,6 +311,18 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVWRwcEF1QjF6V3JwS0ZUR1ZiRkxPQndsUlhtcEFXa0xpZGVaczJ0TjBOU3p0VFdMWGtxOVpEMFVMTFZYWXVJRFRtR0pTVDI2U1NoaFF6aHlvelp2dXFzME1fbmw0TUpWay1IcnBSSTZuRVZreVFCVVRNTE5BeS02aC12U3BxcVZSZGRvMEZBLUxkOVVzRjVuYTQ1eTJGMWdpYTVoVTZYTFJHUFU4c0tFN2I0XzhnekF4UU9hQVQ5bkZtdEEtUEFNY3ZCWlhhTEFfSGlDVFpFX2ZFZ2la0gHiAUFVX3lxTFBvcW5MaG9vVlJrVGVVX0k3VWtFRy1yak5yT1F1Wkp1ZVhRcUZqanVjSkZVMG9YSDdBQmxFLTcyaFZhWU9RclZYNWJRQ05IcnU5NndPMkl5cG5Gb2RCNkEtNGg5VHZVXzZHaDY5dVp5a0JhQlBKWVhhQ1ZVVVFpMkxwM29zVW1MVEdRS3U1aEdmVFpoSTZzWmtEb2g0a1FYLVM5R0lfRTFycnhBVUpyclJWZ29uOVNpemNFcnFMUndVc2JQdUhRWlVDS1p5elZvNFZjTHZBSVFpNHlMQWdqd1RZaFE?oc=5",
+"title": "La Policía considera al empresario de la ampliación del Puerto de València como \"implicado\" en la trama de la narcoestiba",
+"desc": "",
+"src": "elDiario.es",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-27T22:01:16+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUEFzYWRBUkxjMHhqUFJMRjZjd0t0SjhyZGRyanpIOEZESlJJVUJUSUdJWnVkTGpVM0FqSTc4NXllT0FyeE5ibVR1VjN5WFNKWVRjREk0TkxWOW42XzkweVlRWVRvVnBkVlZQM18wTEFSM3ItMUhHbFd0aVRLVldSZkNCUXNwYUVMRVFueFpvODlTLU9pSUtXSk9QSzZVbzZPSXJ0cmxoMnBFX2tEekN0U2k2YXlQcmlhSUZ3TEtxUFVCSkoyUEo0R1VtbnMzTW1pdk9BWEw1dEhQdko4aC1aWA?oc=5",
 "title": "Detienen a Diego “N” por feminicidio cometido el 24 de diciembre en Vega de Alatorre, Veracruz",
 "desc": "",
@@ -260,6 +346,19 @@
 "x": "",
 "pub": "2026-12-29T01:36:00+00:00",
 "seen": "2026-12-29T09:00:26.695881+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNY09WTmtBeS1rbHpIdHVMWVhRaENKZ3Z4MWFRYTRIdGdTS1RUZkRMVXJEdUNxbm1DbGNDaFBLY2N2S2x3UGtsVU9zeFcxUC1rMm1Dc21xVWVaZXhvRW0yQmlaODJ6eGtzTHh5VlppSnBJZnRhcUtkaVRuZFFGRkFyRnVQX2ZmVzJPalg2RkpWOVdBQVhFaGdocHQ2WEs0TVkwLU5DT1RCdl93Q0R2TGxCcE1RRjhNZWh5ZWhwcmVZMUtUSUtWcVJ6eXlVRGsyTkJNWUF4WTI3STEtQ1o4ZFZCY1ZsVWdNQQ?oc=5",
+"title": "LIBERA EL EJÉRCITO A ESTADOUNIDENSE SECUESTRADO Y DETIENE A DOS PRESUNTOS INTEGRANTES DEL CJNG EN ZACATECAS",
+"desc": "",
+"src": "El Heraldo de San Luis Potosí.",
+"lane": "local",
+"st": "alleged",
+"qs": "ZAC",
+"x": "CJNG",
+"pub": "2026-12-24T14:48:36+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
 "day": "2026-12-29"
 },
 {
@@ -497,6 +596,19 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQmNkV3lWMEl0Si1LQXJQM0h0cGNEb3lJdmdGWmZjem4yQUc3bWJfdDJRaDNMRmpEd2lwdE5BNDluTmpKSzBSeWh6ZU5zRTFGZkVfNHdfWm9weTJ0bG9NUDBxQjJhUmIyUWJHNXFvY3JyNUtPandBOVNBekQ5U0JBdlNVYy1XWnQzZVVOenhHYXotVGZuM0JBTEc5RWkxU2VoLXZLamgxNlNXSjF3WTRB?oc=5",
+"title": "Preocupa que policias de Mexicali participen en desapariciones: colectivos",
+"desc": "",
+"src": "Lindero Norte",
+"lane": "local",
+"st": "reported",
+"qs": "BC",
+"x": "",
+"pub": "2026-12-23T03:49:48+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRWl2NVdaTkRKSmVUYWVGSWRQUmJ3cW4zRXl5bDVtTmJoMDJrZHFHMkk2bjUtRWI3Slh6SHZTQ3NqeDg1OFllVFlUd1V3bHhQVDBNYV93WlVNc2pzbjA0dWZ1LWxNT0psa3hQTG1FT3Y2a1B1Wm80SnFOVGJuX1E1NG14aXAwM2dORjVyX1dUNGhodnNSUmR4MU9LTTlyNWJkOUd5TUFfRkM4MTBURksw?oc=5",
 "title": "Dictan 45 años de prisión a “El Grande”, jefe de plaza del Cártel del Noreste",
 "desc": "",
@@ -522,6 +634,19 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSTRDb0NvanhMTW96RnN6SFZ3czNwQlJLT3ZPS1c5VnU4cG9oOUFwT09zMlZldUVBUGRNcm52THdKUmE0VzlYLW5POXlJcS1WaGRyak1CdGtVbFdXSFZaa2x4Z0FEYURfTHZYNFVZeVpHTEl6Y0ZaVXQ5WTliYmJkX2NES3F3anhyaFhqcnQzMWdxYVctQ2ZpUW0zSXllVFFfMFpmdGJjTVcycVViZGVBM0VVblE?oc=5",
+"title": "“El Tecmol”, la ficha del PVEM: huachicol, amenazas y escándalos",
+"desc": "",
+"src": "Sin Embargo",
+"lane": "local",
+"st": "alleged",
+"qs": "SLP",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-23T19:00:59+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOby1oWHJqRzctUmt0YVpKUlVRSHo4S3gxMFVrYjNlMjNEQjg3YVpDTjE0RW5lN1ltcVZwb2txaVNsam5lcGoxSU1keElianJ5OXd2TGRWQTlEZ2ZHbmFRSGVwME1yb2FMRVB0U2FtOExwaWlKRzctMHF2em5TenpqZHFuSElvZWJXVkhoTHVCYlRRdnQ4SkUyMUZUMEhTdnVXcFdSMnd1c3FWVU4xT1M2VUNXTU0?oc=5",
 "title": "Detienen a tres hombres por presunto secuestro agravado",
 "desc": "",
@@ -532,6 +657,30 @@
 "x": "",
 "pub": "2026-12-23T18:04:09+00:00",
 "seen": "2026-12-29T13:02:01.454178+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXJDN0gwcENkRUtvZERsbE54SU5zV19IWWt4NUd3S1V2UENDVHhaSklTa3AzYzY5ZWM3SmVZdHhTR05aa21TYmFIN1N0cHNnSVdRQVpfeXlEWDZaSTRiRXVfcGJib0VzSjdTMTBuZnE3VW5HN2hEdTNnYWtaRnphSlo1azhOSE5XV0V4ZTNOal9qMEJwSDhIY2lyTE5MN1dNRFJzUmZPdkpJRy1xdDVNWm1MQjZyZw?oc=5",
+"title": "Is it safe to travel to Mexico after Trump's cartel threat? The US advisory is still Level 2",
+"desc": "",
+"src": "Nacionale",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-29T01:35:00+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS1ZRLTVLd1I1emJZd1FnZmMwdGJEUWpITVJEY09OVFlEQUxUeUctaUNkb040TnV1RlpQZXBtVjRHdmFPbHBkb0x6eHVjWnFwOXlfdDJGa2JWMF9EUGhXZEh4akQ2WUg1MDlvbTFWYVBtaXNFbVRNLWNqNEw3T0ZEYXBLRk1EYTdRbFpQMGwzbW1ITWQ1Q2xHdFFsZGVuMlNDMFM2VjVpTVFqNUFkYkN1ZmJHc2JFYW8?oc=5",
+"title": "Operators linked to “El Pez’s” daughter arrested for alleged extortion in Edomex",
+"desc": "",
+"src": "SonoraPresente",
+"lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2026-12-28T21:22:17+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
 "day": "2026-12-29"
 },
 {
@@ -584,6 +733,42 @@
 "day": "2026-12-29"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbHR0SVRKdU9oRHJScXJxMVFOdUFYYk9BQnl2OHVqODBsZWRZSDVXbEtqY0F5NlAzUHpjRFdhLXhfQU9PNDB6NjQ2T0t1RVMyX3ZpbnYzblNrcWVmQVlvWG9hajNJYV9QVnN1bEpQTUtfYnFRSkVOVkNGWFIzY01nZXVZSDhXQnk3NVRDZUdkZ2VwS21GQ09FdWtBb0YwOHZtZzF6eHk1bVJMMjRxemx0eFFNcFotTU8ydXFFdld30gHLAUFVX3lxTE50YTlWeTNCTkZibEhSYTVMTk8yYWJOZ0JoZ2RQVVJ4QjQ4Z0V3dkxlUTJtZE9MbDAta3Iwbm1qSU92UjltTERoU0ZPU2syVjMyNFZidWRJWkFlQ2VIVUZLSzhBSmFCYWltTmQ5QzlqMXFFSkxhelh4VDFpaDBKMFdvRmg3OUxrYXpxLXJLbVhsakJiQ3U0YWFMLXNHT1djV0NVNXg2TlVMQjZMWnJ5UVpyQzdBb2VNcG5fLTlLT3pnZXF1cTdxZVpIMTYw?oc=5",
+"title": "Atentaron contra periodista en Arauca: su escolta resultó asesinado y hay dos heridos",
+"desc": "",
+"src": "Blu Radio",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-29T13:10:45+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUG1PUE5rUFhsV1ZFMEVUaTNJRmN3LTBtVm9YaDJ4aENrT2lrSDNZS19KUUdRSE11TUV6aFowRHRhbGJ2RWRSY0VGZmZ0Q1M4QjZ1b3U2b2hKWU9zcXQwbVdQRmZwUmhjVnBha1hPYXJlejZnT2hmZkpIV3hUbExXaDBodnM5MHJvTGtNcUd0a3J0TEtPTHV6ZEFJeUo4WWlGcTRYS24xa3dqWmdzVTl4TFhVUWc0Q3V0Smd6X2RWVQ?oc=5",
+"title": "Sicarios en moto atacan al director de Kapital Stereo en Arauca cuando salía de presentar su noticiero",
+"desc": "",
+"src": "LA RAZÓN.CO",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-29T13:24:19+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLW5HMWRuOXVCaDhaZUFWTjZoNDFLVkdOcFZxWUR5RzRSZTBWbTRJemJfbUhSUGF3YU4tSlRWYVBGOHdIOTlJWG1iUHpjbjBMSTBYLXdDTlBXMnM3VDktalRpRTdabUNnc3YzTmc2NU9GMi1iUGxrR1M1VlN0c0lsOHdkNmh5ekQ5dkp5aXJXVWZQOXp6UVVxZlNXbGNKVmtBekhnQUdFdlFpcVZBSmpHakRTTGFFN09WNVdTbDlfNnV5Rlk?oc=5",
+"title": "Sentencian a 45 años a \"El Grande\" integrante del \"Cártel del Noroeste\"",
+"desc": "",
+"src": "Meganoticias.mx",
+"lane": "fed",
+"st": "convicted",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-29T13:10:00+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
+"day": "2026-12-29"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjBzMXFabXkyU3lXWkRXakdlcDR3U2pMV1RsVGlIU2YyNnZwMFdacEYyYW1zNy1YYW50NFFuVTJNdjBCRHVET2hGQ0x1UGdXRjkzMTVLR3NlTU9ILVNLMVJnc0RGWUt3VlVqdlFzSDVhbTBTaVV5MG1UWXVEQlVocGJPd1AxM0ZPR3ZYQzBkSkhsX1lvQUJMcUZWanUzcjlqbzg5QWJLeXl5b01yaHpmMjBmNFVYVG9XMjVtTlUwQTNIYW1q?oc=5",
 "title": "Registran en Fuente del Maestre la vivienda del investigado por la desaparición de Fernando Guerrero",
 "desc": "",
@@ -607,6 +792,18 @@
 "x": "",
 "pub": "2026-12-29T12:16:41+00:00",
 "seen": "2026-12-29T13:02:01.454178+00:00",
+"day": "2026-12-29"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWEJFcV9FVVZnZVcxS3R3ZHVJRHYwbldGbkp2OGR0bk13YWt3cld2SUZLVlVMQmxiS0tBaC13Y2t3RGNTVjVQTzlGVENVRmlmQnFuYXZBOXF6UEhRMVZDWVFOcEhPV3N5ZDQ2MElNWHBOMV8yeE91TUx3WVB0bUxQT2J3aW1FNENiWV9OUW95Z0M0UTZob2pLMm9zWGJVUlV2c3pkTFhCNkVpZEdYNU1WeWpuQ0lkNXZPV08tcUdTUUlIa2w0VEE?oc=5",
+"title": "Corrupción en puerta: el empresario que financia, dirige y podría reclutar talentos desde la UBA",
+"desc": "",
+"src": "Tribuna de Periodistas",
+"lane": "board",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-28T13:43:10+00:00",
+"seen": "2026-12-29T13:44:59.683320+00:00",
 "day": "2026-12-29"
 },
 {
