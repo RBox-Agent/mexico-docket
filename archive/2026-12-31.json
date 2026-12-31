@@ -13,6 +13,21 @@
 "day": "2026-12-31"
 },
 {
+"link": "held:05be8a0e109bb1dec2f7a85b",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Journalists & activists attacked"
+],
+"pub": "2026-12-31T11:45:35+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
 "link": "held:07078856ef4544ec7a8c53ad",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -118,6 +133,19 @@
 "day": "2026-12-31"
 },
 {
+"link": "held:5cecfddd132bbaa22f8f85db",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-31T11:38:38+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
 "link": "held:5da99180845ca7e00d6d285f",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -145,6 +173,21 @@
 ],
 "pub": "2026-12-31T00:55:09+00:00",
 "seen": "2026-12-31T08:55:54.161881+00:00",
+"day": "2026-12-31"
+},
+{
+"link": "held:8cde56521c85ee45cfd8957a",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Official-cartel collusion"
+],
+"pub": "2026-12-28T16:05:58+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
 "day": "2026-12-31"
 },
 {
@@ -284,6 +327,19 @@
 "day": "2026-12-31"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbko5bW1RUFhubl9pV3FucVFYa3llWjVYcDVBT250djJVT3c4RWhfMEIyV1dXSWV5SUNVeW1KVFpINWY0QzhYZWMtNFpWQWw5cGtoZEtyVDVybVVmMGJSVnRkb1BXeVByZFpXdXNzeHZPRnc4dXJqcXY4bmVOMWs2anNJUTVfSTZrc1BxYkN1aGdWa0ZBTDZ2YlVobFZ0a2o4TDFuUkNiZnplLVlRMjVuUngybmhtU3BDNl9pTXlnN0lKMEt5THdfal9sdk9LdUVN?oc=5",
+"title": "Como con Cuba: DEA advierte que EU enfrenta una ‘guerra con drones’ en México y Colombia",
+"desc": "",
+"src": "El Financiero",
+"lane": "fed",
+"st": "reported",
+"qs": "GRO",
+"x": "",
+"pub": "2026-12-30T23:16:27+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSU43Y0xCcHEzQ21CcVpNUEU1TmVBN21OTlhLMjFtR1RzVy1oUXRIakFjT3d6ZDRxU0JiNzNGZUFGVHRpQ0pOcmRDVGlXaVdxVHYtX0xoREpxa0lFckNlSXdEbGItbWl6bVJFSDZzOFk4ZGVvaHNUM1BXSE1MWFpUZkRuaFNDckprdF9JOFZYeGxlRi1SRWxQeVEtMHd3ZnpMQWRwNEgwM00tMUlLSG9aLVBMazlpLWpYSjY1eXZ6S3FqQmRqZzRkUjRqdjFGUll0?oc=5",
 "title": "Buscan a un periodista de 30 años que desapareció en Salto y activaron un protocolo para encontrarlo",
 "desc": "",
@@ -357,6 +413,18 @@
 "day": "2026-12-31"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWWIyOFdoSGZsdVZQc3Rza1ByYjRBalVDUU1rZ3pzQzVneFZUXzd3UThBdWJhVEJIZXYxMU9LbXhvVG1YVWVUT2VoTXE0MTYzcHVUbV9qc014U1loQ29oLW1ONlRDTU1mMl9MSFgyQUM0MDNkZ0dpTDUtYnl1LWI4TUYzaUhrYldsS2FpMjhTMmdlUHM4dUE3LXdvOVZwOUpuS25yZEs3RUpJSFUxZmZLTmpoM0JObHNUc2tIYklKNDB4LVNGdGxxQ09MOEpTalNzbm1mNWZOQTNGVWczZ2ZYUmRB0gH2AUFVX3lxTE9wNm1pMWhWOEQ0RUw2cVNDSFB4ZHk3RDVlVzhJTHliSUlpNmxVdDUyMlUtN29nNEJ1VVBjN2tYdEN2SFdHSTc4ZHZncEZTUkRXN2hJZHJwZ18yTjQzZ0E0eWM3T05pMG5vdWU5OXlkemd0U1FaTl9vb21wVDNmU00wYUR2d0xfYTNxT1k5d01RaUpsU1RTS0VVN3ZXR1pSSUlYZUlnamdaWGV5U0UxMm1IV2VJQTRlM2VpT3V5SUI1S2k4b1lIRkU4Y2RhZ253cGk5LThudmxqV19Ha1JmTElJUlRieFF0U1lOeWo0QkVGLUl2c3hoUQ?oc=5",
+"title": "Javier Cipriani, miembro de la Comisión de Ética de Diputados: “Ética debería tener la facultad del desafuero”",
+"desc": "",
+"src": "Diario Correo",
+"lane": "state",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-31T12:37:36+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPNGtBRmF1aE4wWkhMUXZPT2paTEk3WHNRc0ZTQVBQWkRsU1pwa3pxQk5sRVZ1SDhCd0VxV1RyT2FnYlRuZ29mZ1FZUlZDVVV0d3BaMmdTc1phZ2VXajFGVllmX2F0TVVpNl8wbU81OHBKaElrbXpvdmllTUpraDBnNjNmd1RCaGNJbGNhZnJjLWl0ZWtORWZEQS1McWZlaXptUV9ENnJEd2haWHZMQ2NUOHo5b2dtNkNwMkFiQ2t0QWxzS0drcjNzdkZuZzdyMEFyNmpIZ1R0c0g2OTdteVl2RWNn?oc=5",
 "title": "Feds reveal lavish life of La Posada owner in cartel money scandal",
 "desc": "",
@@ -390,6 +458,19 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-30T20:53:25+00:00",
 "seen": "2026-12-31T08:55:54.161881+00:00",
+"day": "2026-12-31"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNNGpFOG5WUnpCT0I5RVlpMkpqcVFrMXNrN094Z2NkR0pib21OWFVfZUJlMVhZT0FZaDRtdnprd3AyMmNPbVBLQVJZX196QUxvakRGeUZEOHh6SGdpTThReEhiN2RaYm9ua19iQWU1eVg4NTR0WkZqejl1Z1NqNXpqWEFhVUhfOE13YWszV24zdnV2RW5NVl90TGZoOEVTakJPUGJKLXRycThiOUc3R0pvc19WRUU3bk9QNWpMNzc3aE1WSUlrWHRLMzBFUTQteGNiSjhObEFzR1kwaDU5ODQ0LWczTzFLRVhGdzln?oc=5",
+"title": "MARINA Y AUTORIDADES FEDERALES DETIENEN EN MAZATLÁN A “EL CIRCO”, PRESUNTO JEFE OPERATIVO DE SEGUNDO NIVEL DE “LOS CHAPOS\"",
+"desc": "",
+"src": "Gob MX",
+"lane": "fed",
+"st": "charged",
+"qs": "SIN",
+"x": "",
+"pub": "2026-12-31T12:14:42+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
 "day": "2026-12-31"
 },
 {
@@ -656,6 +737,19 @@
 "day": "2026-12-31"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUk1WcUNpVW15UDBQYTJDdjhEUFI0SmZhT2tIRmNLSk5WRFMyc3Z2MTFiZ1BzNjVrUk1kNFB1SjRUSm1ZS2RjQm1vaXNvUk5JTFgtZ2ZpVVZ1S2JjTXJvNHRpbWRnMVQ1UDY0VURnSzV0VXJmVGhZZThyaDZicndHQ2F0TWxrdXFrMUJlNjNWUS13RXBKVnE4SW9GaXVWbTVK?oc=5",
+"title": "FGR asegura cartuchos y equipo táctico tras cateo en Sayula, Jalisco",
+"desc": "",
+"src": "gamavision.com",
+"lane": "fed",
+"st": "investigated",
+"qs": "JAL",
+"x": "",
+"pub": "2026-12-31T12:56:11+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVkcyN3EtM3Y2ZWw0Z0lzaVJ3VTgxVVR3TXZJdEJEUmgzRU9ncjZlVkZDU1YyMkxfbkFyNVZMRTk3YmFnRmVkMUhZV0kxUk4zUHVHOVZNcTdNcGdlOENndFRvZFVwaU1ZdGcxeFJTaDRoN0EzV25iZDhQa3gzdjFqV3B4c1VldTNhaXEtVXZEQVVzYkcxdlZUR2FESzc4VzFl?oc=5",
 "title": "UIF exigirá a bancos y fintech más información sobre cuentas bloqueadas, en medio de cuestionamientos del GAFI",
 "desc": "",
@@ -665,6 +759,19 @@
 "x": "",
 "pub": "2026-12-31T08:12:28+00:00",
 "seen": "2026-12-31T08:55:54.161881+00:00",
+"day": "2026-12-31"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNY3RhWkxTMWY4Q01LT0E3ZUlXM3NKVzFZZml3aDIySTdBbW9jai1HRDV1d05jRFhHcnZBQlhWc3B3bGxhRXV3X3RjazVlYXlBeXM2QUJTMzVNdnYtWEF3WVBGWURlS1hmaDVmZGUtdlhIcVEzUG5zcEJCMHNrbkZsZlBuU2Y2QXdoZ0E5QTJrTWV0QTZIeFo0N3IzUEluVGplczNYYtIBqgFBVV95cUxPQ2VHak9obFNucm1iTVpjVGhSUHdBZHd0SUtGRV9jUmpNX25JZXhQMDhGZnV2X3lPZERRQmxTYm90aFVUQWZDdjBWN2xpODB0QVFMX0xuMnUyWjlxdjh0alQ5WmxVV3pENm9uUm4tazRLT1kwWnNLS21lWE83VFF4c1B0QXhZSTdwdWVEaThUOW4yVS1qWlhmTlljX29FYmhlUUFCcEZOOVdQZw?oc=5",
+"title": "Fiscalía investiga hallazgo de mujer sin vida en Tamaulipas",
+"desc": "",
+"src": "La Tarde de Reynosa",
+"lane": "local",
+"st": "investigated",
+"qs": "TAM",
+"x": "",
+"pub": "2026-12-30T14:39:00+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
 "day": "2026-12-31"
 },
 {
@@ -718,6 +825,19 @@
 "day": "2026-12-31"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTRoWi1qZGI1OS1qNnZaSGYxWVZNSm4yblNfWkhzWjZwYThtaWlxcXZmUXRvOFl4WVhxSFMzdVJCdl9pejk1ZUE3QXJkWlVMd2VtdDd1SGhwdXUycGoxdEJBNnJ5dW95bGxxLTFvNDhsYS1KVHh0RjFKRmtaNUVTRVZ3MHhRdUFzMU9zWkxlQjluWEdPQS1DNFg0bmRuRk9CNDFKMHpEWWdlcW1vLV9RSw?oc=5",
+"title": "Operación Enjambre: el año de las investigaciones contra alcaldes y policías",
+"desc": "",
+"src": "La Silla Rota",
+"lane": "local",
+"st": "investigated",
+"qs": "GTO",
+"x": "",
+"pub": "2026-12-31T12:01:00+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaWFvUmtJcXFiZERhTXhxT1N2WnQyeVFDLWcwWVlVa0NEMml5UXBxUXAtYVpJcXhZVUNEaHB2c3VYdEZMZ2o2ZTl2Q2ItLVVHb3MxaDcySzI2RVpQLWJhTndKdUxnUkNlcTZDb2dZMDFaUEFVdTdBVU9MWlhIYTVQZ2xrMmR3RzVBbHhKTzA2UnFyNzFFT0gwSjAtWERwcm9MOHlGU213Tk1OTC1NSjRicXdQUlE?oc=5",
 "title": "Petro rechazó operativo en la Universidad Nacional: denuncian capturas y agresiones",
 "desc": "",
@@ -730,6 +850,19 @@
 "day": "2026-12-31"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY2F3b3FQUE9DV3ZLR1N2ZWdWRkNjR1EyeExjVjRHRHIzMWdOSVFaeGZUcG55aHRZMEppV0s1RFpIeGFjTUt1ZjJIbzBuSVBrQnNYTEkzNE1idmJrbnhqSUx6Y1MxY0x3U3U1Q0J4RVdYT25VY1A1bm9xbHZ4VGJBaU9kOHhDN1BGMGVvVEZDVHdodXRQZ1RZQWZreXE2X01CajI3YXpiSURvTjRaN1YxZ3d2RGticlB60gHGAUFVX3lxTE42Ums0WnU2cTZqWjJISFQ2UFk0NlRwaEYxbW5id2liVURWWDh3SXB0NTdxZjltaXd4ZmRTSjVyX2hMdmFqeHNxc09MU2JuSUsyZmVUdkFxdE5FcEgxalY5S0pERTJMNGRBR0VRMndfMDZfeGtoU3o5bDFSQ0k2ZkNpazRnWEt1c3pLMHdjNnNlTHFaSG84MW1xNW8tMVhWcThrdFVObnc0WjlqSzU3aXZMQTkwbVRMUTdtdWE4VXdxRzlXT3JXZw?oc=5",
+"title": "FGR impugna el amparo concedido al exgobernador de Guerrero, Ángel Aguirre, por el caso Ayotzinapa",
+"desc": "",
+"src": "La Lista",
+"lane": "fed",
+"st": "reported",
+"qs": "GRO",
+"x": "",
+"pub": "2026-12-29T16:38:44+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV0o1TVRGbVRqb25YT2pJdC1EVk5nVjlXRWJqOWhaNXAyd3BibVo2NVlWTFFuTGZMZVBySnI5eU83VmVwWVBjZk5EYVhyU0k2ZDhvWmFYQWFfNm1QNTdqdnNkSzU5bGpZSWtFZlphUVpfQXBzT0FLRDZMdE9MNVRqQ2d4T2lrUEprS2J0S0dfR083dGx4VktDSzVuSktSMUxFZzk4YXIya0FoMVRJemExVVN0djhSdGQ0YXc?oc=5",
 "title": "Empresario venezolano vinculado a Maduro comparece en EE.UU. por presunto lavado de dinero",
 "desc": "",
@@ -739,6 +872,32 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-30T02:01:50+00:00",
 "seen": "2026-12-31T08:55:54.161881+00:00",
+"day": "2026-12-31"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcVRCVFR4WTZHYUNXanRtcEZWSlc5QWVZQ2h0UTZHSTVldlF6MHNJS3VBWmVLSHQzaWU5emRpSVBleVdjektNTk1zS2xORWFfd1pGVk5UeTBnVERBQnQtLW5ZUWNhWWxYS0NNaGN4MG93QTgtNURZXzJfc2lZTVh6TnktMjFKaXB0dFZ2S3hqRHZFT090VnJRZDVJcnpPcDFsc00wMGxFZzc2eFNtT0JhLVRtR01paHowdUVB?oc=5",
+"title": "Halla en calles de CDMX a persona reportada como desaparecida y caso se viraliza en TikTok",
+"desc": "",
+"src": "Netnoticias",
+"lane": "local",
+"st": "reported",
+"qs": "MICH",
+"x": "",
+"pub": "2026-12-29T16:07:30+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
+"day": "2026-12-31"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaWNCM1l5TEc2aFo2SFFzdm15dTVZTm04cG8tMkVGYnI1d1Y5YnBrU0tKWWhBWDB1NWhLZkpUZ2N4X1MtcElPckRTd1FuWGpzSy0tNEVwMDVjeTVFM2QxU0t4OHhJNjRyb2prWEVvVkNJMHFPWVdqcGt4Zm5BMkdQdDJ1TllNemJ3MGxzQmN4Zjg4UkJoR0JMMzVFRndjTnduNlhGZUxRZDVVNU1HNkpyd2RmQ3FTN1FYNk5NMWUtUQ?oc=5",
+"title": "FGR impugna amparo de Ángel Aguirre por caso Ayotzinapa: Sheinbaum",
+"desc": "",
+"src": "Ovaciones",
+"lane": "fed",
+"st": "reported",
+"qs": "GRO",
+"x": "",
+"pub": "2026-12-29T17:38:00+00:00",
+"seen": "2026-12-31T12:59:19.427015+00:00",
 "day": "2026-12-31"
 },
 {
