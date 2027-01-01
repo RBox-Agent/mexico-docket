@@ -30,6 +30,21 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:2014be08755b126227a1b594",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-01T13:29:00+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "held:23e19e5fd56b3297942a51d0",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -70,6 +85,19 @@
 "topics": [],
 "pub": "2026-12-29T18:06:00+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:3aa7bb764e8c666ec62a9223",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "board",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-31T03:26:45+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
 "day": "2027-01-01"
 },
 {
@@ -208,6 +236,19 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:d190780dd3cdf79ee9c5f51b",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "state",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-30T05:31:42+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "held:d3bf78cb24354b63c70f4073",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -285,6 +326,32 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5KTzhHYVdMTVQ5X0pCbGZUUE42MWZRVFBFRGdDNVJIM3pNd0Nldy1Zb2dpUk81TVFQMEk0?oc=5",
+"title": "Muere turista poblana de 67 años tras caer de una silla en Huatulco; Fiscalía de Oaxaca indaga hematomas en su cuerpo",
+"desc": "",
+"src": "Howl.Link",
+"lane": "local",
+"st": "investigated",
+"qs": "OAX",
+"x": "",
+"pub": "2027-01-01T03:14:16+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1IY0FGUXowZFhrUDdJbklNVmplWVVtZS1KZU05el9WMDhXMHdLWU1SMUpQM0xhSm5vOEJPYU5WVEQ?oc=5",
+"title": "Detiene policía municipal a hombre tras localizar presunta marihuana en carretera Cuauhtémoc-Chihuahua",
+"desc": "",
+"src": "xhepl.mx",
+"lane": "local",
+"st": "alleged",
+"qs": "CHH",
+"x": "",
+"pub": "2027-01-01T12:48:00+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5bVVUaGdkYTEwdGF3YkhoaEtfcXJuM2hYVUx4NlJhQ1FraW9pM2M4eXNhNFVkeTNPUVM2Nm5VS3NtNXd0di1DTXVnTVlKNUd2ejFOZUZKMA?oc=5",
 "title": "Duro cruce vecinal terminó con un detenido y el secuestro de un escopeta",
 "desc": "",
@@ -297,6 +364,19 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIY05sNVNZdTlsMHVfd0JBQkdnUzVBOERXOEdrQ0taQUw1bldXSkY3WENMZ1l5c0xPVkdvTHRFUmZTZy1rMjBXa1NCOVpYOUJ0YVZRMFBMcEgwV2VuejlTNU84M1NET3hxdVpaYVJjRXAwN1ZVNE1B?oc=5",
+"title": "FGR: cae Rosaldo",
+"desc": "",
+"src": "Imagen del Golfo",
+"lane": "fed",
+"st": "charged",
+"qs": "MICH",
+"x": "",
+"pub": "2027-01-01T13:00:02+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU0Q4R1RHTUNQLURmdXlLYUtGTTF3RXRSTGtxa3Z3UnJmZFUxZHZfV0lBMVFVbkR6SXdsekV4M3BxN1hOSTRqMHllUDVlQUVrZkFOMW5vOXJSSy1RUF9YZ21KQkNpQVBuTDZpdlVEblVwNHBqSldRQi0wTElsWWl6X0tsR2U2Zw?oc=5",
 "title": "‘A contract with the devil’: Inside the Mexican music industry’s relationship with drug cartels",
 "desc": "",
@@ -306,6 +386,19 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-27T15:00:00+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUlnSGlsZDB0QXZ2bERPVmxSQlFrR3JZVGF0LXBBaHJnTjdfdXB2V01DeHl4MWxrVFlPdjBxMmM2SU9jSDBPTU9vQ1BHWkR4S3lGNjB6dE5YRXBmakVEa21VcDNrUGoxdlhULU1jTnNyZ3h4Skw4b1JLbXZEdzNmZFJENnpmR0FsME1Z0gGmAUFVX3lxTE9wbHRhT2pYWnE1aWlITVRJTTJ5aWlaemwyOUQ5aFNVZTQweV9YamtHM1lNZTBtbXB1TUNYb1huUEM2YUFfVlA1RXhLaWJlTUNWSU5ZYzZTWlZyMUhPTEFyLU52OVpnVjRTWHJUcklQZWhWSDFuY1o4Nzh2UXZQTk9jS3NrbERyN2xYS0RuMHpmUnpna1l3bmRzdk9NbWhGS2poc0s2d0E?oc=5",
+"title": "El “huachicol fiscal”, un tema espinoso",
+"desc": "",
+"src": "El Imparcial",
+"lane": "local",
+"st": "reported",
+"qs": "BC",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-01T13:00:01+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
 "day": "2027-01-01"
 },
 {
@@ -385,6 +478,19 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQczdxdnlwQ0NIU09JazkwTXVicDBZMGpBd3VfQlBrcVdHdE82U3FQQWNnQ29xYkJUd0dJQUpqZXpHa0RiUTk4QjZPS2R1UGstWXowMkNUaE5mLVh3NUxYYVhEd0xlbnBuVWRlU05yMUF6X3F3Qm1BVU4wNC1BZnBZVlhxa2ZtRDlqTHN2V2U1UFdkSTFrNzJ1TS03RTdkSGpoMGlB?oc=5",
+"title": "Miembro del Cártel de Sinaloa se declara culpable y evita juicio en EE.UU.",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "local",
+"st": "convicted",
+"qs": "SIN",
+"x": "Sinaloa Cartel",
+"pub": "2027-01-01T11:35:47+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVVBPVGtfbTRZUHpwOU5vWFRJY19wMDNFc19HVU0wNTE5Zm5wRkpNX2xWemdvWVpwUnZheTdDcXlPOUswVTFTTHUxTzRnLUpBLVFnekhoTkFMQXRQLTlsdGNDeE5LUUR2WDNwWmxRcXJoUGlUNnhGZllITkN3VUhETE9wV1NPZXhGcUJQQXhxamxQUXlLMFRpTDJ3YkRTWlhITWNINTN3?oc=5",
 "title": "CONTROLES PREVENTIVOS: UN DETENIDO Y SECUESTRO DE DROGAS EN SAN FRANCISCO",
 "desc": "",
@@ -394,6 +500,18 @@
 "x": "",
 "pub": "2027-01-01T07:13:45+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQamNmeWhNQTlDOXMwemItdE42NTZSd3lZZXhiajVYdU5EOHdpcTJJemVzcmk1VVdNREJPbWlrblBra1JIN0c2UjFudV9mNjBGbFRzSlF1S2dpaU1LZWpUdjRPMU1TZUNBeVFoVmp6MjN4UEdIaUFFN1llYnJlNjNCa1JYdTlJdUt3Q0t1VFhFMi1VZXJqZ3dCR2lUTTFkSEl6SWZxR0VOWVk?oc=5",
+"title": "1 de cada 2 mujeres ultimadas en Juárez en 2026 es feminicidio",
+"desc": "",
+"src": "Netnoticias",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T13:00:00+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
 "day": "2027-01-01"
 },
 {
@@ -507,6 +625,30 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOTRuYWtwTGhJcWVIUm8zWmNjV2pfaFdueDlEc0xlOFBDNUdYTkRHelJFUVJOQV8xaFF0XzV6dEpKdzRHUUhOS3VpcWNuTWVKUFV6YVB4NnQwWmp0bV9qLXdpY3YybmdxV3g1cGl1YzFxYTFOYk9pcGNDb2ZDeXpwVnRDaElkcks5eHhKaG5ZR19MTnptX2JSVTBrMGFZamxZejctOXdKa2Z5dExsZnVFZG5ZZDdZVXlkRG1jOGdPaWRFMWlORmI0d045RdIB0AFBVV95cUxQMktxNWRvRXduMm4zdTd2c09oRGpFVkJIcThIRFFmeUlnOFNDNWhUWW9yMzZLbDYzTExlbC12VnZaR0trME1hQ3p1T1VHbTJneGdWS3p1M0pteW1EQ05CamszY3A0MDRKWFFrRVRCS3dKQmgzWTNmQmN3OUlOSGUwRmNneURXRkhqY0dQUlYyVDlkSXFhMC00NEZjcE9pS0p5aGVTcGdxN1M3UklNZzI5Y0lBNnRIcHprQmY4VlkxZUlFQloxMW80UDFLejVJQ0F3?oc=5",
+"title": "Cuatro muertos y 14 desaparecidos tras una inundación repentina en Indonesia",
+"desc": "",
+"src": "El Economista",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T13:32:00+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeTVHTDVuNU9jZzlMT0ZQNUNCbEdKRy1kemJYNU9OTUw4QjRTRGpGd2xxelhGMWVsaUZGdFFES0dFRHY5VS1XYnU5cWM0U3BQeTExUVZDM0xwTmJLejBMQV84MFdYMG9xb2IxejRCSFlGVV9VRldFZ1NENzhkcFpKd1B6YlI1Z0tfSm1WN21FLXg2V2ZDcDROSExtTlE3U3hPN2ZKTk0ycElQOGxHaUJ1TGJIdU9WVWZWN1ZVa1h6Z2kxR0JUMFlWaW91QQ?oc=5",
+"title": "Leyes sin resultados: protección e investigación siguen siendo una deuda con las buscadoras",
+"desc": "",
+"src": "Zona Franca",
+"lane": "org",
+"st": "investigated",
+"x": "",
+"pub": "2026-12-28T02:00:37+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbGhLNnl5enB5Sk1hS2RpLUo1M3RYVDMzV2Jud090LUlialFlS3V5VDEyRnZlTmEtVHZoWC15aHJERUVxRXJ1SDlhQUVYWmxnS2ZTRndkdVZjLWtrRlJKS2VCbEdzLUhhanB4LXN6czFqcDBlbHM5T0pfdTd0dWl1VjZaR2ptVmhSdTMxeE5iR3dzME4xM3FvOVVvX1RLd1NzM0RXMlRwSWI0TFZ2REtqR3JwemFaSnE0NUJzYmM1Wk9BWjE0TUwtT0NiVWg?oc=5",
 "title": "Tabasco despide 2026 con violencia: hallan restos de dos personas en Macuspana",
 "desc": "",
@@ -517,6 +659,19 @@
 "x": "",
 "pub": "2027-01-01T01:46:50+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUzA5MHZrbGg2X2hJVlpSZ3NYZTJUREh0UWYxTFZyaFRhT2ZtbWhQUWk1RWI0SDRnMUtlNWlKRklLRFdBWk14bkpZX2Z0akNTbWJVaHBOWXBxR1VXaUdBR25WZjJXQUJsanpsSFVKQnlZRHNlaEdwSldjQUlvN1BmUno1Q2labDYzcEFnNkVCLUlaNk1xUFJjRWNITUQ0ck8yMWJsX3NPWGhJZDUwRUF4cjlLS3dEdmJSUEZ1QUN0WnhhTmh6NDMzamxTSml4Zw?oc=5",
+"title": "2026 deja siete feminicidios confirmados y tres casos aún en investigación en BCS",
+"desc": "",
+"src": "El Sol de México",
+"lane": "local",
+"st": "investigated",
+"qs": "BC",
+"x": "",
+"pub": "2027-01-01T13:18:45+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
 "day": "2027-01-01"
 },
 {
@@ -554,6 +709,18 @@
 "x": "Other / unspecified cartel",
 "pub": "2027-01-01T12:34:46+00:00",
 "seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.infobae.com/mexico/2027/01/01/gobierno-de-sheinbaum-en-2027-retos-y-pendientes-clave-para-mexico/",
+"title": "Gobierno de Sheinbaum en 2027: retos y pendientes clave para México",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T13:00:00+00:00",
+"seen": "2027-01-01T13:54:38.409309+00:00",
 "day": "2027-01-01"
 },
 {
