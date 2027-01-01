@@ -119,6 +119,34 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:7e15d8130072bae1b2003819",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2027-01-01T09:50:55+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:938f7634ada22987fbb2eebc",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Femicide"
+],
+"pub": "2026-12-31T23:37:57+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "held:98222e589c09024b17bf0fc3",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -131,6 +159,36 @@
 ],
 "pub": "2027-01-01T05:04:48+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:988f976f7b582b578264fab3",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Migrants"
+],
+"pub": "2026-12-31T19:02:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:98943d37f2399df2bfa96655",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas"
+],
+"pub": "2027-01-01T11:23:02+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
 "day": "2027-01-01"
 },
 {
@@ -163,6 +221,45 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:db9f7f3bc328a4d32662d0eb",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-01T05:27:22+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdVd5akllY1JvY25jUzd0MTRiVzRVamt0YjJzVkVqLWdaa2VKOF8zTjRkZWRHWHkxUWd1elByZS1GS1VOLU1sWHN3S1c0U2JYdG9aR0Q3VnpkLVcyc2ZyRmFQcEl0QzdNZW1xUzA4VHJVdEhucE9VN2lfN1lfbEltRnhKaTd3YXNIZjdpaThRNndLM1J5ZFA4YUZScnl3dlk2dFRGbU53VDFZbnVCVFpNUmZ0OEQ0dTZWYjBWeXZaaGk4MVZnSnl3VEZzR0NoZXA4bnM1VjBIckN4WkIyM2NhMFhfQThtRnByTWo0MlNRb3ljLVU3SUlpNW1R?oc=5",
+"title": "Al menos 4 muertos y 13 desaparecidos en inundaciones repentinas en la isla indonesia de Sulawesi",
+"desc": "",
+"src": "Independent en Español",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T09:35:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOYjgzNFZNeDBUUHY2SElURk5WN2ptaW5HXzJTbS10Y0lRbzN3V3drckRmRndEdl9paFFQT2thQmFjeUVNUjVsYkk1RHZ2X19rWm04ZU52NURaRU4wSklZekpiZVl4TkwwanBNSGM3WHBMVmVUeWlpUTdsbmdLZ0dWVkNHaFR1RjFSOUxHUl9zZmdtX2F5b25RZUxRTjlSbjhJWm13bHI0RFlONFJYZEpPVE5uWDlkT3A0Wk5aNExsUmNqRko0TzIwMjhMZktxUWU10gHWAUFVX3lxTE1uRjdIUEt5ZFVPdDRCNUs1b01VVVdReGNRQWVPU0pGbVFzZHljbUxTSDM2aDF3N0IxTEtjaHcxb3lCLWtTYXd5a0ZneHFONi00MU5vMDZpczh6b0pVNGJUWkRQTDcyY3p0Y2xhN0paNzF1Vkc4eWJBME5VNVEya203VGJfbjdSVFAyZDFSaVh3VHQ4Q2xSU1h2akQtVUw1bmJFNldJeFdjU3o3TTc2MzZSNUh5bml5WGFtQ2dKTExMd0RnRlduZWRTS2RaTEZQRGhFZlJUblE?oc=5",
+"title": "Colocan la imagen de un exalcalde del PP condenado por corrupción en lugar del retrato del rey en un ayuntamiento de Cantabria",
+"desc": "",
+"src": "Diario Público",
+"lane": "local",
+"st": "convicted",
+"x": "",
+"pub": "2027-01-01T11:46:50+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPREliRVA1LVRFUmxUR3RJbmF6WGhhYzRTbHJybndsWXJza2xNSndLYzZaNXpyZFpNamVrb1d3cUU1ekMyeWlvVTRuVVh0OWZFREFnbm81T0RhTkZjLWVUdjRqWHNmWDV5cC16S1JyOUpNV2V3b3Y0SWRJVHRjYzBWWTNNODFoeW5hcVBSLVhfaXRnV3JoYVZBVnB6ZWoyUm5uc1dMcHg5OVlaUXhsX1R4dFFmeGFSRlVZcE5GSm95VF92VnFiOXJheWtyWGszNThmRlBoYkdXSUU?oc=5",
 "title": "Mauricio Rosaldo deja la delegación de la FGR en Veracruz a casi 14 meses de asumir el cargo",
 "desc": "",
@@ -172,6 +269,19 @@
 "x": "",
 "pub": "2027-01-01T02:11:12+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ0QxellqdHgxY09fVEdwTnUyUVFCbFdvSFkzWTFuTnMyeW9DZlNXM3RhSDk3YkxlM1NzOWFFQkFfX2h1WC1vYlNhbW91eHpZcmVSbDh4NjBVaW9PMHBNckhELW1WcXhkaGh6TW4teWZNbk9xbS1YdWVMOXF1ZU9ka2k1aVJOLUoyMVV3MFp0WnNrQVkyOUdDcFJGU24zbU1zM2JmRlN1Qm0xXzZkUnpwbHZ1U2gybUtTZEd5Z0pOalFLWEo5bXpjaXR6bTlpdkxONmRNN2JjWHNReVZORTNWZEZNcEtPc28?oc=5",
+"title": "Leva del narco nutre guerra en Sinaloa, reclutan en 4 estados",
+"desc": "",
+"src": "El Universal",
+"lane": "local",
+"st": "reported",
+"qs": "DGO",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-26T22:29:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
 "day": "2027-01-01"
 },
 {
@@ -287,6 +397,42 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNazJxOEIwNXFZUVNRbEwtRDF5THhxemJETlFSRm1NRXM4aEE0VkpYZ2E0eDdfby02VDFPemVJbGh3WC1ITHhiRFp2OHV6V184cmJ5Mk8yU1FHSkFjeS1iSTZ4OUtNQWNoSWhSYnh6QWV2eXV2OVViTVFIRlJGQ2NsWTdORV9LWkdDMkVNSlBpNEhZWHZvZlNDb01aR2lGN3lGcEw1al9PaWVlLWPSAaMBQVVfeXFMTnVtMm5uQkNvdFQwNE1waXA3NVlVQmpMY3AwSEF4U0JiQXRjeHhjM0VhSjVpeUEyV3JqVnY4dmd5ejg3c2ZmMmpXYjU1R1RQT1FWNTk1ZFpSVzN5bmxSS1NiWHhqa21LLTZmZHNROVVIMFhfbnk5V255dHVOdDZIdHhkaDY2V0pLeXNYTWR6YmFBcURvazJRNWRYTm5ZaVFFM3gzZw?oc=5",
+"title": "Ofrecían contratos falsos para entrar a la Policía y fueron detenidos",
+"desc": "",
+"src": "Canal 10 Tucumán",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2026-12-30T20:50:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbTFoSGRJcWFaZm9ScjZKQlhzS1hkRUZtSWhUUVBySldWVXJKQXJzTWxGUl9kRExXNml2TjFDUlRDOXFPNWF3MVlyTkRaNnlrVnZJb0JNRkY2NkZOZWRkWDNoMzEzb0Q3Unk3QVVHa0JWM0pOY0Q5M21oRTE0bWFQSDUtOHJWR2pKa0VDZVQzYl9iNjdnWE5xV2FCc3I4WEFIQk4wTkkzSkhLZlnSAbABQVVfeXFMT3R6Z2c5M3FyRW44V1UxR2lwN0J2VGZZT1RIR2VXOU1fUzYxRDdhOUE0VUxMM254UkttaDIyZHpnUGVIUmdha3o0NWNkelBJWTlpRGRCcWpwWTYzRmpvUG1KdFhEb1RxTE82T21qQ2lmYnEzQ2FwdUlwMkF0di1lWnhSNEk0OF92czBhaTVLRUhCYk9nd2FLaVVFLUpJNEFIendtRFF5RVhPSXVJbGlRemI?oc=5",
+"title": "Anuario negro: La provincia cierra un 2026 con crímenes y mucho narcotráfico",
+"desc": "",
+"src": "Diario de Cádiz",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-01T06:00:34+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU3RuTlp2azQxNkNGUElEZkc2WnNZMjYzUk00ZkRhRUxOMTJ4c25CcTlFckd4UkZweUQ1VkgyQkJPRWNHU0dXdWhXS0RUdXVZNEFsWUI0a2Fxb2Q3YklESFgtdHBOX0VRazhYWHp2VnpKMDg3a0p3dTVoZ3FrYmMwOG5pbUlPY1pJTmV0V0gxWkM1ZjVEbjctY2ZESDZzSmZOcXBDSHR3akkwOVkxOWFpSUFB0gG3AUFVX3lxTFAwY1dtWDdmckI2cW1PTnRZSUR3QXB3bDBVMXlKNmdOQzNDQ2JDakRmQmhWOGFFM0hlZHhYMXlyWjdjNUc0LWhKb2Z4NUZMWVplOEUtc092cDE0R3U2ZXlsN1M5NHJmRlFuMzJ0UHY5TEZvZTV2VDVIeUNqbHBqbGNxR0doRVdrWnktcjlwV3VtOUxmYUpGUFNVZmtMeG1Mb2pEeXNKR1gta0hnR2txZWpnS0xtRGhROA?oc=5",
+"title": "Localizan restos humanos sobre la carretera a Reynosa en Matamoros",
+"desc": "",
+"src": "PostaMx",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T11:46:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMFBjWEpnaHRoSWU0dnhRcEo5a21qZ0N1YlVVd3YxWTRfbm5FVWpUNkhfLThvX1NOQTkyR3NiWTFfVW5ZVDdITTlyVjlmRHp4UW1wQ0U2ald1TVgwWGMwWWd5ZzNSSU1nVkhyMENxWUwxeTY5VzE5ZFVVekF3c2RyZkJiRVdMbF90NGFhcDcxZ2g2Qm14TGF4YkVnTkE4Rk1ZcTVzQTdnVXZMenB0Vmo5eHNUaw?oc=5",
 "title": "Hallan más restos humanos; ahora de un hombre en Fracc. Kedros en Centro",
 "desc": "",
@@ -296,6 +442,56 @@
 "x": "",
 "pub": "2027-01-01T05:45:00+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcGFST29SamVOTHlhYTRjbGlRdV9zamV6NmhzNHlBZHNfWHJyaVpyMFRBbkZ3VS12R1Z0bHVqLWN4OWhTUG1rZDJfelczNVh4bjZDdEo3VGtROGJwdEduckF4MmlvRFhqbERGclZQdWsyb0ZFSHpqRm8xbmlTemFLaDJpU0NiTkl6VWc1UDFuVE03bFhBWkh3X1NkdWpWSTVUeGU3ZmFqWXo0bzg4OFNqZ2ViXzNhMGZp?oc=5",
+"title": "EZLN y buscadoras asisten a misa en la Basílica; piden por regreso de desaparecidos",
+"desc": "",
+"src": "Sin Embargo",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-30T05:48:22+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbEZLVFF4U210bjBkNEFtR0tzUlEtSFdjc1JlRGV5V1VXbjdZcTg0QVloaDF6eXpNbFNoMzAtazN3RlRuZTNwNnBOektyOXgzSlBOczZINFFha2NLUVcwSzA4MU9ZUFM3b0lMVTNNWTVjZVhPb1EyM3JiWGZkbi15YlBkRjluT2JwVkNqWmJvdlZ0bmNSN29qa2RweGFpSVNSbWV5d2IzZjVoVy1XQ1VlcktsWEk4M2YyVzlr?oc=5",
+"title": "Localizan sana y salva a familia reportada desaparecida en Guachochi",
+"desc": "",
+"src": "La Opción de Chihuahua",
+"lane": "local",
+"st": "reported",
+"qs": "CHH",
+"x": "",
+"pub": "2027-01-01T03:03:17+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTWcwU0JiTTZOUWlQRzU5Qmo2cU1ScmpYX2phQ1h0YjdVblJtQ0dBczdkMEtFNWpMcDViTk45RkdxeFpaU0tJaHRzOTk1OTA3SFpReUpyVjdxd0U4UzZqQTlGNTAtaXlZWXllVDBkbnFXRHZORVgybzFVbVRDX2lmUldjd0NvZm44TUVqVjNCLTk3dDA0bWF3MmlQNzZIWnUzTTNFc3VEZUpWSzdSN00xdDZEUUhhUTdrWGgwWEFWMGw2YlVD?oc=5",
+"title": "Periodista detenida por la policía de Galindo durante el acto inaugural de la obra",
+"desc": "",
+"src": "El Heraldo de San Luis Potosí.",
+"lane": "local",
+"st": "charged",
+"qs": "SLP",
+"x": "",
+"pub": "2027-01-01T09:45:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMGVrc2dBM1ZXY0pobXBwTVJ1SlVDQ2NmMHV1SC1pWDR4M3ROajI1MVNzQUt1dmF2Q2stMGxSNkdXQzRuTlNVRkx4dGFzSkloeEp6R0RhSnNFU0NaRHpINUQtVnZxNS1sZ0dWcmxlaFNIV21OeV9FQTFuX0dJM3BPQVloeVVfLUNQei1fZnlrS1RLbFlqRUN0WlBnOWNLdXJvRHBjeHBBYU9kZDA5UkJDLUY3Ty1uakdaclhlNGJVaUhmcS1USlE?oc=5",
+"title": "Sulawesi recibe 2027 con cuatro muertos y 13 desaparecidos tras inundaciones",
+"desc": "",
+"src": "Debate",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T08:25:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
 "day": "2027-01-01"
 },
 {
@@ -321,6 +517,43 @@
 "x": "",
 "pub": "2027-01-01T01:46:50+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZXRZdHJud0RkUzRGMnRsa2RqT3dXajQwcWxaT1RKWURQUmo4UWxjZE9sOWMtcllja1VjbERUT0hSb3BFbUp6b1FzaXR5dnNWZDJpTnkyTklZZ21rOUUyY0llYmd4QjZZa3BLOEc3eGFscTRrU1VkdWZaUk12bDNIOEp2SFFWaGFQRjJnWXhRajV1Z21NT2RMSWpZUk5GMTZpaHRRN3BPVllLRmxyaGRQTGxKTHZqb0RqMm9IZlVKaDE5OVhCUkZOdkFfSjRiQdIB0wFBVV95cUxOaUtseDFKQkdHd1MyVDZnamg3T291WWVOZFl2ZGNsZ2tQRldqb1lMazI1QTByY0xHdHRsaGE3TTd4Y0dfTUttOWxZR21hSUdNVjAyLXVwck95SVEwY005QTJLdWJGNk5BaFNVWE5vNDZxWlg0Sng1SmkweEtmNklrVzMtVUhjcTBoTzVoYnFEMGF3NmdhWkp0dk1fUlBRUkZ2NTM3czlsWWNkLTV0Xzk3NUdqcFlYbl9iMHlWa0dXTFFMN21VTGR3S3QzRmZhWXRqWko0?oc=5",
+"title": "Fiscalía de Durango advierte sobre estas modalidades de fraude en la compra-venta de autos",
+"desc": "",
+"src": "PostaMx",
+"lane": "local",
+"st": "alleged",
+"qs": "DGO",
+"x": "",
+"pub": "2027-01-01T12:26:00+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUFV2aWVySjB2U1dJSmhHZlRHQ3pmTEVUZ3M0X1Jha0xPeGctaEdfS09NU3hKc2s2OFJ1SjV0NHB4RTRZdHZMLW9qbkRDSy1Hekc5SnFRTWtOcUk1bDVrQ05rbjF4VFdMeEtxQnhqN2JyeXJOT3BVVWVTcWtnMGlHYk5nX3JUNDk4UnQtT2p1cXF6Z2ZYRjQ1NGNkakNjTXEzaWFTVGg1TkUtdWxLb2w3cnRYdzVxbVZNMkhGeVRxUk1SQ1JLTFZ0dzVsMUNOZ9IB0wFBVV95cUxNb0tEblQ2U2V4S3JFUk1pWlVnMkxENlNIZnBEQ3RmUmtXZjdQREpMd1A4Z0xiOGZqd09HcWJiZTkyNUlkdWhyMTdYbFhvNXFxdm40RC1vUGpKR1JHNXJGTHpCSlBQRFZHYUtBMTVtWXJyX0RxdXE1X3JFRnJHSTQ5Wnk0V0lGNHdMSGIxS0FjalE2R1RqRThkZWdsRnhOWlhab0E2eW5SVTItNGkzZkU0MU5mSy1hb1BGZ1d6TDFLV3NNblhVV2tUUkdVc0ZEYkFlU3RF?oc=5",
+"title": "Desaparecidos en Quintana Roo: Omisiones de autoridades provocaron bloqueos de colectivos durante 2026",
+"desc": "",
+"src": "Por Esto!",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T12:50:27+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.infobae.com/mexico/2027/01/01/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-1-de-enero/",
+"title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 1 de enero",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-01T12:34:46+00:00",
+"seen": "2027-01-01T12:58:57.251043+00:00",
 "day": "2027-01-01"
 },
 {
