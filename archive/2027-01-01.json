@@ -75,6 +75,34 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:246e34c5166eb23a4cbef277",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Official-cartel collusion"
+],
+"pub": "2027-01-01T16:44:39+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:277c9855aae6b142843ffea9",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "state",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-25T18:48:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "held:32ebf36211958eddb7604526",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -101,6 +129,21 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:49ad8f4145add52dfec9767e",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-01T13:45:38+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "held:4f873fb67c7b8f2771cb6159",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -114,6 +157,21 @@
 ],
 "pub": "2026-12-29T22:23:00+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:51bb26573551819e8ae6640d",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas"
+],
+"pub": "2027-01-01T15:54:41+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
 "day": "2027-01-01"
 },
 {
@@ -157,6 +215,19 @@
 "topics": [],
 "pub": "2027-01-01T09:50:55+00:00",
 "seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:8290f657f9e503a7407cb052",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2027-01-01T14:44:24+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
 "day": "2027-01-01"
 },
 {
@@ -236,6 +307,66 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:b641d3e4eedabe2c28c9f894",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-01T16:15:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:bf8387f82e28aab3dc9477b5",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Fuel theft"
+],
+"pub": "2027-01-01T14:13:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:ca800fd77fae37e499e1879a",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas"
+],
+"pub": "2026-12-31T17:26:31+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:d07aec03f47212b021ac0712",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Official-cartel collusion"
+],
+"pub": "2027-01-01T16:30:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "held:d190780dd3cdf79ee9c5f51b",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -262,6 +393,47 @@
 "day": "2027-01-01"
 },
 {
+"link": "held:d7431d5fbc02b995d7cd526a",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-01T14:53:39+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:d840bb6309509ddea306ba98",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2027-01-01T16:23:17+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:dac533fbb752beae6f6f9004",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-30T17:12:32+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "held:db9f7f3bc328a4d32662d0eb",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -274,6 +446,21 @@
 ],
 "pub": "2027-01-01T05:27:22+00:00",
 "seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "held:fa356426f081677337a56e6f",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2026-12-31T13:38:12+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
 "day": "2027-01-01"
 },
 {
@@ -313,6 +500,18 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSWlfWU0xcTM3MG9sTWlteDFRQ2IxdDJuRjBVRVZrM0l6TE1MeEJRTXdHRzM4X2pQQnRvUmk3RmstNFpCenRIeFcyalZELXJRYlBKSEwyYWw1RWM4ZTZDMTVLbmV0M0pvM2JEbEdQM2NnVmZUS2duN2tMUzZxTmhFWE5qMlUyRVhnSXZ4aEM1NkJubldWR0IxWFlXNWFqQmZ3alBYT0g1WnNRS3hSZW1OU2VmenpIV3U3TUtEcU93dGJBZ2F6WDZUeWdoYlZjYndUWnI0U3hNdzIwQVE?oc=5",
+"title": "El 'huachicol fiscal' sacude a la Marina: red de contrabando y corrupción bajo investigación",
+"desc": "",
+"src": "Debate",
+"lane": "fed",
+"st": "investigated",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-01T16:41:29+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZ0QxellqdHgxY09fVEdwTnUyUVFCbFdvSFkzWTFuTnMyeW9DZlNXM3RhSDk3YkxlM1NzOWFFQkFfX2h1WC1vYlNhbW91eHpZcmVSbDh4NjBVaW9PMHBNckhELW1WcXhkaGh6TW4teWZNbk9xbS1YdWVMOXF1ZU9ka2k1aVJOLUoyMVV3MFp0WnNrQVkyOUdDcFJGU24zbU1zM2JmRlN1Qm0xXzZkUnpwbHZ1U2gybUtTZEd5Z0pOalFLWEo5bXpjaXR6bTlpdkxONmRNN2JjWHNReVZORTNWZEZNcEtPc28?oc=5",
 "title": "Leva del narco nutre guerra en Sinaloa, reclutan en 4 estados",
 "desc": "",
@@ -323,6 +522,31 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-26T22:29:00+00:00",
 "seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQzd6dElsS3FlUnp1LVM3S1ZDY3FmV043NjdmOHBBRkF4dnowNzNka0h0dmQ1QVIxQXNBYkpVSkRwSlVmQXI0TmJXR0J2bjloVEN3d0dabXVqU2RacXd5b2NpaTJPYWVIVTFFNkE1MEc2RUVRMnhqSVlQNFc2MWpOU3RBODYzMnpOVXM1a0U4TlJKWTZmaW00OWdNdmlOSFJwc1RTZU9pRGZsZGlod2VCVDlxREkwVi1PR1Y5OGV6WHhlUUZ0SGJNZF9FRnFNMGJ0SE1taVNaM0N5WnV2WUlsMTl3d0hkSWRN0gGDAkFVX3lxTFBSbTN1cnFkVmZQY2haaWcyY2RKS0VoQTVTa2s0U2pWR1oxdzI0V1FpOUFKVHlzYWxsWjctVnQzWkZyb29Va1hUaWQ1OFFyeEE5NGU4eTlkV2dUeDBzVy1qMERMeTZaWVdJQmRPUTViUEFQWmdVb1gyT2EtRFFhX21HUC1zanlXWnVYcjhwb0RFU0ZRNzFveFdTaWNYOFhsSzJZbXZ1Y09NeXA2d05ZNjNmY0JzUTJqOGhwQlpVM1hQbHdIRVU4VkFNZ25ZOW9sX2pTeFVzMC1hZmJNNEJqS0ZPY2YxLW0wbUVyZ2lpV0xDWFhyUW9uOEhqVnB2Z0FtNmNWeTg?oc=5",
+"title": "Mataron a tiros a un policía de la Ciudad cuando salía de su casa en La Matanza: hay dos detenidos",
+"desc": "",
+"src": "Infobae",
+"lane": "local",
+"st": "charged",
+"x": "",
+"pub": "2027-01-01T15:45:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdU1FTkp2dVJpODlIMG5KeUFCVGlqSmpTalFmMDFTYWZXcUpTNW5WOVdJWnFlSVBuVUxaN2VIMUF1OUlTWm9BUVFMN19WRWJ0ZFpETWlFUWIzZG1udVQ5aGlRMkprd1dBcnlpeHdaeGxYMWtLZDZyOXFocnV5eW5yd3M3UWt4S2VXZDFCX3dhankwZGhUQkhMWXFYNkg2UXdHc3pMTXZISnFJSnBUNHctdDAwUW9JdmdhdVJuMENlTGotcFU5MjNfNERYSksxVUQzaDJaWkdOQ09yS3UyNXp3dkxDUUJrLXRpS2FF0gHwAUFVX3lxTE9ObjNDWGtzSFJiMDk1cUxPMGJpdllKRzNSa0lJMktzOG1ya1ZzdHczN0FxX0tCQk9NODFmelFYeTlxb2lTc05aTkFfWTgxZzhadk1yb1hjTmxib1FsZ3BDTVpzTHlQTmJJNF81VWlpQms2SG5KRngzVkdvdVhmVzBVTGdET25uU1FjdTQ5VGVNcUs0YWZMNG84S2JWQ0dWQkRyZWV2aVI2RC1yVFhqNno1Zzg5MExkNkRHNlh2VjZjMl9tRWJqWlVCR2szVV94dzZVVkowV0JQeGpsWTlHSzBkRmdBMWZWcWJlaFAtUXZUMg?oc=5",
+"title": "Desapareció en Sonora tras una supuesta oferta de la CFE: Cristian fue localizado y detenido por un ataque armado",
+"desc": "",
+"src": "Diario del Yaqui",
+"lane": "board",
+"st": "charged",
+"qs": "JAL",
+"x": "",
+"pub": "2027-01-01T15:32:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
 "day": "2027-01-01"
 },
 {
@@ -361,6 +585,18 @@
 "x": "",
 "pub": "2026-12-29T20:28:34+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORy0zcF8zYmcwRUV6VGFLSlBkOUZYblRPWXctVDlpeFIzQ1dCR2lvSnJpYWdBaEtiNWhCdU1RcGRPN2NvTHp6cUVYQUhqYmtRc25zdmVwbG9rS0s3U0Nwb3ZWaHJKdlpkSTNKNWZfOGxMbEtrSVRsQzM3RWdIejN0SEVQS0FKWC1GOHNlNmR1Rzd1TFRJTTNWQUtGSm5ZYmJLZXhNSFNwbE1RYjFtNThFOU05SmloRTEyOU1RV2RZeUVJOG9ZTDFUSzRZN0hNM0NWWno0VG1LT29Vc2NMdFAtczJMN0VxNXdfVHYtUUlkZDVQcUZaNzVKNlRIRVZrZ9IBgwJBVV95cUxQMXhUS1lRNkFOcDdVeS0xVHl4c2dQVU8yOVFmb1Z4LXc1SndxR2EycXk2bktNWTRaa0xnRFMxczkzRGRaOVlFY0Q1dDZXc0dMQ2g2QjdEdDhxS1U4Sl9LLUxRUHdoRzg0Vmh3UDcxeUtfdjU5WVBac0xILVB2OHl2N2xWa2FLenZuNEIxQXotMlFNR0pNbkdkSHBaMjNCVnJCeXg5dHc5Y3JkblBhZTVBYldRQnkxQ3FqRjJYckVQYkZnMXU4V25xQTQxV0xDV0tMb1BqdVpSNlNlQlZuTmxuREp5eFQxUWRkdlVhc2RUZllDbXJodnhqU1FKWkNrTHpIMm40?oc=5",
+"title": "\"Pasará el resto de su vida en prisión\": Director de la DEA destaca sentencia contra \"El Mayo\" entre logros de 2026",
+"desc": "",
+"src": "El Informador",
+"lane": "org",
+"st": "convicted",
+"x": "",
+"pub": "2026-12-31T20:25:13+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
 "day": "2027-01-01"
 },
 {
@@ -453,6 +689,18 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVXpyOTBHQmxPRWJfTW9IVVp3eHZqb2V1SGZhYk5mQ21ES2xyWGRPUW1mY2lrakNNT3BTLWJYU3RITkNRQXh2Q0ZYd1VVQzV3dzYySWQwSWVQb1FuS1FTQ1phZEk2VEtMcEs2U0NNbzNZZWZDa3pnbXJIOWJ5d0VXV052Uk1PS2RHQlJpcEstMGhtNGI1RndNUEtmekZfcG8?oc=5",
+"title": "En 2025 pasó las fiestas en un centro de ICE. Ahora creó una red para llevar libros y cartas en español a migrantes detenidos",
+"desc": "",
+"src": "CNN en Español",
+"lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2026-12-31T13:58:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVllQQkxBTTFzSHdBX3RmTFhTcFYxa1BZOXQyaUhYMWZ3am1iaEVCWVdzeG1KdE5ZT3RpTFhldzM2WXpvU3A2OF9qQUZ1NlhzLTBfdW5FVEcwa2NNZmNWTGhkOG1HeHZocDRSaGYxV3AtMmxpeUhPaURqaWgzNHFrak5GVkFaUFJyWHVpTkF0VTg3TG1kdkR2U1gwRzd5eTjSAZ8BQVVfeXFMT044U0ZkZGJ3ZDk1Nm1OYzZNVlR4ajR4aGMzNjBpS0NKLTEzZ08wTk92Q3JMdXVjcl9WMWp1aGZac3FvelhzTHp2YlpsblBqbEx0UGlfV2c1MTBmb0tDTzN1VmFtemhScW1KWERsSG1seVdYRWZrUU1TTXFlS1JJbGd2d1J3aHBUNDlNVFc5M0E1cEZYMFVDS2JwUi1MQVNZ?oc=5",
 "title": "Policía ministerial mata al escolta de la alcaldesa de Ixhuatlán durante cateo por caso Roxana Guzmán",
 "desc": "",
@@ -475,6 +723,18 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-28T21:33:45+00:00",
 "seen": "2027-01-01T08:56:22.407383+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWVFqUEw3dUFxZHJseVhLeVRCMG1GazlTX3pYaktzZ2FBaXB3LXhJaHA5VkxtRWhQT0pFdVJSaC03MGZmeHZKdkw1Z2RtamN2amhIdWptSnBFRDZkc2ozN2ZURU9WME5GeWZ6MDNKQU55elptUm55elhsVjVzemJrTkdxdE8wbEhJeG9xR2dYWkI0emc1N01vZmlGMnh5WDZPZU00?oc=5",
+"title": "Vinculan a presunto feminicida en Ixtlahuacán del Río",
+"desc": "",
+"src": "Notisistema",
+"lane": "org",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-31T16:03:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
 "day": "2027-01-01"
 },
 {
@@ -588,6 +848,43 @@
 "day": "2027-01-01"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORTc2YWRuWmJFZ1g3WmRSbDBaaTVWVXZ2bVBla1hPVVk1SlZ0dlNpUzVCX0lZM0VpZG95eEZvS3ZyalFpdlpSOXhGbEZRdF92OXdhRWd2MzNMeVZ0bUhMMlBUcmhUSnlMMW9IazlnLTV3S2dQb2RqOWdKU05lcmpwRml6YjFzZDhFeFlSclRscXJEQzRkYWNwX01rb0JPWkF5YUhheGU0TTVkOFFXLVlPTk41dVdfeE95N2pYYQ?oc=5",
+"title": "Fiscalía obtiene sentencia de más de cuatro años de prisión contra acusado de asalto",
+"desc": "",
+"src": "emsavalles.com",
+"lane": "local",
+"st": "convicted",
+"qs": "SLP",
+"x": "",
+"pub": "2027-01-01T16:27:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdEZkQ0FhbDNobzZiYVJTRFo1S1JEcFFXZm00MTdaRlpsdEx0XzUtbGJzM1F4dzB3TFQ4dHBGbE94ZFhVV0JsOGFXNXdvZ0F6WTlCNEpEbXd5WlREWUtqSWthQVRPVWNzQXljTFJQNU9qYUZPVGVBWXlacmxwNms0eXppTWdpbGhhVDIxMEJtNFhQTDhYYUNfeFhkSmFtRHAwbU82RWM0WHFJckJLZkVRSlEzcWxQV0hnRlYyV2JB?oc=5",
+"title": "Justice Department deal clears way for more Texas border buoys",
+"desc": "",
+"src": "NewsBreak: Local News & Alerts",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T08:00:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU05Rd3NJV21hc2RYTC1jeTdpTkpnUUVUOVo1a1Jvb0dwcDFTbHpsM0YzQXVWQ0FCckNzYkhhMjRtdVg3SzhMaEZ5T3lNcEo3UFVTYjB1YlNlb1NRVksyZVZEdFhSX0JOT1ZBeEtPOW9rSjJHX1A1WElXVk9zVXpXVTZ2YmVYMEZZSnpRdi1PbHIzMVMtLVBMSGMtMzV5T3VVR0hzd2pfZmM0VmtiR09WU0tEMl9MSzJQcERLTkR5aw?oc=5",
+"title": "Mexican Government Sends Even More Soldiers to Sinaloa As Cartel War Rages On",
+"desc": "",
+"src": "Breitbart",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-01T05:26:46+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTWcwU0JiTTZOUWlQRzU5Qmo2cU1ScmpYX2phQ1h0YjdVblJtQ0dBczdkMEtFNWpMcDViTk45RkdxeFpaU0tJaHRzOTk1OTA3SFpReUpyVjdxd0U4UzZqQTlGNTAtaXlZWXllVDBkbnFXRHZORVgybzFVbVRDX2lmUldjd0NvZm44TUVqVjNCLTk3dDA0bWF3MmlQNzZIWnUzTTNFc3VEZUpWSzdSN00xdDZEUUhhUTdrWGgwWEFWMGw2YlVD?oc=5",
 "title": "Periodista detenida por la policía de Galindo durante el acto inaugural de la obra",
 "desc": "",
@@ -697,6 +994,30 @@
 "x": "",
 "pub": "2026-12-31T12:50:27+00:00",
 "seen": "2027-01-01T12:58:57.251043+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.infobae.com/mexico/2027/01/01/andrea-velez-la-mujer-que-le-conseguia-modelos-a-el-chapo-guzman-y-lo-hundio-en-la-carcel-durante-su-juicio/",
+"title": "Andrea Vélez, la mujer que le conseguía modelos a “El Chapo” Guzmán y lo hundió en la cárcel durante su juicio",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "Sinaloa Cartel",
+"pub": "2027-01-01T16:12:00+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
+"day": "2027-01-01"
+},
+{
+"link": "https://www.infobae.com/mexico/2027/01/01/del-reclutamiento-forzado-del-narco-al-envio-a-la-guerra-entre-rusia-y-ucrania-la-captacion-de-mexicanos-para-el-combate-que-se-destapo-en-2026/",
+"title": "Del reclutamiento forzado del narco al envío a la guerra entre Rusia y Ucrania: la captación de mexicanos para el combate que se destapó en 2026",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-01T16:06:46+00:00",
+"seen": "2027-01-01T16:52:50.547572+00:00",
 "day": "2027-01-01"
 },
 {
