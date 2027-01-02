@@ -26,6 +26,21 @@
 "day": "2027-01-02"
 },
 {
+"link": "held:0c7e3f7b64bf03b04552dbdd",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-01T15:48:17+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "held:3c751c16f457d26ce637c529",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -38,6 +53,21 @@
 ],
 "pub": "2027-01-02T07:15:17+00:00",
 "seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:83b0b64773aa6a56f431e02a",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Homicide"
+],
+"pub": "2027-01-02T16:33:57+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -69,6 +99,22 @@
 "day": "2027-01-02"
 },
 {
+"link": "held:9ce338a7582eff638a357cfa",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Femicide",
+"Homicide"
+],
+"pub": "2027-01-02T15:33:02+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "held:ade8692036a3f791b5b06ed1",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -97,6 +143,21 @@
 "day": "2027-01-02"
 },
 {
+"link": "held:b4a59be8d7a34d72910b16be",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas"
+],
+"pub": "2027-01-02T16:14:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "held:bac6e3e8c43545bc80231c1e",
 "title": "Ficha con datos reservados",
 "src": "",
@@ -122,6 +183,21 @@
 ],
 "pub": "2027-01-02T05:43:00+00:00",
 "seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:c86fcc865bd30a783757c1ae",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Homicide"
+],
+"pub": "2027-01-02T16:38:52+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -256,6 +332,42 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOM1RHOTV2dHVQUk5zRlktRDVSMzhQZC13TTVlNWZvaVZNZXBzZnV0dk1ZMUFQN19NcDlWQTI0b2FVRGRHb3kwZ09WMXhBX1pwRmhvbVM5VVhNTDg2dlR5elE0Q3JOU0d5YzVoTlB5M1JqeDZlU3hsXzh6WFpPWExCSXM0bFJ0X3d1WEZMWUxVejY5RmNpb1luREVZQnpRcVpkbHdDTHhyN2FUaXAxWnUxVzQ4aEd4N01oNlc3QWVHdWJxYXJmaHRINV9SajV6S3YwR0HSAdcBQVVfeXFMUGVFOVVma0VtYmdLa19udWFkYjJUcjJ0RDJjUW5hcm9QYy0zYkc4SG1QQzVKVHJ6T25xRVJzay1SV0hxZThTMWRaM3ZjWE1pY3B1cHFmTEV3VUhDTndaNlZCelJHVERXaGZGNDI1VXlQN3FFaUl6WjF4dTdDNXJYZjZrYWpjcW1GSkFiVS1xZGVHUEZkSTdsSWJYNEgwRHNRWGZkMmYwQmhjXzh0d1BlVzcxbEpfOEpSTl9TZHFYMWt4N3Buak1MOUNLeW9IanNHdVhaVF9Mdmc?oc=5",
+"title": "Diputado Gaitán pide recuperar dineros de la corrupción y cuestiona falta de avances",
+"desc": "",
+"src": "Telemetro",
+"lane": "state",
+"st": "alleged",
+"x": "",
+"pub": "2027-01-02T14:31:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOMEVMTzdPenFkMG5Tdi1uN1g2TVJ6eGlhV0F5YWltTUdTc0ZENUYxTkJfSC1XUm14NkZ2NHJxbEpfN3hNRHFZcUVtVWdMSGNDeGJ1MVpzelpIMFFZWHo3ZHpZYzBNRGRDTGNLRGl3aTJzU2Z3SHZVbjFnRXo0ZUxsandJUEJkUXcySmNNTnhGYmRuWXdmbmFacFNxRm5DaWRTTXZxc0JKWGtOVjhWaDNhd3l2MnVNZ2pyeUwteU92WldQNk9iNDhLUHFxZlRDS3NNRHc0?oc=5",
+"title": "Georgiano admite lavado de dinero en fraude a Medicare por casi 3 mil millones de dólares en EU",
+"desc": "",
+"src": "Sociedad Noticias",
+"lane": "fed",
+"st": "alleged",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-29T08:25:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPalQ1eEFqYUtVWENnVkg3THVmWkxNVzVfeE5aMXpDZUpRUUlzVkxPNEM0X3htazJVc3ZNMVVKel9xWkFNT2puU3JDX1JZQlZrV0h6M2UwS3VmMXl1ZXVtUGVfZjlQX1Q1cTNGaklPN0RTQUx1TFZFQ2RqVTEtY2FFd3p5cWdOeTdIdGZRd3llSDJPaEdySmM0U1gwRTB1djhfZmxvNkNnemJlSk55cnVHeEpjZEViaDR0SkprbWVCeDEwLURWa0l6U25EOHljaFg3NVpoY2pDbznSAfMBQVVfeXFMUE9XMF9Gb0RHRFVnUnpsa0xfeGZIamZ6TmUxTGpTOXhUZkFPOEEtX1c5anllQnNXT3l5b29OVlBXaWVfU0JPVU0yM2RGREptM2dkVXBFWVJuLTBka0d2WUFmQ3NuaVJ6SC02MVQ3Vk0tVFlaUkktWWJXbHFSTTZ6YkFPanhXMDYwTEJ2elA5MG5UZF9WSThXbk12VnRxb01MLUtoTHR5M3NyRG5JanlKd1dPZnJ5RTAtLVh0dEhyZzFvV0gtOXdfbHkyelk3a1NCY0N2T0lBSWVpN3RLUGNac1JaYm9jUlZQd25ZZTlBZEhEWkZV?oc=5",
+"title": "Huachicoleros vuelven a perforar los mismos ductos y elevan las pérdidas de Pemex a 23 mil mdp",
+"desc": "",
+"src": "El Imparcial",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T15:28:32+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNSUhYT0VlRWpCY2NTbFpTQl9oUVpTc25tQktJTnhZOXY0WkQtRnUzLXFGZm40SDFaSDNVX2h2Zy1DTzl4c0Nna3QzajlNM3J2dkZ3RDRfd0FsdmFvMHFHd3QyY2JEM0UyQzlCVEZUS3JtSXd1SWlEXzlxX1RkRTFDRmplY1VVd2lkdnZnQk9DVWgwLXpEOG1CUFBBV0RVaF9kaXNXTTdhcUpVRVFtc3dBRTJ1YmNYYk1SZ0tzTWRmWHFSc2FyYUI3X1RQb0pRd1ozdWRwQVhXMkl0RWvSAeABQVVfeXFMTkwyZVFqeUs0ZHIxNkNQNVFaQzQ1bE51LU45a0xfNzlYUThLSlZMSFpYVlBPaDl0N2pGbnhVeTFINnI3RHdwTmhxbE45dG9GYlE2SnYtQ2thMWtEM2xGdmRpYnljZ1BUTjM0MHM3LWpwb3NWZEJnMmxMVFl4Ui1lUkhQNXhKTnpQZzkzb0xwTTBIejFLbjlPV3VqYjRMTmNwUXBzTlNUdUVlT2NmVEJkQ2wzcUhqVzZ1aExPbDN3ZW1tYTk2WHJxWHROWFBseGZvcDJvTHdRTmxBeklEdHc4ZHU?oc=5",
 "title": "\"Mirá que es chiquita\": militar fue condenado por abusar de una soldado voluntaria en Gualeguaychú",
 "desc": "",
@@ -265,6 +377,31 @@
 "x": "",
 "pub": "2026-12-29T13:20:00+00:00",
 "seen": "2027-01-02T14:17:48.135719+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOQUEyN2piV3ZtWHk0Nk1oMVdKT3ZwcG9FVUdrRE9nek4xQ0hhSGl1T054RHhQR0NwRmRXOWVraFFEZ19zQWdXN2pYYzFtZWp0VTJDWUxzVFlIcWF3VTdQc1YyemI3LV9uSzlpMDZ2RHltbVhkSHN3eUZielpuVTFYMkp2V0FoZElBYnhhS0N5LWNjVDVwODJuQVAwZDdEQXhiVE1sRlRvSkpET3V2X1o4ZTJwcE54NTFPa1RMMnNCWDRURlE1c2VsdkItVk1mbjRaaFBsM2JJMTM3cEU?oc=5",
+"title": "Detiene FGE a tres presuntos responsables de narcomenudeo durante cuatro cateos en Morelia y Tarímbaro",
+"desc": "",
+"src": "RED Michoacán",
+"lane": "local",
+"st": "investigated",
+"qs": "MICH",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T16:23:18+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQLVV4aUctUjc5MXFtaGc0NW52ejVhUDVBYldzRWFHTFFSNnFlUGRCR1ZtcmNUckhveXRrMm9hQjNVNmp3enItUlo3amRIcGRZM25tRU83UVVLY3Q3bkVZYkhDREx0NzFVZGtUc3JnMUdYaGZOdUVreUxMQ3AybWNEYmRLZ1dEY0lZSkVZZEYzSVRCUXpJTE5HSHJKaXNuTUJmOXNFdk9XcDYtczFxalBuVE9DWHFKVkxZWllXQWZRTFBKR25VeDlEaTFwOGhMbGx4RW5BbXJOWkdGZkMyd1J4NU1KcE0?oc=5",
+"title": "Huachicoleros repiten perforaciones en ductos de Pemex; tomas clandestinas persisten en los mismos municipios",
+"desc": "",
+"src": "Sociedad Noticias",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T14:25:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -280,6 +417,18 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQ1RtQkhsOXJmMTVEZm0tMEJtZ2RvSmw5TlIwRy1RRVJPSjZtZ0RwUTA1WlEyRnd1bmpFZ3dwT2taTWZoMFo1U0ZzR0hLOWFReGhiZlhNSDIyaDVNclFjRXlXc25oWHk1TDRZY1lmLXBmMURoTWlKb2psaWpvS2xrbjNGOVVRVlltbUxaSzlFakozODVNRkhWS2FvTkEza2FTYURmRV9vTm9GWnFXZy1MRTdNY1V6VGJKV1RlVUJqZkZTTWtyUjRIYkZsWWNHbVVHR05HRUZkM1p4ZVNPcUY1X19RaW80T28?oc=5",
+"title": "Colectivo de búsqueda confirma que cuerpo encontrado en mayo corresponde a esposa de periodista desaparecida en Mazatlán",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMkl0VjNTbS1mTi02WTk3LVV0VnFIOTB6MXFPNzAyb0RvZ1FoczI2Qy1sNXJXcjJkaXhXX0J5QmhzNGJ5SXRTLUtnVTVXaVNmUDZHZGNidmFJWldtdzN0M3hxRTNZZWhKME5HUktxQ2VyQmtWOUxQWTZMWUhwc1owczVsTmg1VWx1R2tka04zYnVZdVN1Z2ZrTE93bEhwSDgta3NRZ0VucGVqZlVJZElWMWNRS09lSWpvNTc0aVFMNkw3cEpWZGN4S3lQZ1FxQjZFR2l2SjhyT0pQa2kxSGVkMlJnODNxd2pmeHc?oc=5",
 "title": "Adolfo Abel Villalba Díaz asume la alcaldía de San Miguel y anuncia medidas contra la inseguridad y la corrupción",
 "desc": "",
@@ -289,6 +438,18 @@
 "x": "",
 "pub": "2027-01-02T01:02:00+00:00",
 "seen": "2027-01-02T12:53:47.129224+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQVm1pckotZ0FwNHBHWWJFZDVxMF91bDhEdEpvdTdYcTJMN2gydzVyQ3llaExjYnAxR2w4WUFEUTJJRnVVZzdWY2d1cHRxc2M5UjFaUWZkNjVMTnVzN0lDemxZcXh5cnBjZ3pQMnNJTUt6Y1hUdzFBbUtxemdmRUhXdWdsaWtvVWtaY0djc1NIcTlJWmJOXzhBTlVIejR3UGVJbF9kN2ZBUmVNdHdDdVpiVldJSFRyZlFCbnczM1R2UjB0VGpyRFhXd196WENKdWxESTNkREZqR0x1MG40VjBrc1BhNWk2b2N1LXfSAf4BQVVfeXFMTWtNTl9INkpFWDkwY2VIUnY0Z2hjWWd4X2pjNGRJZGE1VWlrSUwzaGZwVlZKa09jcnZQNmowV1NNSUJVX2VKUy0xb3pXRFlKVGpvMV9yb0pGSzZDV1ZXYUpodlJEbHRHX00yOU1LTjh1QWNLb3ZtbktVNVo1OGl1aUhuLWUwNFotRFJoOS1BZ3BoMmtZRzlpOC1FMDlfMkVaQmoxUXZWcTBzSDhnRDFuUHpERFQ0TXRxYVNpZ1ZkUmpUdHgxS1RFai1NZGZvSTJHcFhfRm1Dbjh4dmZ2VVB1Q1lyQlRqcjVnSnZjc0ZpNnhGNTJ1Zmg3ZXBEMHRUVXc?oc=5",
+"title": "Vinculan a proceso a \"Habibi\" por feminicidio agravado y homicidio en Iztapalapa",
+"desc": "",
+"src": "El Universal",
+"lane": "org",
+"st": "charged",
+"x": "",
+"pub": "2026-12-30T17:20:13+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -342,6 +503,43 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zWWV3VFN4M3NFM0FxSzZXeFRzUHpxZEJwell2emlpODVabTNZNTh4bGVSVHlhTklRcUV3eGNrQXRSZnM0ek9INWZJekNwNnNmOXVYazA4bTFVRG9CTE5YWE5TWVl0QQ?oc=5",
+"title": "Fiscalía CDMX obtiene vinculación a proceso de una segunda persona por feminicidio agravado y homicidio calificado en Iztapalapa",
+"desc": "",
+"src": "Fiscalía General de Justicia de la CDMX",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-02T16:04:40+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9waGJEU0htaTl5SXJsc0xIc053R1lmWThtVFI1MC1ISUdUdkxMY05FbW1Dc2JXWXJrcmJ6M1EyaE1TSnhnWmpaUkxqZWIwUXlad0JhYWFJVDRWSnpPOTdPSG5HeHNEOG1NenNlbFg0NDlYYTdW?oc=5",
+"title": "Pemex reporta pérdidas diarias de 67 millones de pesos por huachicol en Jalisco, uno de los estados más afectados.",
+"desc": "",
+"src": "El Congresista",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T12:09:46+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc1NfS1ZtT0RudE4xNzd5dnpvclFSYkg4Qm5YZlZKS2JGUnE0bW9EZ2h1Qjh6a3dvMWRqTkFnVHZCalNhNzFQek52YTViTnpJcWQ4d1l5TE1haW11UDJyRzVEYXdGTzVvYUloTHJCVkU1UkV2UHBsWENNWDVBeWtCbQ?oc=5",
+"title": "Hallan en Torreón a joven desaparecido en Madero",
+"desc": "",
+"src": "El Coahuilense",
+"lane": "local",
+"st": "reported",
+"qs": "COA",
+"x": "",
+"pub": "2027-01-02T14:33:13+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPbVRPVElqdUo5WEhvQ2ZxazJFOE5NNUxqUlZxVWhLdmRROGhwT1Q0UW14M05WZHprRmZZUUpGR3lkRTV3UmRzbDVFMEVpTWpfRTZUa0lYeVYwRmk4RFRjekIyYm5HWElYdkNnaV80c09heXhBMzFJSlJMbVBScXlTbjN0bUt2UXJPVzBxR2cxMHlqTnZQNzVWeUdHRXRKR3dFSEtWZjh3Q1NHaTRUOXQ4RWh0X0tVNWxwX0JlWDJ5RUZDeXVqM0ttNUc4cXVhc1ZaVUg2N0lzaXJBM2xaWWJESmZVd25XUGlBeVo2X0lNYWdNMHQyZUxuUC14NlFyQ1RVcGtN0gGfAkFVX3lxTFBPdG9HWGtwMEV1cERSRkhaMFZEQjJZR1FINVByN3ZpNF80UWdVYUZSOWktWlc3cGRQUE1DTXB2aTBHMnFTVzh5UkFoNUJzZEpnMkxWQWdXNXR3WGhyYk5lOVFrYV9KdFVSOVFzOVBBVUtJbmlVakltU1BJTXdNcUx3OUg4aHhoUGJLeWMtMXRESG90RktGSWJudXdSQ0xwUmhNWmpZQVh6dFNfRWRJX0lqcjd3bUpHbzZCSjlQano5cU81WExrVEoyTE9lVHRlQUxOem5rTzdpamh3RlJBOEhsX0NXa3otcFFfMUJYVm9RTUN0WmQ4TmdXSTVRRW1KQ2pnWlZjWVFzbUhwek8xNG0tWTlUQXNJTWFwTUd1SlFn?oc=5",
 "title": "Tres detenidos en Vigo por montar una «narcoboutique» para más de 20 clientes que fumaban drogas dentro",
 "desc": "",
@@ -378,6 +576,18 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObXM2US1uSVdxZE5SVDFrbGRHYUNjSTZVWnRpem9SdXVUdmtneW5Sd3VTWnhLck16eGZYVW9kMnl0UlFaUGVacng3M19mWUVhZ0c2bng2WE4zaTJyRU1LWnZNeFhuTTByQnltczBoWGlsaXgzVS1UT2pOUXJZUVA4bm40M3RJOVZWT19LOXowQQ?oc=5",
+"title": "IMPUTA FGR A EXGOBERNADOR DE GUERRERO POR CASO AYOTZINAPA",
+"desc": "",
+"src": "ECODiario. Zacatecas",
+"lane": "fed",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T11:50:12+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXp6Q29KelVCZFJFWWFRcW1uYzFFYXp1cXBlQ0Vpel9EQjQxSzIwYU1Qa25lX0hpUlZnSm5YaHZSamlRZThjY3FXU1d1cFZhQndMdlhJMm5CT2Fic0JOTERYVm1SaU5NRmhMaTZXS2VQTUNmNVZubU02eWRETHo4REsxZXpTczdSRDNBbGxYWmk?oc=5",
 "title": "Detienen a homicida de funcionarios del gobierno de CDMX",
 "desc": "",
@@ -404,6 +614,19 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQkdET05McTVTVEFnRXc3Z1FGT0tJQW5yYV9FMjMyeGZidkhWbFdNUkY3SkFHalE1SkwwdHlZcTdBMDBZcE04UXBJSzNyY0VDdWxjRTBocHBaVWx6SWh2WmlYVjZNSjF1QVBENERqcnR0YkY3SHl2b0Z6MUlpMVB6QnFsNm85dVVKQ2stOWx5OFMzbHfSAZgBQVVfeXFMTlVXR2t1djF3R2VUU2drMGZtNG13SlFvQndHbmxleHQzTTFSUUhqQ2lZSzE0blFtbzhMTHhjUlVaZUVkSE5jTTFSU1lTVmRCYzdDWmgyRkZJWG9VX19GS3hZRVFiUjF6VUJjVk1ORThkQkhlM2p5YkZSUHdFc3NyTWpHSTF5QVdTd2xTZEpKTXpGdVVpTTRqNnQ?oc=5",
+"title": "Detienen a hombre por secuestro exprés en la México-Puebla",
+"desc": "",
+"src": "Oronoticias Puebla",
+"lane": "local",
+"st": "charged",
+"qs": "PUE",
+"x": "",
+"pub": "2027-01-01T19:54:50+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMXNsUU1YX1BUdmZhZzJMemJwN0dRN2djaW15YlZid2tnM1Z1R25LVUwyRml5NDlDRGRRWDZsOXNmZEVBVWJfZzh4QkR1NFpJcWQyZkx4bUZMaHh6aUUzeHlVQmZ4RE1ZM1VZZFRGajFOVDNuME1OS21SbUFwVzJCSllyM3BUcE9FdV9rclpaczBjcmpS?oc=5",
 "title": "Liberan a hijo de exgobernador mexicano acusado de corrupción",
 "desc": "",
@@ -413,6 +636,19 @@
 "x": "",
 "pub": "2026-12-31T17:40:00+00:00",
 "seen": "2027-01-02T12:53:47.129224+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVlNJODd1Z2lvRGFzcGFiODBIODRmVksxN1ZFV2FHZEh4OS1iM2FOYWZ4MkUxeF96QXByV2YzY25sQmFJRmNwVmxxOEJXVjcxX2VxaC1jUkZBQ29za2w1Z3Y1VEU5ZmZ2a0pSVlVheGwyZUpzV3JWcGl2VmhZM3dqdmFZSVpxLTQ1bm9RLXlUd2N3dUwwWWpF?oc=5",
+"title": "Fiscalía de Sinaloa reporta 14 investigaciones por feminicidio",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "local",
+"st": "investigated",
+"qs": "SIN",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -441,6 +677,18 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQUmxhWjBvSEZaQ1pmT0hEUGZGQWtBajlRNjZvZFNWMEhnSENZSTNOQURreTlfWVRwUEtJbDRSbFN2cm9pZWRFRmtoRTUzaG45aTNqTkNTZEdESVBfU1Y0blNJeXhJV3Z2Znd2OS0zLWE1b2JWNzd2aF9wclVFSXVlZERaQ1F3YVAwUVBQSDhOaGNBajg4MWFOVF9jTQ?oc=5",
+"title": "Hallan restos humanos en Puerto Vallarta",
+"desc": "",
+"src": "Meganoticias.mx",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-02T16:16:57+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTdZUUtjYUJ5TWZBX1RRTjEwdjFPX0FyUG1PVG9UYW9kNURDTFh1aHFLb0s1b19md0lYMEpDSlczZFMxbGdTMFBIaVhGeWdsSU5jdTBXQXJhQVRxUkhEQmUwNkVzQVlMcXpGZU5kV3JYZ1hualdmSklVdXRVZEtDYXlhYXhBTEdRbklKZTJpbzdQd2FZR25fdnFtamQ?oc=5",
 "title": "León aumentará 50% el apoyo económico a personas buscadoras",
 "desc": "",
@@ -450,6 +698,19 @@
 "x": "",
 "pub": "2026-12-31T19:41:05+00:00",
 "seen": "2027-01-02T14:17:48.135719+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS3dRMzltTmdNdzU0ZmtMbENlcnFEMDh4NnMyV2lEWUczLUV2UzRtb25ZU3lfY1ZzUUgyZTN1SERubjQtc0tGMWhwcDhOakNMU1lKMkxpUm1NS1h5bkFKWGxRTEVHaS04RUs3TVJyRGltSjhBY1FiRzNPeTI2TGswNHNnTDN0cWl0MElvLXFTQ2NvTkVTQ1RKY01FQ3c?oc=5",
+"title": "Fiscalía de Sonora Exhorta a prevenir la extorsión telefónica",
+"desc": "",
+"src": "Entorno Informativo",
+"lane": "local",
+"st": "alleged",
+"qs": "SON",
+"x": "",
+"pub": "2027-01-02T09:05:32+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -477,6 +738,67 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeEhpdnFLSUp2WlNZNVBjUWNoMWNPVmdsV09TWllyNXVmb3FtNnBXTkwxZmhkQUV0TWVWeGwtODgwSUpIZzgzLU9wMmgteGhVbUloVGVpTXNBbHlXcjNCTDV3VjVYOE5yTEFHSXlpQW5oaVlWeGFhQjZYNGxIUVhXY05KbnZweXJCV2NtTFRCaG04VUk2RWVSZFJ1a2VvVm520gGgAUFVX3lxTE9lLVRPa0ZXS0xDWjV4Q19ZQno5dnhKMWRFR0hFR00tNm9zSk9hQVI0bjZSWEx4M3JQa1Zta2pIT2w1R1B6X0pYcG0zR3VLQkljVS1NVmFwc3JkNWFZYUZuNFFKbkpOdXMzTWFQbGxjTTA5LWlsM3ROdzE3SFpiVVpYRm53SlZtN3p5emgwSERPTFBsemE0RENPa2M0UzJ3ODE?oc=5",
+"title": "Cuentas congeladas por la UIF: ¿Qué significa y qué no para Samuel Gar",
+"desc": "",
+"src": "MILENIO",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2027-01-02T16:07:09+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcW9fN2cwaU5HRGFiYTRNekx1ZzVzc3h1cUFBV2p4MFNvdDJ0Zkc2SW1GWWVMaU1JR0FwUnpaOGdsYWs1WmUtX3hoMkNqdVE2b1VxZmZlQU44VVZFX0VCTlJodFVrTDZ6UnlyTDZzQTV5cjJwUmw3OG1QczhnWjhOa1d1RHQ1dmNKTkFQc08yLUdIZ0RGODBIZEFnQ2NpVmR6?oc=5",
+"title": "Identifican a un hombre en fosas clandestinas de El Verde, Concordia",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYnNaRjhaandxQ3R5NHcyN1hLWTRCbDRPekRqLVh5czdtOVAzYmNvbW02OUEwaFQ5M1dMSmp0aHVtSElKbjJuYm1jTG1Bb3psUzBzbi1Qd1dFRHFkZ3pCMW9fc1Rsc1RGN3RkdmxIaGlrYUQ5WWcyT25xNGt0YkZOM3pFRUZMZ2pFd3JTVkpxMW5MYUxvWjRvWFZjd0p5cXRJekhINQ?oc=5",
+"title": "Elecciones 2027: 19 mil cargos en juego y un INE bajo investigación",
+"desc": "",
+"src": "PalabrasClaras.mx",
+"lane": "board",
+"st": "investigated",
+"x": "",
+"pub": "2027-01-02T15:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUkFFYjY4RmVIWTdNUl9najFMNlh6dVh5M0ktOURJcllFRmNOM2d0RTVCZlVobDlmeGxUT0ZQQkRMMzhOTFU0WlFXSk0wR3FYVHVMbGtPMXBuU3Zja2pFb0tyLWZvQVRjZGdkRVFoV2x3RVRlUjl0aENrS1RtcndQZlFNQk5VSG00ZUNZakNJT2ZkRWNLMWxZcjN1eFU1bGdXM0UtMWp3?oc=5",
+"title": "mensaje narco y cuerpo decapitado en Nacajuca 2026",
+"desc": "",
+"src": "Diario Presente",
+"lane": "local",
+"st": "reported",
+"qs": "TAB",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T14:00:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVENQc3pZeUhVY3BVNnFobElBZXhTTGptZzQwM1VlbmpZdkdDU21Uek5ZbWlNYTNnRnJqQkkzOTFYV1hZNTZNZ0RyTTRqb193eDdjaEFTUHZZbGRmTE1BNmhvT1JkYVpVd0hWM3lCd2pCQmc4dlk5RWhxRzhVU2dNU0s0Rlppa3BmSTVIT1lVTzZYbll6ZGIybERsOTFIajM0RXV6Z3Bn?oc=5",
+"title": "Hallan 55 fosas clandestinas en ejido de Viesca, Coahuila",
+"desc": "",
+"src": "El Horizonte",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-30T20:33:05+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN3FHMFpadENpVVRhaXJCNDJoNUhpTkFaM3lRRnZTeEhlN2Q3a2ZQV0QwNERZUXpvaEZRY2x6VHZqTTNwcFN0NnFxdEhGOU9CRDUwcXMwU3E2M01seXZvQlExbVlWNVFWTGhqSmhJT1l2VHpHVUQyWWhuNjROdkZNU3hTYzdmQUFlT2U3dUV5WlgzRGpBTmhGTGJhVEI4bkRNazQzOHhn?oc=5",
 "title": "Por la posesión de 1,700 pastillas con fentanilo lo vinculan en Tijuana",
 "desc": "",
@@ -487,6 +809,42 @@
 "x": "Other / unspecified cartel",
 "pub": "2026-12-28T01:30:00+00:00",
 "seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOSGFBS1hUNjZNLWdGOXVoNVZKR0FZcDdzdlVNZUhDT3A1TEw1cWgtZy1wdFBQQnhGRmdOWVhmNkNQdVFraXctOWpWTS1jWk5UWXd6dG41a29DbUVwS2VuRzJJSlFvN205UGFCeDVBbGhyZmFFZE4wZ3NlbU5DYS11SlEya0xLd1k3b1RwRlVxVlRzRUZsZTlBMTRPZnlLY05RNTZzdG9pTTlWQm9WUWhjOE1rem1pMXNiYWYzWURWTGVoSGwzUXpreFRpN2FrVUJEaHpOWXlqeU5DVUZaNUpGdGZSRFMtUW1VejlQdFU5TmEtcEFCQjZmdnk2UzFXb2JuZW95aGhiUVdGX1cyczdVcTc3dHdCeHphbnF0TkZ6WDkyUFhVRVHSAasCQVVfeXFMTURZT0p1M3lhSFhfbWpOdXJKWHM2Zm1wbFAzc0dqVk9TSGlVY2RZblFiWVE4TTNwczRORW5IdzJJS0JZRWZXNGZQeFZ5aWJYcFBEaTd1dFV1UVB3VTJUSkdDSUczVzRoLWt1d1FxZGduX0dDcFBxOWUwMW5IaTNXZ0tmZmZQbmVXRm1JdXBaUlk1dldPWjZwRUppUTg3a080WHhNRjc0VDZmQXo2amhMdEpfUHZ5ZFduTTY1RF81TGgtSjllTm91cHJseU9oeXI4QUlWLUdLNk9kckh6cWhjRi11NGxRcDl5WVIteVgyWHR4QWpEUlQzU3djMUJqc2F6MXpIbVUzOXlNZWRRbFBWWXBseWdRc2ZPd29CV09NSDFGTW9qRmdNYTRyYVk?oc=5",
+"title": "La Inspección de Trabajo destapa el fraude de un empresario que deberá pagar 359.701 euros por no dar de alta a sus empleados y pagarles por debajo del convenio",
+"desc": "",
+"src": "Vozpopuli",
+"lane": "org",
+"st": "alleged",
+"x": "",
+"pub": "2026-12-27T15:00:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRDZ0R0RyZ29XSUdIM0VRdnIyZlM0TEZCQk1Va1BhQ3lzakQyTURUV1Z0ZFRuNHM2dDJzTFpCTERWZDRZTTBOUXBXdlZXZWJPbGR3UUlwS0t3VTVPX2tpaHl5bEE4Y2QyYmlGRHNFTDB4cHFfTnk2dlhMZFVuclJRbWNCendDSl9pM3oxcTJ3NUstdk1vNUNMbXVpVHdzNWVoMlB2amhsbnA?oc=5",
+"title": "Aseguran 67 mil litros de hidrocarburo y localizan toma clandestina en Villagrán - NPI",
+"desc": "",
+"src": "Noticias Por Internet",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-02T15:00:25+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN3BPVW9ybjI0R21KdXYxS2dtQmVYSm9lOEVTLURkNzBDcXNDU0N2dDBaRXpudXJVaHNEODFoNG9lc0dFeFA2b1JoQ2Rra1lMN1dMTmMyeDdUNlJhWlZvU1hXLUJmMjF1bFVqeEw5NWhzRmpmOTZHVFJfTzhxR0ZWdTRCcncwQk16SldWU3A1M1lybjA2S0I2bl9pVnpmbnZ3ZGVhT1ZILWY?oc=5",
+"title": "LA POLICÍA DE SAINT PAUL INVESTIGA UN HOMICIDIO EN MACALESTER-GROVELAND",
+"desc": "",
+"src": "El Minnesota de Hoy",
+"lane": "org",
+"st": "investigated",
+"x": "",
+"pub": "2027-01-02T13:52:30+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -527,6 +885,18 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQy1iX1JGTnNObTRaWmVBZnV3Rk1PSzUwWmFVX09LTEs1YTV3eGUxc2RaUzdMUW82cllnRVZOSENYSVhjdWNpOVZHSnMzMTdtY0dKWWd0MnNDWDQzN01fdkhSWllSbU5ZWHA4bndJay1fNXQzRjRoQzE3bWFZdFM5MFp4aE8tX3d6QnJlRFJfeUp0b1ZFVDM1cXpiY2VXYjluMFpLYlRBTWNGcDg?oc=5",
+"title": "El huachicol se concentra en los mismos municipios de México desde 2024",
+"desc": "",
+"src": "SonoraPresente",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T15:02:37+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSW9vQlZIaFRCTl91aHJEdDVXTl9Jb3ZVRFV3VmFocTBBbFM0cjJHbUdOYVExdzNTN0pkcVZHWUltMThMV0Y5MGVPSXE4MDFES0VId2RnS1BzaUZINWtJSWt0RHhZS1liTzNDUmZtM05FWVo4NmRMMHFwa2NUelBHRVNUSi16VWl5LXZMYnd3d1lzRGpuVVVNR0RvZmN5Q3NXMEZFNGdJLWRRd1k?oc=5",
 "title": "APREHENDIDA POR LOS DELITOS DE EXTORSIÓN AGRAVADA Y ROBO CALIFICADO",
 "desc": "",
@@ -564,6 +934,19 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQnV1REpZN2tIWEZtTUZnY3lJUEJYZ252M2U5MkpkbC14Z2dwSlZOd3RXY1ZzdzN5MjdJOGQ0Z2ROZmVGYldod0lzejB3LXJGVk1IUEF6WElvUkhUdHBBUmtoU1NFQ18xVXBETk05dG92d1RCd3N5el9wdkdzR3NtQ1U0NW8wMG1tZ2dnRHlFRXlWOFkta0xQQVV5cUkwamYyLVdIU2plak81Y3EyeFhN?oc=5",
+"title": "Detienen en Mazatlán a presunto operador del Cártel de Sinaloa",
+"desc": "",
+"src": "HOY Tamaulipas",
+"lane": "local",
+"st": "charged",
+"qs": "SIN",
+"x": "Sinaloa Cartel",
+"pub": "2027-01-02T16:15:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHdab0xOZFpUWEJIU0JJMnBBWGF6akFpLU1XQ0hTbGJzMUN5VXFoTWwyTWxQRDZMOW14OXRpZDhGSE5QNVFpNi0zMTJra1ZBMGJxWTExaHhrNUZNWWZrWFZkZ1F1RWlsYTQ4dFNiY0NMQmg3ZC01SERLcURhRDVxcGNRUFNMQWhudWUwRFhCdmxRYm1yT0NJY2t6QzU3YUlid3B4WkdjZENqX0Z6S29ZXw?oc=5",
 "title": "Asesinan a balazos a diputado del PRD en Michoacán. Se investiga a dos detenidos",
 "desc": "",
@@ -574,6 +957,56 @@
 "x": "",
 "pub": "2026-12-31T17:40:00+00:00",
 "seen": "2027-01-02T12:53:47.129224+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbXNUZFc2NFpYUWFXdkN5elBjRHNUS2dDZTJOZ3F6U29wdW1rUHg4bnpnOGV1VDhHX20yYU9RMHZKVzFaV3RzSVMwX1BtaHczS3c0RGtINTBQRDcxV1ZSVVNSQ25CcHhZT29hd21HX2ZuUVNkN3JFNUhRc1lFVUZxUG1HbWowaFlDRUFqUWRWQ1pqcGVyc2pBZTdMTTJOaGJuNUZCVHlJcmQ5ZEtUZ1c3YWc3NA?oc=5",
+"title": "Ataque armado deja tres policías muertos en Pisaflores; agresores y detenido huyeron",
+"desc": "",
+"src": "La Jornada Hidalgo",
+"lane": "local",
+"st": "charged",
+"qs": "HGO",
+"x": "",
+"pub": "2027-01-02T14:55:28+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdk05d19VWDFkTXlqNTBHQy1TRlpHREpaX1poSDhoNzU2dlNuVHhOT2p1c1NUaFE0WnNLMjgwVnpBa2RlOFFFbHczU3E2VVRVMTVzdmdXWEFSNHRQaTJzZVdvVkpaWlFaTXE1aTJjRUFyTm81bEU3NHhVbEdPOVRONk9IVVRkMkR3UnFXVWtVS0JkYkdWM3IwLXZfeS1uNVNHSFdTc0I4WnZ2VjFPVkVjMjRGYw?oc=5",
+"title": "Detenido por narcomenudeo sería investigado por homicidio",
+"desc": "",
+"src": "MVS Noticias",
+"lane": "local",
+"st": "charged",
+"qs": "NL",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T15:11:34+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX0ZzNjA5R1o0Mng2bHcxYXlOZUtMVlA3eUhJZlJmTTJxVjM4c0hWaDFvQ2hSaWxRYUpVNWl1Nk80UmRQVTlQWXQ3eDNENXBsMUJFc1NTckM0SGVTNTY1SjQwOVdQYkxJbzFrb2hqdnNmMGdZTDZDUVl2bXdvNGFJTFdPektHalY1cGVWcUR6eVQtM040WjBIcDlwZXJMU0RVaVk4eGs0TFFKUldjeENCaUJmZw?oc=5",
+"title": "Fiscalía logra pena de 53 años 4 meses contra responsable de feminicidio agravado",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWFdEb2NDOXhDY3ZYM05Pd2dENWg0UXlNQ3NHb05LcWFXbTc4SzdWNkZSLXh1ZDh0b2gzUHVfbHhORVBQenVnRGllSGdObG9qbmxqMm5pWXloWDJrMFhnRWJINWk2aF9yMEo5X3NTMDh2U1hjUTRRQkdRWGZOUTZ0Z2NhVENEZDhKanE3UlpCQ1FGN19XTXNRNXFDVlhxX0FzTUlkTHVZX3NwdE9IU21FT0JXN0HSAboBQVVfeXFMT052VGt1a0tKQmsyUzJkMW5VaThuM09aUHkxMWp2ZEFvWmx1S0VIOVRVai0wSzVWRnE1X1RIcVNwRmFud2U4VnZlNkRGV08yNkc2VXJWOEhwVmFBRXRWRkVxckJiR0tZOHdRRzlYZHloM2JwTzh3cEwyVllEdGFacjcwd0hiMU5HenlvOTF0RmhIVjRMREJTelBGWXVlaHB4cFR0MTlBLVBXeTYwNXdZbXR4VmEwNVRJU3hn?oc=5",
+"title": "Costo de huachicol en 2025 superó en 41.6% el promedio anual de 2019 a 2024",
+"desc": "",
+"src": "El Economista",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T16:03:51+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -613,6 +1046,42 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcU5WOGVKOV9udkFCUlAyZF92VDM4WHNHMlhNVThYMENHWk52WGJDYXNIUVZNR3M1Ym82VmdWM08xV01OY3N0d0h3c3lxd3RfaG9IeDBuUWVFWllUZ24xTFBtbG9rRVNyeWdPQUZRVXUxUVdWZldIWW1EV1NlSWIyTzNraGU5S1duR3ZqaC03emI1enBnbjc1STRkMGdZY2xYakV5Nl9YNlpodm9zSDFFbkVvTTN4OVRB?oc=5",
+"title": "International News: Mexico detains suspected Los Chapitos cartel leader",
+"desc": "",
+"src": "Belize News and Opinion on www.breakingbelizenews.com",
+"lane": "org",
+"st": "reported",
+"x": "Sinaloa Cartel",
+"pub": "2027-01-02T15:40:05+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1loTUVMN0RRNWIwaXRJVDhZb3dTTU5telNaMUVhazNZVGJ3WDNTWWNIWTdTRS1sc0RndURYdG5sNVlxOEkxX2dZM3VnWk9EcVdRbzVRSFhCd01DSGhFcGRCZ0FkUXZMWDgybWNqOWlKNF9EaDRjblhTcnZ0RDFOemJIdHNsUXBxVzNIVFRrUU9DTTJPQ3FqQnpod3pzUGlNWjRtSHkweFV5bXFYTDZRTWNoUW1vUnZ60gG-AUFVX3lxTE9Xcll2TzRuQl85MjRMTE1WNkQ3WUZWa1RYa0MzdW1ZRHJIUGplX0dyMnJWQUYxMUhDSzZrYy1sNXNjb2lKN05JR2V6OG8tNHJ1UktOdTZMaThTV3pTalJKbFlaS0hvTkEyQWlWMnYtWkhzMHVTR1VYS1dhbEdOQnE0SndDRWgyeGtoOHZJUGpvZTVXS29fczkwdmszSHFVN3NYd01yY3MwRmN3NWdCLXQ3TkJpSnZkX1Raa20zR0E?oc=5",
+"title": "Diputado Zúñiga pide avanzar en proyectos contra la corrupción",
+"desc": "",
+"src": "Telemetro",
+"lane": "state",
+"st": "alleged",
+"x": "",
+"pub": "2027-01-02T13:47:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmVrTkNZMDY3WU9wOEtSSmlHLVhHbVJNay1oUjU0cTh4a0ZjNzE3UVlYTHR6VzhUcDFzbV94d3BzcEJGSTNlcnY0OWJ1WlFkdGViMzloLTV5WU1pVTI0S0RnY0FCRnZDVmFLNzlEa2ZmVWN6SVZfMnA0bW5ta2hscE9fcS1jQUdnUHE5SmIyR2Etcm9xZXpNUEJoc3l0MnBfcm9jODdIeFJQTEJybGR4bmdEa3NOaDJZ?oc=5",
+"title": "Encuentran a integrante de colectivo de búsqueda asesinada en su vivienda en Mazatlán",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUk5yZUNudVI2ZnlYZ3Nhd0k0R3FCRUIxSXVTMWdXellQRGlzbWppc3ZwbzhPb0hkQ2ltNWFpUWlSTEtQSU9zcThGRXY1RkwzY3JwcG5Yb2p1UnhfZ1lmeVlVbUJLSnNhYUFtSkNRM1dWWTF3b1pIN2wwVTg5TUwwQWtRRUFKZm52LTZVNmVJR2wxWDNneGdoWlpuRVJrVkhvNVRtTzJWc2lHekVST252QjU4dmpCNFBY?oc=5",
 "title": "DETIENE FISCALÍA A PRESUNTO RESPONSABLE DE LESIONES CALIFICADAS DURANTE CATEO",
 "desc": "",
@@ -623,6 +1092,57 @@
 "x": "",
 "pub": "2027-01-02T04:58:31+00:00",
 "seen": "2027-01-02T12:53:47.129224+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQ24tcXFHWmJUenRPU25jZk5HOVJ4N3JwTUFFbml3UHNIYWViZExhTWFxSDUwQml2VE44TnFvdjBCTVpfTk1NYVJ4Z2Z2SFlvZS1Mb3hSc2I1ajMtR2pURXhMaFpadkE3MmlHbXU0T1RjOFZ0dUc2emJJMFNOaV9NeFUyX1RHX2J1VEZWU2Y1VU5iVGstM3dWQ3hnYmhCN05zbzlRT2tPc3QwVk94WHZKS0FWdGsyVDFIc1E?oc=5",
+"title": "Fiscalía de Sinaloa ejecuta orden de aprehensión por secuestro y asociación delictuosa",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "local",
+"st": "charged",
+"qs": "SIN",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaVVKaW52UHpxamhxcTV6dEhJeFNTRjBqQnNpbFp5MGZtMUtCLWd0VUF6NEEtazBJd21RY0Y0bS1iUkgtdHQtU29NZWJNd3JPemtoYmdIcDFQMzlTRC1OcTFYTHNtT3JHNmF1SlhTa2xLOGRxbk55YmdybG45NzRtY0tGeDRidzJCcVJGc3ZmaUY3dmpCR1U5VWpZOTZDX3gtTnpPZ1B1Sng5ZlJMVGRfNWMzRmh6S3l2WGc?oc=5",
+"title": "“Sentimos mucho miedo” : señala Colectivo de Búsqueda tras asesinato de Madre buscadora",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQamxKeWp3YkkxYTlRSmI2VzZMdGVPV2hMeDBybnE4SFpubW9ORFhmcTkzN1F4UWp6WG9hWEQ3Y1ZhdWxFTEdxQ1pIcDJtRm9vSGNDNlVkZ19RNXhHOFU0V2hPXzdoazdmUHNfVTcteU0yZXNuYXRmRWhwWWY5NW0wdWNjZDFEQ1RSajlOZDBOWnd2OExvV1hjaFhiWEs4eG9nNmRmV3FIUy1zM2NFOVdSNUJQM3l0WjdrZDg0?oc=5",
+"title": "Fiscalía alerta por fraudes en paquetes vacacionales ofrecidos en redes",
+"desc": "",
+"src": "Quadratín San Luis Potosí",
+"lane": "local",
+"st": "alleged",
+"qs": "SLP",
+"x": "",
+"pub": "2026-12-31T14:30:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSWZTVXliUHYxdlBKQmhyUW1LZkhRS3dibFZXejAxUU1TWDVCalZCZ1JYZHhKdk5fM0dxYzVueFZQOG9IWS1zaU1zYTF4M0RxYnFDWEd1d1JNV1hnalp3V0t1WHBnOVFKX1RtU1VQQV9ZeGdQRVg3OHZWM1pqRzM4dHJ6M0FUcnFrUXJYazJwUDJKV3ZpdGtFNnpiZkxGWTNmM1RjN0YwRWFpTDhLQW1keTZwNlRldFlHN3FkbmNrYw?oc=5",
+"title": "Inicia Ficalía investigación por agresión de supuesto elemento policiaco en contra de chofer",
+"desc": "",
+"src": "tvpacifico.mx",
+"lane": "local",
+"st": "investigated",
+"qs": "SIN",
+"x": "",
+"pub": "2026-12-31T17:40:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
@@ -676,6 +1196,18 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNjltSktlbzlaNDlCTGVRS25HSU1BREd4YUc3TVUyMk1hR1ZGMTNvMHFjQ0dWenJYU1otQi1qSzJlOWJuVXBKNmc5amFyRWxKRUFHVnFFSVJPQzdzZFlVWldlUVhMRVVIWTM4SWVvZDJMWTJFNW0wcTNHWEpIZTZRWU12Z3Z5V3RFRlB4ZXd0N0pvSUdDQktiNy1IZVdWQ0N3dHh5anRYRkN3MzlrMGg3WWQ3bEtqZFJ4YjhfZDBQWmZ5aTBfT0QtTGZ30gHkAUFVX3lxTE85ZXNDakw1YlVoam5TZmZ6S0F3SHljOXI3UlIzU0VzYU9iZWk2TkpQWXEyc1FLS3FSUTVEeWt0aEJId1VlSEVLYmlOMTZZekhGc09FSFktSVdaWG1WNUl1RXpRWU1aSmdTYW9MempwZG9JOU9MMFRDS242RGR1cjRYQjN1MnAyZ0NCRXhOT2hLN1J1ZFU2ZnlDelFYSVAtM2Vya282dmFhRjFuTFhnam5GanhHWkNrQTRsX0N0Vlk3WWlqVVdiVmZhamVUeDdURmVQTVA4WUxHcnBpVTBUWHRONGVaeQ?oc=5",
+"title": "Un muerto y 16 desaparecidos por inundaciones en la isla indonesia de Célebes",
+"desc": "",
+"src": "Infobae",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T10:00:00+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRGlSZi0zYnNCVlI4aGRjaGdnbUFZWUtPdnhGUm9zMERyM1ppR2M0UXdYM1lZNmpVTXpXQ0gtbnAxdWpmdmMzV3JWVHlSbTU0NGtCYjN4c2Q3MlFuN09rbGpvTzhYRUdNMXQxdlpzT0dzaFJzS19VTEhSMm1jR2JJQ01nbHNhbGxFRGNJZlB4YXZJeUFpZ1p3VVQ3LTYtNjN2SDVjbWd2RHdQQnhzNTgtX045a2ZqR29SN1pkZWplUTVHSEI2eHp4SUVhTQ?oc=5",
 "title": "Tres años de huachicol: El robo a Pemex se concentra en los mismos municipios",
 "desc": "",
@@ -726,6 +1258,18 @@
 "day": "2027-01-02"
 },
 {
+"link": "https://www.infobae.com/mexico/2027/01/02/consulados-de-mexico-en-eeuu-con-plazas-congeladas-el-cuello-de-botella-administrativo-ante-las-nuevas-redadas-en-2027/",
+"title": "Consulados de México en EEUU con plazas congeladas: el cuello de botella administrativo ante las nuevas redadas en 2027",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2027-01-02T14:33:30+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
+"day": "2027-01-02"
+},
+{
 "link": "https://www.infobae.com/mexico/2027/01/02/en-vivo-seguridad-crimen-y-narcotrafico-en-mexico-hoy-2-de-enero-inzunza-reaparece-en-badiraguato-para-desear-feliz-ano-nuevo/",
 "title": "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 2 de enero: Inzunza reaparece en Badiraguato para desear feliz año nuevo",
 "desc": "",
@@ -735,6 +1279,18 @@
 "x": "Other / unspecified cartel",
 "pub": "2027-01-02T13:55:20+00:00",
 "seen": "2027-01-02T14:17:48.135719+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://www.infobae.com/mexico/2027/01/02/marina-golpea-al-cartel-de-zicuiran-en-michoacan-abaten-a-jefe-de-sicarios-de-el-migueladas-en-la-huacana/",
+"title": "Marina golpea al Cártel de Zicuirán en Michoacán: abaten a jefe de sicarios de “El Migueladas” en La Huacana",
+"desc": "",
+"src": "Infobae México",
+"lane": "fed",
+"st": "charged",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T14:33:51+00:00",
+"seen": "2027-01-02T16:44:13.196661+00:00",
 "day": "2027-01-02"
 },
 {
