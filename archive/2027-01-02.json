@@ -1,0 +1,296 @@
+[
+{
+"link": "held:0327532551eea3d6cf776136",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2026-12-27T14:00:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:3c751c16f457d26ce637c529",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-02T07:15:17+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:8c50229fd4b6fa0d1490028c",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Homicide"
+],
+"pub": "2026-12-26T16:41:31+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:af6e8b1d9f681478307eaa3f",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Madres buscadoras & search collectives"
+],
+"pub": "2026-12-28T23:15:07+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:bac6e3e8c43545bc80231c1e",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [],
+"pub": "2027-01-02T00:00:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:c5b6c4e208f00ce69aef07d0",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Homicide"
+],
+"pub": "2027-01-02T05:43:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:c8bdee2fa4fe135aaaaee516",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "fed",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2027-01-02T03:32:06+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:d1ce3cb9df8d25cf2b7fe9de",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas"
+],
+"pub": "2026-12-31T17:57:18+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:d5794e6d92581459fd2ac487",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "org",
+"st": "reported",
+"held": true,
+"topics": [
+"Missing persons & fosas",
+"Fosas & remains found"
+],
+"pub": "2027-01-01T22:45:41+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "held:ef7f6fac9f422d42d18a2449",
+"title": "Ficha con datos reservados",
+"src": "",
+"desc": "",
+"lane": "local",
+"st": "reported",
+"held": true,
+"topics": [
+"Extortion & kidnapping"
+],
+"pub": "2026-12-31T02:23:58+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ3Y1QVBlVEZESmo5M1piTU5mWFEzUW0zaExOUllpYTFpaHNHNlhfU0ZtZGowemhEX05mM2U5Vll2dVpZdXNMMFFSRlh1d3o3WGZhWWtQRUdMOFFvY2lOMUtfZkR0Z25oYjhDLVlaWnBRSzgydmZCbldhV3NEeC1faWxQRHVfaTVLVExJM04wMlZEY3R5QkIyb1hlZVd5V1U5amhvYW95SmRHYVFlQUVKNXNDelNBdEhST0doMGdMS093RGpib1lXbG9STGMwQ1Ra?oc=5",
+"title": "Inzunza difunde mensaje de año nuevo desde Badiraguato, en medio de la acusación por narcotráfico en EU",
+"desc": "",
+"src": "Semanario ZETA",
+"lane": "state",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T00:47:02+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQbFZRbDNiaXNCYTkzZS04QzE2dUE2WXhmNlF1eGdfTEJZaDlHaTVvTlZPOFNpeXBuRFYyOWFrMjVRbExQV0M3V0ZpV3dFZFY5d0NZOEUwenJWRzlUbVljc2pzQW1QTWV1WEN3c1pOUWxMaFpBbUxCVklNdzNFSFNCX0wxZjFoeklkUXpYMHhzRC0yWHp5VVNxbGs0V1FGVVktRDJBekFHWjRhbU1hdVR2dUxYamNjQkc1RGU4ekNoak1DMXM4cWdWLUdWMkZGZ2pCNXhkRE5wN0N5MU9VX0x3blFvMjBzWFBXZEtGLURNekdaLTN1OVE?oc=5",
+"title": "Aseguran negocio de huachicol en predio de la familia de Leonela Martínez, diputada aliada de la 4T",
+"desc": "",
+"src": "Proceso",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T04:55:43+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44ekJOb1Vwc0p2R3NvSXBjdGdDLTJ6QUlaLWVoR2xHY3BlbnRlNFIxaUVqdy1EYWNRc0pTWVZ0YVhEb3ZHR0NpSEtBdEVBS1RIaTZPUFZxSWY?oc=5",
+"title": "Frustran extorsión de 400 mil pesos mediante secuestro virtual",
+"desc": "",
+"src": "https://www.elexpres.com/",
+"lane": "local",
+"st": "alleged",
+"qs": "SLP",
+"x": "",
+"pub": "2026-12-29T23:52:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ1ZGbkNsUTRJOUZiLVdtT3RkTkpIZHB6ZkVxNlotRlFNd0pQSzAtU09aQU9NTlZZeGZYTkxmMkU1eFlseHFXWDByVUN3cTFORlI0b25CUUc0bEwxQ05tTWVaYUljcmxKN0tLQ1JYWkVJSmhtdGhoVGE5OWhMLVhLb2tEeDB5WWc?oc=5",
+"title": "\"Papá Pitufo\" aparece como socio de un narco del Norte del Valle en una empresa que investiga la Fiscalía",
+"desc": "",
+"src": "Minuto30",
+"lane": "org",
+"st": "investigated",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-30T13:50:59+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXp6Q29KelVCZFJFWWFRcW1uYzFFYXp1cXBlQ0Vpel9EQjQxSzIwYU1Qa25lX0hpUlZnSm5YaHZSamlRZThjY3FXU1d1cFZhQndMdlhJMm5CT2Fic0JOTERYVm1SaU5NRmhMaTZXS2VQTUNmNVZubU02eWRETHo4REsxZXpTczdSRDNBbGxYWmk?oc=5",
+"title": "Detienen a homicida de funcionarios del gobierno de CDMX",
+"desc": "",
+"src": "Sucesos de Veracruz",
+"lane": "local",
+"st": "charged",
+"qs": "VER",
+"x": "",
+"pub": "2027-01-01T03:07:03+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNGl2R3JPaDlwdkdRQzJQZWZSbmtiV2hPeWE2VnNsNWhpNTdXUko4WmprR0tsdTdNUFNNcmdPUWpZQ18weWhrMHI3aHNJNTVyY3dJMUVJUUlhV09XYjRIZFJFN3Vkc3RfNTgxU05OUmNlVEVIMk53UDllUFdEbldtd090b3RqM3NmUmp0Zy1mdGlQLUl4TFQ3RmJR0gGaAUFVX3lxTE5lV2xnV3MzTExzVFZOTjZKbE90TGxuUjJwNDJhb1VsUGIyZXhLVFVQZk1EMEFWeDVfTlRfYWxadDhHM2ttb2RNcXJrakNQRHBRSzVwR2J6VXUxc3M4T0FrSnJXY29LakRMd21YOV9POHZBMWhveEZDSTBaRWE2SXBYY0lQUXlSODE1VG0xLVRQOUsyWXg1SnFQa0E?oc=5",
+"title": "Suprema Corte avala que la UIF congele cuentas sin orden judicial",
+"desc": "",
+"src": "MILENIO",
+"lane": "fed",
+"st": "investigated",
+"x": "",
+"pub": "2027-01-02T05:15:40+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3drcmR6TmlfS2Fxc3AwMXAzRFpXUUs0SWp0a29UczA4OVdrV2xiT1lseTJ3ZlR1NDZ3aHpsSTc0X1NCSzF5YnhNZmFCUG1nSHVtWWludGZWbHVVd2FHTjNKa0lJOHhXNEszTXgzZmkzVkpGd1p6V2NqQVZxZHFoT29KaHV4OGc3UlV1YS1TYWhCZDBidE1mUE5WOWrSAaIBQVVfeXFMTUVKM3RtREhULURKbHJ3aUR4UTRRNXZCZTF4MDhOdmRDb3JMYjVFanFnd2YxMFNHSTNRQUdNRzZET2I3dWN2a0dLOUlrSVlaVHBRczh3elp0VTA1ZHEwYVVYbEloZkRMSjRuOGJiTkpVM2hjb3JoTmJYTm50cEtSYVI4ZVBtRy1XcjFrcERGY2N6eExEcjJod1dTSWF3VDN0Ui1B?oc=5",
+"title": "Buscar desaparecidos en México, una lotería presupuestal por estado",
+"desc": "",
+"src": "Excélsior",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-02T08:30:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkNBWjJtNUF0TzNHVC1uamQ5cG9fdkRCM2FpS1BXaGh6OVprbWxJUTVReHl4anVqTXYtVnZic1BzaVVYbUtLdThkN0J0eHV0N0ptcGFVNlNKZUxMcndpT01TdWxXOGhjVWY2bjBhcVZFVHlQcmlRV0dPQmpRRVBMY3pWZHZVWkdWTUpNSGlVTzhremotM0xoSUgxMDJDRXBl?oc=5",
+"title": "Localizan toma clandestina y decomisan huachicol en Guanajuato",
+"desc": "",
+"src": "INFO7",
+"lane": "org",
+"st": "reported",
+"x": "Other / unspecified cartel",
+"pub": "2027-01-02T06:03:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN3FHMFpadENpVVRhaXJCNDJoNUhpTkFaM3lRRnZTeEhlN2Q3a2ZQV0QwNERZUXpvaEZRY2x6VHZqTTNwcFN0NnFxdEhGOU9CRDUwcXMwU3E2M01seXZvQlExbVlWNVFWTGhqSmhJT1l2VHpHVUQyWWhuNjROdkZNU3hTYzdmQUFlT2U3dUV5WlgzRGpBTmhGTGJhVEI4bkRNazQzOHhn?oc=5",
+"title": "Por la posesión de 1,700 pastillas con fentanilo lo vinculan en Tijuana",
+"desc": "",
+"src": "Quadratín Edomex",
+"lane": "local",
+"st": "reported",
+"qs": "BC",
+"x": "Other / unspecified cartel",
+"pub": "2026-12-28T01:30:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2ZGMXhMVzVaR0JQLU50amFndDVlcWtSenRXMzI1akZjUWpyV1hjazFwT05UTkwyM0tibDJPR1ZNeGtRQTBFOVVUMlRPdUpBMklOZ1R6bXJ3UWVOMmJ5cjlBOF9xeXJJU2swNzNWd1kwbWs1R2JNNFNKOU1wN0FvQUFlUV9GOEltN0lRSFVpWEc2dFJIcmtkX29xcUJXejNBcDBHOGRIWWtCUQ?oc=5",
+"title": "Localizan restos humanos en terreno baldío de Tonalá",
+"desc": "",
+"src": "TV Azteca Jalisco",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2026-12-31T22:58:23+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWZvM2JaTFBURmVQTUk5bl9WcXhJa0pfUWwxTElpSUg4RlNMd3NmYjFNdVgtS3RPMWRYMk94RDNGdVlZNi1zcHNuMkV5anZueFhOeEpHaGRfSE1LUmx2Z0c1Y3Vndk0zbEc0N1ZBV0xCZF83RnVZeXBHMUVsUE9hRHJhak1EZW5NMmVlS0ZHYTVTTVhWSC1uVGNEOHRXT3FINHVINkxXa09XY2FnYVBoRjR4ZDDSAboBQVVfeXFMTVdPeFlQdWtkODJxaWl4ZDZOVXkxNksyUEF1SkJoWkJfWW1QZDFtSjd5NElzWVhoN3ZobkJIWENhTjVVVW4wbVU0em5tMThHcUYzSURjZ1VHWFBKanV6TWhfa0NfdDJMY1RtWEVjalEtQkVQeUdkdGZBd21iUlpJVF9IdTNaMG5nakxZRHRBaEhCdnlZbHBpVUVVbmxDdUo4VFdya2pzRUhMNnktc04tZFdkbXRIcU9mREhR?oc=5",
+"title": "Investigación en la Universidad de León sobre las carencias y el derecho a la desconexión digital",
+"desc": "",
+"src": "Diario de León",
+"lane": "board",
+"st": "investigated",
+"x": "",
+"pub": "2027-01-02T05:00:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+},
+{
+"link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ3RleXlPSjVfWkZwN3dSY1lGcmpvQVY5OG80bm84RnZrWnMyU01WTWFRbnhBYzhYaUNjTEJFTmpwaDdBMko2SkZVOHVOSXFCaWFXTDNsLUFQY0xIM1kxUGg2RlN6ZTBwSnBrTXFSQmVhYTlhVUN2MHF4TTlGVzY5ZjFuRlY4T3Nmb3BDbDF5Y2w2alJUVjVTNmhiT3Y1eTlIOXE5aFotajVnRGgtX1dpMUYxeFd1TDdQam5ISWQyYWxBSHBhb1BZ?oc=5",
+"title": "Tijuana, la ciudad con más desaparecidos de México: familias llevan su búsqueda hasta la capital",
+"desc": "",
+"src": "Uniradio Informa",
+"lane": "org",
+"st": "reported",
+"x": "",
+"pub": "2027-01-01T18:00:00+00:00",
+"seen": "2027-01-02T08:50:10.452637+00:00",
+"day": "2027-01-02"
+}
+]
